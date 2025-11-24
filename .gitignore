@@ -1,0 +1,24 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated assets (optional - uncomment to ignore)
+# assets/chapters/
+# assets/characters/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp

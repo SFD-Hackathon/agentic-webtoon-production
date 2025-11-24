@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "segment_id": "ch1_s1_seg04",
+  "timestamp": "2025-11-22T20:23:44.278441",
+  "input_params": {
+    "description": "Medium shot from doorway. Kora Wilde bursts in, pink hair bouncing, holding two coffee cups. She's wearing bright pajamas, looking impossibly energetic for the hour. Morning light silhouettes her in the doorway. Elara doesn't look up from her easel.",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "shot_type": "medium",
+    "mood": "neutral",
+    "height_hint": "standard",
+    "canvas_width": 800,
+    "characters": null,
+    "reference_images": [
+      "webtoons/the_last_constellation_v2/assets/locations/elaras_attic_studio.jpg",
+      "webtoons/the_last_constellation_v2/assets/characters/kora_wilde.png",
+      "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png",
+      "webtoons/the_last_constellation_v2/assets/chapters/ch1/ch1_s1_seg01.jpg",
+      "webtoons/the_last_constellation_v2/assets/chapters/ch1/ch1_s1_seg02.jpg",
+      "webtoons/the_last_constellation_v2/assets/chapters/ch1/ch1_s1_seg03.jpg"
+    ],
+    "model": "hard"
+  },
+  "prompt": "Draw on the provided 800x600 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. medium shot. Medium shot from doorway. Kora Wilde bursts in, pink hair bouncing, holding two coffee cups. She's wearing bright pajamas, looking impossibly energetic for the hour. Morning light silhouettes her in the doorway. Elara doesn't look up from her easel.. neutral mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 600px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+  "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch1/ch1_s1_seg04.jpg",
+  "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch1/raw/ch1_s1_seg04.jpg",
+  "dimensions": {
+    "width": 800,
+    "height": 600
+  },
+  "model_used": "gemini-3-pro-image-preview",
+  "usage": {
+    "prompt_tokens": 1952,
+    "completion_tokens": 1581,
+    "total_tokens": 3533,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 146,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 190
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "output_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  },
+  "error": ""
+}

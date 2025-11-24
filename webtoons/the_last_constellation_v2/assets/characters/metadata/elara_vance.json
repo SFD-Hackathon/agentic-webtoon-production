@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "character_id": "elara_vance",
+  "character_name": "Elara Vance",
+  "timestamp": "2025-11-23T09:42:00.682320",
+  "input_params": {
+    "name": "Elara Vance",
+    "visual_traits": "Female, early 20s, messy auburn hair tied in a loose chaotic bun with stray strands falling over face, distinct hazel eyes with unnatural glowing golden rings around the pupils, pale skin with visible colorful oil paint smudges on her cheek and hands, wearing an oversized beige cable-knit cardigan hanging off one shoulder, black leggings, worn-out white canvas sneakers, carrying a battered large sketchbook, tired expression with dark undereye circles.",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "pose": "bust",
+    "expression": "confident",
+    "background": "simple gradient dark blue to black",
+    "model": "hard"
+  },
+  "prompt": "Character reference sheet for webtoon production. manhwa art style. vibrant color palette. Character: Elara Vance. Key visual traits to emphasize: Female, early 20s, messy auburn hair tied in a loose chaotic bun with stray strands falling over face, distinct hazel eyes with unnatural glowing golden rings around the pupils, pale skin with visible colorful oil paint smudges on her cheek and hands, wearing an oversized beige cable-knit cardigan hanging off one shoulder, black leggings, worn-out white canvas sneakers, carrying a battered large sketchbook, tired expression with dark undereye circles.. Pose: bust shot from chest up, front facing. Expression: confident. Background: simple gradient dark blue to black, no environment details. Clean lines, professional character design. Consistent proportions for repeated use in scenes. Focus on distinguishing features for visual consistency. No text, no watermarks, no logos",
+  "output_path": "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png",
+  "model_used": "gemini-3-pro-image-preview",
+  "usage": {
+    "prompt_tokens": 180,
+    "completion_tokens": 1625,
+    "total_tokens": 1805,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 180,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 294
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "output_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  },
+  "error": ""
+}

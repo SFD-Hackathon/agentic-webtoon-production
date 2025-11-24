@@ -1,0 +1,137 @@
+{
+  "id": "awakening_v1",
+  "title": "Awakening",
+  "description": "A high school student discovers supernatural powers and must navigate a hidden world.",
+  "premise": "Ordinary student gains extraordinary sight",
+  "style": {
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "line_weight": "medium",
+    "shading_style": "cel",
+    "canvas_width": 800,
+    "background_style": "detailed"
+  },
+  "characters": [
+    {
+      "id": "jin",
+      "name": "Jin",
+      "description": "A talented but unmotivated high school student who discovers hidden powers.",
+      "visual_traits": "Messy black hair, sharp brown eyes, school uniform with untucked shirt, always wears red sneakers",
+      "age": "17",
+      "main": true,
+      "expressions": [],
+      "url": null,
+      "assets": []
+    }
+  ],
+  "locations": [
+    {
+      "id": "classroom",
+      "name": "Classroom 2-B",
+      "description": "Standard high school classroom with large windows on the left, desks in rows, chalkboard at front. Afternoon sunlight streams in.",
+      "time_variants": [
+        "morning",
+        "afternoon",
+        "sunset"
+      ],
+      "url": null,
+      "assets": []
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch1",
+      "number": 1,
+      "title": "Awakening",
+      "synopsis": "Jin's ordinary life is interrupted when he discovers he can see things others cannot.",
+      "scenes": [
+        {
+          "id": "ch1_s1",
+          "sequence": 1,
+          "title": "Ordinary Day",
+          "location_id": "classroom",
+          "time_of_day": "afternoon",
+          "weather": null,
+          "summary": "Jin sits bored in class until something catches his attention.",
+          "segments": [
+            {
+              "id": "ch1_s1_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "Wide shot of high school building exterior. Cherry blossoms falling in spring breeze. Modern architecture, students walking through front gates.",
+              "characters": [],
+              "dialogues": [],
+              "narration": "Spring. A season of new beginnings.",
+              "sfx": null,
+              "shot_type": "extreme_wide",
+              "mood": "neutral",
+              "scroll_pacing": "slow",
+              "height_hint": "tall",
+              "location_id": null,
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s1_seg02",
+              "sequence": 2,
+              "segment_type": "dialogue",
+              "description": "Medium shot of Jin slumped at his desk by the window. Chin resting on hand, looking bored. Afternoon light catches dust motes in the air.",
+              "characters": [
+                "jin"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "jin",
+                  "text": "Same boring day...",
+                  "style": "thought"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "neutral",
+              "scroll_pacing": "normal",
+              "height_hint": "standard",
+              "location_id": "classroom",
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s1_seg03",
+              "sequence": 3,
+              "segment_type": "reaction",
+              "description": "Close-up of Jin's eyes suddenly widening. Pupils dilating, reflection of something bright visible. Expression shifts from bored to alert.",
+              "characters": [
+                "jin"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": "!",
+              "shot_type": "extreme_close_up",
+              "mood": "tense",
+              "scroll_pacing": "dramatic",
+              "height_hint": "short",
+              "location_id": null,
+              "url": null,
+              "local_path": null
+            }
+          ],
+          "mood": "neutral"
+        }
+      ],
+      "cover_url": null,
+      "assets": [],
+      "status": "draft"
+    }
+  ],
+  "cover_url": null,
+  "assets": [],
+  "genre": "fantasy",
+  "tags": [
+    "supernatural",
+    "school",
+    "action"
+  ],
+  "target_audience": "young_adult",
+  "estimated_chapters": 20
+}

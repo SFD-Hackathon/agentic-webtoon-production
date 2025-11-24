@@ -1,0 +1,204 @@
+{
+  "webtoon_id": "the_last_constellation_v2",
+  "model": "hard",
+  "started_at": "2025-11-22T20:17:16.271373",
+  "characters": [
+    {
+      "success": true,
+      "character_id": "elara_vance",
+      "character_name": "Elara Vance",
+      "timestamp": "2025-11-22T20:17:42.571760",
+      "input": {
+        "name": "Elara Vance",
+        "visual_traits": "Female, early 20s, messy auburn hair tied in a loose chaotic bun with stray strands falling over face, distinct hazel eyes with unnatural glowing golden rings around the pupils, pale skin with visible colorful oil paint smudges on her cheek and hands, wearing an oversized beige cable-knit cardigan hanging off one shoulder, black leggings, worn-out white canvas sneakers, carrying a battered large sketchbook, tired expression with dark undereye circles.",
+        "art_style": "manhwa",
+        "color_palette": "vibrant",
+        "pose": "reference_sheet",
+        "expression": "neutral",
+        "background": "pure white",
+        "model": "hard"
+      },
+      "prompt": "Character reference sheet for webtoon production. manhwa art style. vibrant color palette. Character: Elara Vance. Key visual traits to emphasize: Female, early 20s, messy auburn hair tied in a loose chaotic bun with stray strands falling over face, distinct hazel eyes with unnatural glowing golden rings around the pupils, pale skin with visible colorful oil paint smudges on her cheek and hands, wearing an oversized beige cable-knit cardigan hanging off one shoulder, black leggings, worn-out white canvas sneakers, carrying a battered large sketchbook, tired expression with dark undereye circles.. Pose: character reference sheet, front view and three-quarter view, clear full body pose with arms slightly away from body. Expression: neutral. Background: pure white, no environment details. Clean lines, professional character design. Consistent proportions for repeated use in scenes. Focus on distinguishing features for visual consistency. No text, no watermarks, no logos",
+      "output": {
+        "output_path": "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png"
+      },
+      "api_response": {
+        "model_used": "gemini-3-pro-image-preview",
+        "usage": {
+          "prompt_tokens": 189,
+          "completion_tokens": 1557,
+          "total_tokens": 1746,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "text_tokens": 189,
+            "audio_tokens": 0,
+            "image_tokens": 0
+          },
+          "completion_tokens_details": {
+            "text_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 437
+          },
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "input_tokens_details": null,
+          "output_tokens_details": null,
+          "claude_cache_creation_5_m_tokens": 0,
+          "claude_cache_creation_1_h_tokens": 0
+        }
+      },
+      "first_name": "Elara",
+      "last_name": "Vance",
+      "nickname": null
+    },
+    {
+      "success": true,
+      "character_id": "altair_blackwood",
+      "character_name": "Altair (The Void Walker)",
+      "timestamp": "2025-11-22T20:18:07.115571",
+      "input": {
+        "name": "Altair (The Void Walker)",
+        "visual_traits": "Male, looks mid-20s, tall and imposing broad-shouldered build, alabaster pale skin, jet black hair styled in a sleek modern undercut with bangs slightly over eyes, piercing iridescent violet eyes that look like deep space nebulas, wearing a sharp charcoal grey three-piece suit with a high collar shirt, a silver lapel pin shaped like a fractured star, faint dark mist swirling around his ankles, intense unsmiling gaze.",
+        "art_style": "manhwa",
+        "color_palette": "vibrant",
+        "pose": "reference_sheet",
+        "expression": "neutral",
+        "background": "pure white",
+        "model": "hard"
+      },
+      "prompt": "Character reference sheet for webtoon production. manhwa art style. vibrant color palette. Character: Altair (The Void Walker). Key visual traits to emphasize: Male, looks mid-20s, tall and imposing broad-shouldered build, alabaster pale skin, jet black hair styled in a sleek modern undercut with bangs slightly over eyes, piercing iridescent violet eyes that look like deep space nebulas, wearing a sharp charcoal grey three-piece suit with a high collar shirt, a silver lapel pin shaped like a fractured star, faint dark mist swirling around his ankles, intense unsmiling gaze.. Pose: character reference sheet, front view and three-quarter view, clear full body pose with arms slightly away from body. Expression: neutral. Background: pure white, no environment details. Clean lines, professional character design. Consistent proportions for repeated use in scenes. Focus on distinguishing features for visual consistency. No text, no watermarks, no logos",
+      "output": {
+        "output_path": "webtoons/the_last_constellation_v2/assets/characters/altair_blackwood.png"
+      },
+      "api_response": {
+        "model_used": "gemini-3-pro-image-preview",
+        "usage": {
+          "prompt_tokens": 192,
+          "completion_tokens": 1521,
+          "total_tokens": 1713,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "text_tokens": 192,
+            "audio_tokens": 0,
+            "image_tokens": 0
+          },
+          "completion_tokens_details": {
+            "text_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 212
+          },
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "input_tokens_details": null,
+          "output_tokens_details": null,
+          "claude_cache_creation_5_m_tokens": 0,
+          "claude_cache_creation_1_h_tokens": 0
+        }
+      },
+      "first_name": "Altair",
+      "last_name": null,
+      "nickname": "The Void Walker"
+    },
+    {
+      "success": true,
+      "character_id": "lysander_sterling",
+      "character_name": "Lysander Sterling",
+      "timestamp": "2025-11-22T20:18:33.702827",
+      "input": {
+        "name": "Lysander Sterling",
+        "visual_traits": "Male, looks late 20s, lean androgynous elegance, shoulder-length platinum silver hair tied half-up with a black ribbon, sharp fox-like facial features, heterochromia eyes (one emerald green, one sapphire blue) hidden behind thin gold wire-rimmed glasses, wearing a burgundy velvet blazer over a silk ruffle shirt, black fitted trousers, multiple gold rings on long fingers, sly smirk.",
+        "art_style": "manhwa",
+        "color_palette": "vibrant",
+        "pose": "reference_sheet",
+        "expression": "neutral",
+        "background": "pure white",
+        "model": "hard"
+      },
+      "prompt": "Character reference sheet for webtoon production. manhwa art style. vibrant color palette. Character: Lysander Sterling. Key visual traits to emphasize: Male, looks late 20s, lean androgynous elegance, shoulder-length platinum silver hair tied half-up with a black ribbon, sharp fox-like facial features, heterochromia eyes (one emerald green, one sapphire blue) hidden behind thin gold wire-rimmed glasses, wearing a burgundy velvet blazer over a silk ruffle shirt, black fitted trousers, multiple gold rings on long fingers, sly smirk.. Pose: character reference sheet, front view and three-quarter view, clear full body pose with arms slightly away from body. Expression: neutral. Background: pure white, no environment details. Clean lines, professional character design. Consistent proportions for repeated use in scenes. Focus on distinguishing features for visual consistency. No text, no watermarks, no logos",
+      "output": {
+        "output_path": "webtoons/the_last_constellation_v2/assets/characters/lysander_sterling.png"
+      },
+      "api_response": {
+        "model_used": "gemini-3-pro-image-preview",
+        "usage": {
+          "prompt_tokens": 186,
+          "completion_tokens": 1638,
+          "total_tokens": 1824,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "text_tokens": 186,
+            "audio_tokens": 0,
+            "image_tokens": 0
+          },
+          "completion_tokens_details": {
+            "text_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 346
+          },
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "input_tokens_details": null,
+          "output_tokens_details": null,
+          "claude_cache_creation_5_m_tokens": 0,
+          "claude_cache_creation_1_h_tokens": 0
+        }
+      },
+      "first_name": "Lysander",
+      "last_name": "Sterling",
+      "nickname": null
+    },
+    {
+      "success": true,
+      "character_id": "kora_wilde",
+      "character_name": "Kora Wilde",
+      "timestamp": "2025-11-22T20:18:56.665398",
+      "input": {
+        "name": "Kora Wilde",
+        "visual_traits": "Female, looks early 20s, curvy athletic build, warm deep brown skin, vibrant pink hair styled in twin space buns, bright amber eyes, wearing a neon yellow crop top under denim overalls, colorful chunky plastic jewelry, combat boots, holding a bubble tea, energetic and wide-mouthed laughing expression.",
+        "art_style": "manhwa",
+        "color_palette": "vibrant",
+        "pose": "reference_sheet",
+        "expression": "neutral",
+        "background": "pure white",
+        "model": "hard"
+      },
+      "prompt": "Character reference sheet for webtoon production. manhwa art style. vibrant color palette. Character: Kora Wilde. Key visual traits to emphasize: Female, looks early 20s, curvy athletic build, warm deep brown skin, vibrant pink hair styled in twin space buns, bright amber eyes, wearing a neon yellow crop top under denim overalls, colorful chunky plastic jewelry, combat boots, holding a bubble tea, energetic and wide-mouthed laughing expression.. Pose: character reference sheet, front view and three-quarter view, clear full body pose with arms slightly away from body. Expression: neutral. Background: pure white, no environment details. Clean lines, professional character design. Consistent proportions for repeated use in scenes. Focus on distinguishing features for visual consistency. No text, no watermarks, no logos",
+      "output": {
+        "output_path": "webtoons/the_last_constellation_v2/assets/characters/kora_wilde.png"
+      },
+      "api_response": {
+        "model_used": "gemini-3-pro-image-preview",
+        "usage": {
+          "prompt_tokens": 163,
+          "completion_tokens": 1568,
+          "total_tokens": 1731,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "text_tokens": 163,
+            "audio_tokens": 0,
+            "image_tokens": 0
+          },
+          "completion_tokens_details": {
+            "text_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 257
+          },
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "input_tokens_details": null,
+          "output_tokens_details": null,
+          "claude_cache_creation_5_m_tokens": 0,
+          "claude_cache_creation_1_h_tokens": 0
+        }
+      },
+      "first_name": "Kora",
+      "last_name": "Wilde",
+      "nickname": null
+    }
+  ],
+  "completed_at": "2025-11-22T20:18:58.693087",
+  "duration_seconds": 102.42170310020447,
+  "total_characters": 4,
+  "successful": 4,
+  "failed": 0
+}

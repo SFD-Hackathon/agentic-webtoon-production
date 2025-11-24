@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "location_id": "st_judes_coffee_shop",
+  "location_name": "St. Jude's University Coffee Shop",
+  "timestamp": "2025-11-23T12:39:21.579166",
+  "input_params": {
+    "name": "St. Jude's University Coffee Shop",
+    "description": "A bustling campus coffee shop with large windows letting in warm afternoon sunlight. The space has exposed brick walls, mismatched vintage furniture, and worn wooden floors. Students crowd small tables with laptops and textbooks. The counter displays pastries under glass domes, and the air is thick with the aroma of espresso. Cozy corner booths provide semi-private spots for studying. The atmosphere is warm, mundane, and academically chaotic.",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "time_of_day": "day",
+    "mood": "neutral",
+    "view_type": "wide",
+    "reference_images": null,
+    "model": "hard"
+  },
+  "prompt": "Location reference image for webtoon production. manhwa style background art. vibrant color palette. Location: St. Jude's University Coffee Shop. Environment description: A bustling campus coffee shop with large windows letting in warm afternoon sunlight. The space has exposed brick walls, mismatched vintage furniture, and worn wooden floors. Students crowd small tables with laptops and textbooks. The counter displays pastries under glass domes, and the air is thick with the aroma of espresso. Cozy corner booths provide semi-private spots for studying. The atmosphere is warm, mundane, and academically chaotic.. wide establishing shot showing the full environment. Lighting: bright natural daylight, clear visibility. neutral atmosphere. Empty scene - no characters or people. Detailed background suitable for webtoon panels. Consistent perspective and lighting for reference use. No text, no watermarks, no logos. Output image should be 800px wide, 600px tall",
+  "output_path": "webtoons/the_last_constellation_v2/assets/locations/st_judes_coffee_shop.jpg",
+  "raw_path": "webtoons/the_last_constellation_v2/assets/locations/raw/st_judes_coffee_shop.jpg",
+  "dimensions": {
+    "width": 800,
+    "height": 600
+  },
+  "model_used": "gemini-3-pro-image-preview",
+  "usage": {
+    "prompt_tokens": 184,
+    "completion_tokens": 1525,
+    "total_tokens": 1709,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 184,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 405
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "output_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  },
+  "error": ""
+}

@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "location_id": "the_nebula_lounge",
+  "timestamp": "2025-11-22T20:16:15.006565",
+  "input": {
+    "name": "The Nebula Lounge",
+    "description": "A hidden speakeasy accessible only through a nondescript brick wall in a rainy back alley. Inside, the laws of physics are loose; the ceiling is not a roof but a swirling, live projection of the galaxy. The lighting is dim, bathed in violets and magentas from neon signs written in a forgotten divine language. The bar itself is carved from a single piece of driftwood that looks like bone. It is populated by elegant figures who look human until caught in the reflection of the mirrors, creating a sultry, dangerous, and magical atmosphere.",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "time_of_day": "day",
+    "mood": "neutral",
+    "view_type": "wide",
+    "reference_images": null,
+    "model": "hard"
+  },
+  "prompt": "Location reference image for webtoon production. manhwa style background art. vibrant color palette. Location: The Nebula Lounge. Environment description: A hidden speakeasy accessible only through a nondescript brick wall in a rainy back alley. Inside, the laws of physics are loose; the ceiling is not a roof but a swirling, live projection of the galaxy. The lighting is dim, bathed in violets and magentas from neon signs written in a forgotten divine language. The bar itself is carved from a single piece of driftwood that looks like bone. It is populated by elegant figures who look human until caught in the reflection of the mirrors, creating a sultry, dangerous, and magical atmosphere.. wide establishing shot showing the full environment. Lighting: bright natural daylight, clear visibility. neutral atmosphere. Empty scene - no characters or people. Detailed background suitable for webtoon panels. Consistent perspective and lighting for reference use. No text, no watermarks, no logos. Output image should be 800px wide, 600px tall",
+  "output": {
+    "output_path": "webtoons/the_last_constellation_v2/assets/locations/the_nebula_lounge.jpg",
+    "raw_path": "webtoons/the_last_constellation_v2/assets/locations/raw/the_nebula_lounge.jpg",
+    "dimensions": {
+      "width": 800,
+      "height": 600
+    }
+  },
+  "api_response": {
+    "model_used": "gemini-3-pro-image-preview",
+    "usage": {
+      "prompt_tokens": 210,
+      "completion_tokens": 1566,
+      "total_tokens": 1776,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "text_tokens": 210,
+        "audio_tokens": 0,
+        "image_tokens": 0
+      },
+      "completion_tokens_details": {
+        "text_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 230
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "input_tokens_details": null,
+      "output_tokens_details": null,
+      "claude_cache_creation_5_m_tokens": 0,
+      "claude_cache_creation_1_h_tokens": 0
+    }
+  }
+}

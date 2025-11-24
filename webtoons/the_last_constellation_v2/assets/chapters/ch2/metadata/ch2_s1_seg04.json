@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "segment_id": "ch2_s1_seg04",
+  "timestamp": "2025-11-22T21:52:39.991696",
+  "input_params": {
+    "description": "Medium wide shot revealing Kora Wilde leaning casually against the doorframe in the background, contrasting Elara's panic. Kora is dressed in comfortable loungewear, holding a greasy slice of pepperoni pizza in one hand and a coffee mug in the other. She looks unimpressed and slightly bored. Elara is in the foreground, frozen mid-stroke, looking back over her shoulder with wide, frantic eyes. The depth of field keeps Elara sharp while Kora is slightly softer but clearly visible.",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "shot_type": "medium_wide",
+    "mood": "comedic",
+    "height_hint": "standard",
+    "canvas_width": 800,
+    "characters": null,
+    "reference_images": [
+      "webtoons/the_last_constellation_v2/assets/locations/elaras_attic_studio.jpg",
+      "webtoons/the_last_constellation_v2/assets/chapters/ch2/ch2_s1_seg03.jpg",
+      "webtoons/the_last_constellation_v2/assets/chapters/ch2/ch2_s1_seg02.jpg",
+      "webtoons/the_last_constellation_v2/assets/chapters/ch2/ch2_s1_seg01.jpg",
+      "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png",
+      "webtoons/the_last_constellation_v2/assets/characters/kora_wilde.png"
+    ],
+    "model": "hard"
+  },
+  "prompt": "Draw on the provided 800x600 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. medium wide shot. Medium wide shot revealing Kora Wilde leaning casually against the doorframe in the background, contrasting Elara's panic. Kora is dressed in comfortable loungewear, holding a greasy slice of pepperoni pizza in one hand and a coffee mug in the other. She looks unimpressed and slightly bored. Elara is in the foreground, frozen mid-stroke, looking back over her shoulder with wide, frantic eyes. The depth of field keeps Elara sharp while Kora is slightly softer but clearly visible.. REFERENCE IMAGES PROVIDED: Image 1: Location/background reference for elaras_attic_studio | Image 2: Previous scene (ch2_s1_seg03) - USE THIS FOR CHARACTER CLOTHING/APPEARANCE | Image 3: Previous scene (ch2_s1_seg02) - USE THIS FOR CHARACTER CLOTHING/APPEARANCE | Image 4: Previous scene (ch2_s1_seg01) - USE THIS FOR CHARACTER CLOTHING/APPEARANCE | Image 5: Character reference for Elara Vance - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING | Image 6: Character reference for Kora Wilde - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. CRITICAL: For clothing and appearance, follow the PREVIOUS SCENE IMAGES exactly - characters must wear the SAME clothing as shown in those images. Use character reference sheets ONLY for facial features and identity, NOT for clothing. comedic mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 600px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+  "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch2/ch2_s1_seg04.jpg",
+  "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch2/raw/ch2_s1_seg04.jpg",
+  "dimensions": {
+    "width": 800,
+    "height": 600
+  },
+  "model_used": "gemini-3-pro-image-preview",
+  "usage": {
+    "prompt_tokens": 2203,
+    "completion_tokens": 1661,
+    "total_tokens": 3864,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 397,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 263
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "output_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  },
+  "error": ""
+}

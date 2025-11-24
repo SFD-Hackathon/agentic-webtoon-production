@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "location_id": "st_judes_sculpture_hall",
+  "timestamp": "2025-11-22T20:15:47.052833",
+  "input": {
+    "name": "St. Jude's University Sculpture Hall",
+    "description": "A high-ceilinged, industrial university hall lined with rows of white plaster busts and classical statues. During the day, it is dusty and sunlit through tall warehouse windows; at night, it becomes a labyrinth of long, eerie shadows. The air is thick with chalk dust and the smell of wet clay. This is the transitional space where the protagonist often studies late, and where the statues sometimes seem to turn their heads in the corner of her vision.",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "time_of_day": "day",
+    "mood": "neutral",
+    "view_type": "wide",
+    "reference_images": null,
+    "model": "hard"
+  },
+  "prompt": "Location reference image for webtoon production. manhwa style background art. vibrant color palette. Location: St. Jude's University Sculpture Hall. Environment description: A high-ceilinged, industrial university hall lined with rows of white plaster busts and classical statues. During the day, it is dusty and sunlit through tall warehouse windows; at night, it becomes a labyrinth of long, eerie shadows. The air is thick with chalk dust and the smell of wet clay. This is the transitional space where the protagonist often studies late, and where the statues sometimes seem to turn their heads in the corner of her vision.. wide establishing shot showing the full environment. Lighting: bright natural daylight, clear visibility. neutral atmosphere. Empty scene - no characters or people. Detailed background suitable for webtoon panels. Consistent perspective and lighting for reference use. No text, no watermarks, no logos. Output image should be 800px wide, 600px tall",
+  "output": {
+    "output_path": "webtoons/the_last_constellation_v2/assets/locations/st_judes_sculpture_hall.jpg",
+    "raw_path": "webtoons/the_last_constellation_v2/assets/locations/raw/st_judes_sculpture_hall.jpg",
+    "dimensions": {
+      "width": 800,
+      "height": 600
+    }
+  },
+  "api_response": {
+    "model_used": "gemini-3-pro-image-preview",
+    "usage": {
+      "prompt_tokens": 195,
+      "completion_tokens": 1640,
+      "total_tokens": 1835,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "text_tokens": 195,
+        "audio_tokens": 0,
+        "image_tokens": 0
+      },
+      "completion_tokens_details": {
+        "text_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 374
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "input_tokens_details": null,
+      "output_tokens_details": null,
+      "claude_cache_creation_5_m_tokens": 0,
+      "claude_cache_creation_1_h_tokens": 0
+    }
+  }
+}

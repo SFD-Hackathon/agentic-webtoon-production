@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "segment_id": "ch3_s1_seg02",
+  "timestamp": "2025-11-22T23:18:21.931123",
+  "input_params": {
+    "description": "A medium shot focusing on Elara at the table. Her expression is a taut mask of desperation and intense concentration, brow furrowed as she frantically scans the pages of a massive, leather-bound tome. Her fingers grip the edge of the delicate, yellowed paper. Open books with arcane diagrams and strange scripts are piled around her, creating a chaotic fortress of research. The lighting is low and focused, like a scholar's lamp, drawing attention to her search.",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "shot_type": "medium",
+    "mood": "tense",
+    "height_hint": "standard",
+    "canvas_width": 800,
+    "characters": null,
+    "reference_images": [
+      "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png"
+    ],
+    "model": "hard"
+  },
+  "prompt": "Draw on the provided 800x600 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. medium shot. A medium shot focusing on Elara at the table. Her expression is a taut mask of desperation and intense concentration, brow furrowed as she frantically scans the pages of a massive, leather-bound tome. Her fingers grip the edge of the delicate, yellowed paper. Open books with arcane diagrams and strange scripts are piled around her, creating a chaotic fortress of research. The lighting is low and focused, like a scholar's lamp, drawing attention to her search.. REFERENCE IMAGES PROVIDED: Image 1: Character reference for Elara Vance - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. tense mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 600px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+  "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg02.jpg",
+  "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s1_seg02.jpg",
+  "dimensions": {
+    "width": 800,
+    "height": 600
+  },
+  "model_used": "gemini-3-pro-image-preview",
+  "usage": {
+    "prompt_tokens": 730,
+    "completion_tokens": 1601,
+    "total_tokens": 2331,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 214,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 202
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "output_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  },
+  "error": ""
+}

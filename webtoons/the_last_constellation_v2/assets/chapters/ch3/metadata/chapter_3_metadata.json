@@ -1,0 +1,1173 @@
+{
+  "success": false,
+  "chapter_id": "ch3",
+  "chapter_number": 3,
+  "title": "Whispers in the Stacks",
+  "model": "hard",
+  "started_at": "2025-11-22T23:15:51.937545",
+  "completed_at": "2025-11-22T23:46:09.743135",
+  "duration_seconds": 1817.8055951595306,
+  "total_segments": 23,
+  "successful_segments": 21,
+  "failed_segments": 2,
+  "scenes": [
+    {
+      "scene_id": "ch3_s1",
+      "title": "The Dust of Forgotten Gods",
+      "location_id": null,
+      "segments": [
+        {
+          "success": true,
+          "segment_id": "ch3_s1_seg01",
+          "timestamp": "2025-11-22T23:17:04.646281",
+          "input_params": {
+            "description": "An extreme wide shot captures the cavernous, forgotten special collections library. Sunlight streams through a high, arched window, illuminating swirling dust motes that dance in the air. Towering, dark wood shelves packed with ancient books stretch into the shadows, creating a maze of lost knowledge. A lone figure, Elara, is barely visible, a small silhouette hunched over a heavy wooden table deep within the grand, silent space, emphasizing her isolation.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "extreme_wide",
+            "mood": "mysterious",
+            "height_hint": "tall",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": null,
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x900 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. extreme wide shot. An extreme wide shot captures the cavernous, forgotten special collections library. Sunlight streams through a high, arched window, illuminating swirling dust motes that dance in the air. Towering, dark wood shelves packed with ancient books stretch into the shadows, creating a maze of lost knowledge. A lone figure, Elara, is barely visible, a small silhouette hunched over a heavy wooden table deep within the grand, silent space, emphasizing her isolation.. mysterious mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 900px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg01.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s1_seg01.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 900
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 440,
+            "completion_tokens": 1555,
+            "total_tokens": 1995,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 182,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 190
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        },
+        {
+          "success": true,
+          "segment_id": "ch3_s1_seg02",
+          "timestamp": "2025-11-22T23:18:21.931123",
+          "input_params": {
+            "description": "A medium shot focusing on Elara at the table. Her expression is a taut mask of desperation and intense concentration, brow furrowed as she frantically scans the pages of a massive, leather-bound tome. Her fingers grip the edge of the delicate, yellowed paper. Open books with arcane diagrams and strange scripts are piled around her, creating a chaotic fortress of research. The lighting is low and focused, like a scholar's lamp, drawing attention to her search.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "medium",
+            "mood": "tense",
+            "height_hint": "standard",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x600 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. medium shot. A medium shot focusing on Elara at the table. Her expression is a taut mask of desperation and intense concentration, brow furrowed as she frantically scans the pages of a massive, leather-bound tome. Her fingers grip the edge of the delicate, yellowed paper. Open books with arcane diagrams and strange scripts are piled around her, creating a chaotic fortress of research. The lighting is low and focused, like a scholar's lamp, drawing attention to her search.. REFERENCE IMAGES PROVIDED: Image 1: Character reference for Elara Vance - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. tense mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 600px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg02.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s1_seg02.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 600
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 730,
+            "completion_tokens": 1601,
+            "total_tokens": 2331,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 214,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 202
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        },
+        {
+          "success": true,
+          "segment_id": "ch3_s1_seg03",
+          "timestamp": "2025-11-22T23:19:42.480043",
+          "input_params": {
+            "description": "An extreme close-up shot, looking directly down at a specific page. The texture of the ancient, fibrous paper is visible, covered in faded, spidery ink. The camera focuses on a single ominous phrase: 'The Walker of the Void.' Beside the text is a hand-drawn, complex symbol resembling a black star or a fractured constellation. Elara's trembling finger enters the frame, pointing directly at the words, her nail unvarnished and slightly smudged with charcoal.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "extreme_close_up",
+            "mood": "horror",
+            "height_hint": "tall",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg02.jpg",
+              "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x900 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. extreme close up shot. An extreme close-up shot, looking directly down at a specific page. The texture of the ancient, fibrous paper is visible, covered in faded, spidery ink. The camera focuses on a single ominous phrase: 'The Walker of the Void.' Beside the text is a hand-drawn, complex symbol resembling a black star or a fractured constellation. Elara's trembling finger enters the frame, pointing directly at the words, her nail unvarnished and slightly smudged with charcoal.. REFERENCE IMAGES PROVIDED: Image 1: Previous scene (ch3_s1_seg02) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 2: Character reference for Elara Vance - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. CRITICAL: For clothing and appearance, follow the PREVIOUS SCENE IMAGES exactly - characters must wear the SAME clothing as shown in those images. Use character reference sheets ONLY for facial features and identity, NOT for clothing. horror mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 900px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg03.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s1_seg03.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 900
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 1923,
+            "completion_tokens": 1467,
+            "total_tokens": 3390,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 289,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 347
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        },
+        {
+          "success": true,
+          "segment_id": "ch3_s1_seg04",
+          "timestamp": "2025-11-22T23:21:06.995791",
+          "input_params": {
+            "description": "A tight close-up on Elara's face, her eyes wide with a terrifying realization. Her pupils are dilated, reflecting the dim light of the library. Her hand is pressed against her lips, as if stifling a scream, her knuckles pale. The background is completely out of focus, a blur of dark shelves, isolating her in this moment of pure shock. A single shard of light from the high window cuts across her features, highlighting the moisture in her eyes.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "close_up",
+            "mood": "horror",
+            "height_hint": "standard",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg03.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg02.jpg",
+              "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x600 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. close up shot. A tight close-up on Elara's face, her eyes wide with a terrifying realization. Her pupils are dilated, reflecting the dim light of the library. Her hand is pressed against her lips, as if stifling a scream, her knuckles pale. The background is completely out of focus, a blur of dark shelves, isolating her in this moment of pure shock. A single shard of light from the high window cuts across her features, highlighting the moisture in her eyes.. REFERENCE IMAGES PROVIDED: Image 1: Previous scene (ch3_s1_seg03) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 2: Previous scene (ch3_s1_seg02) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 3: Character reference for Elara Vance - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. CRITICAL: For clothing and appearance, follow the PREVIOUS SCENE IMAGES exactly - characters must wear the SAME clothing as shown in those images. Use character reference sheets ONLY for facial features and identity, NOT for clothing. horror mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 600px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg04.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s1_seg04.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 600
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 1360,
+            "completion_tokens": 1552,
+            "total_tokens": 2912,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 328,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 195
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        },
+        {
+          "success": true,
+          "segment_id": "ch3_s1_seg05",
+          "timestamp": "2025-11-22T23:22:33.829063",
+          "input_params": {
+            "description": "A low-angle shot from just behind Elara's shoulder. An immense, sharp shadow suddenly falls across her and the open book, engulfing the page in darkness. Looming over her is the tall, imposing figure of Professor Lysander Sterling, his face obscured in shadow, making him appear menacing. He holds a slim book in one hand, his posture relaxed but authoritative. Elara looks up, her small frame contrasted against his towering presence.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "medium",
+            "mood": "tense",
+            "height_hint": "tall",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg04.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg03.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg02.jpg",
+              "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png",
+              "webtoons/the_last_constellation_v2/assets/characters/lysander_sterling.png"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x900 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. medium shot. A low-angle shot from just behind Elara's shoulder. An immense, sharp shadow suddenly falls across her and the open book, engulfing the page in darkness. Looming over her is the tall, imposing figure of Professor Lysander Sterling, his face obscured in shadow, making him appear menacing. He holds a slim book in one hand, his posture relaxed but authoritative. Elara looks up, her small frame contrasted against his towering presence.. REFERENCE IMAGES PROVIDED: Image 1: Previous scene (ch3_s1_seg04) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 2: Previous scene (ch3_s1_seg03) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 3: Previous scene (ch3_s1_seg02) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 4: Character reference for Elara Vance - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING | Image 5: Character reference for Lysander Sterling - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. CRITICAL: For clothing and appearance, follow the PREVIOUS SCENE IMAGES exactly - characters must wear the SAME clothing as shown in those images. Use character reference sheets ONLY for facial features and identity, NOT for clothing. tense mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 900px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg05.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s1_seg05.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 900
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 3627,
+            "completion_tokens": 1543,
+            "total_tokens": 5170,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 359,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 423
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        },
+        {
+          "success": true,
+          "segment_id": "ch3_s1_seg06",
+          "timestamp": "2025-11-22T23:24:30.143387",
+          "input_params": {
+            "description": "An over-the-shoulder shot from behind Lysander, looking down at Elara. Her face is a picture of panic as she instinctively tries to slam the huge book shut, her movements clumsy and loud in the silent library. Her eyes are wide and fixed on his shadowed face, her body language defensive and startled. The composition places the viewer in Lysander's intimidating position, emphasizing Elara's vulnerability and her feeling of being caught.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "over_shoulder",
+            "mood": "tense",
+            "height_hint": "standard",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg05.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg04.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg03.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg02.jpg",
+              "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png",
+              "webtoons/the_last_constellation_v2/assets/characters/lysander_sterling.png"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x600 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. over shoulder shot. An over-the-shoulder shot from behind Lysander, looking down at Elara. Her face is a picture of panic as she instinctively tries to slam the huge book shut, her movements clumsy and loud in the silent library. Her eyes are wide and fixed on his shadowed face, her body language defensive and startled. The composition places the viewer in Lysander's intimidating position, emphasizing Elara's vulnerability and her feeling of being caught.. REFERENCE IMAGES PROVIDED: Image 1: Previous scene (ch3_s1_seg05) - USE FOR elara_vance, lysander_sterling CLOTHING/APPEARANCE | Image 2: Previous scene (ch3_s1_seg04) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 3: Previous scene (ch3_s1_seg03) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 4: Previous scene (ch3_s1_seg02) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 5: Character reference for Elara Vance - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING | Image 6: Character reference for Lysander Sterling - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. CRITICAL: For clothing and appearance, follow the PREVIOUS SCENE IMAGES exactly - characters must wear the SAME clothing as shown in those images. Use character reference sheets ONLY for facial features and identity, NOT for clothing. tense mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 600px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg06.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s1_seg06.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 600
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 2222,
+            "completion_tokens": 1769,
+            "total_tokens": 3991,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 416,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 308
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        },
+        {
+          "success": true,
+          "segment_id": "ch3_s1_seg07",
+          "timestamp": "2025-11-22T23:25:54.117680",
+          "input_params": {
+            "description": "A piercing close-up on Lysander Sterling's face. The shadows finally part to reveal a sharp, intelligent expression and a knowing smirk playing on his lips. One of his eyebrows is raised slightly, and his eyes, a cool grey, seem to look right through Elara's weak excuse. The dramatic, low lighting from the side carves out his handsome features, creating an aura of both charisma and danger. He is entirely unconvinced and clearly enjoying her discomfort.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "close_up",
+            "mood": "mysterious",
+            "height_hint": "standard",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg06.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg05.jpg",
+              "webtoons/the_last_constellation_v2/assets/characters/lysander_sterling.png"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x600 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. close up shot. A piercing close-up on Lysander Sterling's face. The shadows finally part to reveal a sharp, intelligent expression and a knowing smirk playing on his lips. One of his eyebrows is raised slightly, and his eyes, a cool grey, seem to look right through Elara's weak excuse. The dramatic, low lighting from the side carves out his handsome features, creating an aura of both charisma and danger. He is entirely unconvinced and clearly enjoying her discomfort.. REFERENCE IMAGES PROVIDED: Image 1: Previous scene (ch3_s1_seg06) - USE FOR lysander_sterling CLOTHING/APPEARANCE | Image 2: Previous scene (ch3_s1_seg05) - USE FOR lysander_sterling CLOTHING/APPEARANCE | Image 3: Character reference for Lysander Sterling - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. CRITICAL: For clothing and appearance, follow the PREVIOUS SCENE IMAGES exactly - characters must wear the SAME clothing as shown in those images. Use character reference sheets ONLY for facial features and identity, NOT for clothing. mysterious mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 600px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg07.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s1_seg07.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 600
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 2487,
+            "completion_tokens": 1536,
+            "total_tokens": 4023,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 313,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 416
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        },
+        {
+          "success": true,
+          "segment_id": "ch3_s1_seg08",
+          "timestamp": "2025-11-22T23:27:13.643577",
+          "input_params": {
+            "description": "A dramatic medium shot captures the tense power dynamic. Lysander leans forward, placing his free hand firmly on the table, right beside the book, his body invading her personal space. Elara recoils, pressing herself back into her chair, her path of escape now blocked. The composition is deliberately unbalanced, with Lysander's dark suit jacket dominating the frame. The background shelves blur into an oppressive darkness, trapping them together in this confrontation.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "medium",
+            "mood": "tense",
+            "height_hint": "dramatic",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg07.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg06.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg05.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg04.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg03.jpg",
+              "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png",
+              "webtoons/the_last_constellation_v2/assets/characters/lysander_sterling.png"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x1200 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. medium shot. A dramatic medium shot captures the tense power dynamic. Lysander leans forward, placing his free hand firmly on the table, right beside the book, his body invading her personal space. Elara recoils, pressing herself back into her chair, her path of escape now blocked. The composition is deliberately unbalanced, with Lysander's dark suit jacket dominating the frame. The background shelves blur into an oppressive darkness, trapping them together in this confrontation.. REFERENCE IMAGES PROVIDED: Image 1: Previous scene (ch3_s1_seg07) - USE FOR lysander_sterling CLOTHING/APPEARANCE | Image 2: Previous scene (ch3_s1_seg06) - USE FOR elara_vance, lysander_sterling CLOTHING/APPEARANCE | Image 3: Previous scene (ch3_s1_seg05) - USE FOR elara_vance, lysander_sterling CLOTHING/APPEARANCE | Image 4: Previous scene (ch3_s1_seg04) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 5: Previous scene (ch3_s1_seg03) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 6: Character reference for Elara Vance - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING | Image 7: Character reference for Lysander Sterling - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. CRITICAL: For clothing and appearance, follow the PREVIOUS SCENE IMAGES exactly - characters must wear the SAME clothing as shown in those images. Use character reference sheets ONLY for facial features and identity, NOT for clothing. tense mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 1200px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s1_seg08.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s1_seg08.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 1200
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 4769,
+            "completion_tokens": 1393,
+            "total_tokens": 6162,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 429,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 273
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        }
+      ]
+    },
+    {
+      "scene_id": "ch3_s2",
+      "title": "The Whisper Market",
+      "location_id": "the_nebula_lounge",
+      "segments": [
+        {
+          "success": true,
+          "segment_id": "ch3_s2_seg01",
+          "timestamp": "2025-11-22T23:28:05.344031",
+          "input_params": {
+            "description": "An extreme wide shot captures The Nebula Lounge, a clandestine market hidden within the cavernous, forgotten opulence of an abandoned subway station. Arcane lanterns cast a dim, multi-colored glow on strange patrons\u2014shadowy figures and beings of faint light\u2014bartering over glowing artifacts at makeshift stalls. The air is thick with mystery and unspoken power, with celestial patterns faintly visible on the arched tile ceiling, suggesting a space existing between worlds. The atmosphere is hushed and secretive.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "extreme_wide",
+            "mood": "mysterious",
+            "height_hint": "standard",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/locations/the_nebula_lounge.jpg"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x600 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. extreme wide shot. An extreme wide shot captures The Nebula Lounge, a clandestine market hidden within the cavernous, forgotten opulence of an abandoned subway station. Arcane lanterns cast a dim, multi-colored glow on strange patrons\u2014shadowy figures and beings of faint light\u2014bartering over glowing artifacts at makeshift stalls. The air is thick with mystery and unspoken power, with celestial patterns faintly visible on the arched tile ceiling, suggesting a space existing between worlds. The atmosphere is hushed and secretive.. REFERENCE IMAGES PROVIDED: Image 1: Location/background reference for the_nebula_lounge. mysterious mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 600px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s2_seg01.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s2_seg01.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 600
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 727,
+            "completion_tokens": 1567,
+            "total_tokens": 2294,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 211,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 194
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        },
+        {
+          "success": true,
+          "segment_id": "ch3_s2_seg02",
+          "timestamp": "2025-11-22T23:29:46.297448",
+          "input_params": {
+            "description": "From a low, worms-eye view, Altair makes his entrance. His imposing figure, clad in a long, impeccably tailored black coat, parts the crowd effortlessly. Other patrons instinctively recoil, their forms dissolving into shadow or averting their gazes. The camera angle emphasizes his dominance and the chilling aura that surrounds him. His polished shoes click silently on the grimy platform floor, the only sound in the suddenly quiet lounge. His expression is one of cold, unwavering purpose.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "worms_eye",
+            "mood": "tense",
+            "height_hint": "standard",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/locations/the_nebula_lounge.jpg",
+              "webtoons/the_last_constellation_v2/assets/characters/altair_blackwood.png"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x600 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. worms eye shot. From a low, worms-eye view, Altair makes his entrance. His imposing figure, clad in a long, impeccably tailored black coat, parts the crowd effortlessly. Other patrons instinctively recoil, their forms dissolving into shadow or averting their gazes. The camera angle emphasizes his dominance and the chilling aura that surrounds him. His polished shoes click silently on the grimy platform floor, the only sound in the suddenly quiet lounge. His expression is one of cold, unwavering purpose.. REFERENCE IMAGES PROVIDED: Image 1: Location/background reference for the_nebula_lounge | Image 2: Character reference for Altair (The Void Walker) - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. tense mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 600px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s2_seg02.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s2_seg02.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 600
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 1013,
+            "completion_tokens": 1750,
+            "total_tokens": 2763,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 239,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 341
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        },
+        {
+          "success": false,
+          "segment_id": "ch3_s2_seg03",
+          "timestamp": "2025-11-22T23:31:01.720483",
+          "input_params": {},
+          "prompt": "",
+          "output_path": "",
+          "raw_path": "",
+          "dimensions": {},
+          "model_used": "",
+          "usage": {},
+          "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        },
+        {
+          "success": false,
+          "segment_id": "ch3_s2_seg04",
+          "timestamp": "2025-11-22T23:32:10.089025",
+          "input_params": {},
+          "prompt": "",
+          "output_path": "",
+          "raw_path": "",
+          "dimensions": {},
+          "model_used": "",
+          "usage": {},
+          "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        },
+        {
+          "success": true,
+          "segment_id": "ch3_s2_seg05",
+          "timestamp": "2025-11-22T23:34:01.517160",
+          "input_params": {
+            "description": "An extreme close-up on Altair's gloved hand as it slowly clenches into a fist on the table. As his fingers tighten, veins of pure darkness, like black lightning, crackle across the stone surface, emanating from his knuckles. The sound is sharp and violent, drawing the attention of the entire lounge. It is a quiet, controlled, but overwhelmingly menacing display of power. The Broker flinches violently, his resolve completely shattering under the silent threat.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "extreme_close_up",
+            "mood": "tense",
+            "height_hint": "short",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/locations/the_nebula_lounge.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s2_seg02.jpg",
+              "webtoons/the_last_constellation_v2/assets/characters/altair_blackwood.png"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x400 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. extreme close up shot. An extreme close-up on Altair's gloved hand as it slowly clenches into a fist on the table. As his fingers tighten, veins of pure darkness, like black lightning, crackle across the stone surface, emanating from his knuckles. The sound is sharp and violent, drawing the attention of the entire lounge. It is a quiet, controlled, but overwhelmingly menacing display of power. The Broker flinches violently, his resolve completely shattering under the silent threat.. REFERENCE IMAGES PROVIDED: Image 1: Location/background reference for the_nebula_lounge | Image 2: Previous scene (ch3_s2_seg02) - USE FOR altair_blackwood CLOTHING/APPEARANCE | Image 3: Character reference for Altair (The Void Walker) - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. CRITICAL: For clothing and appearance, follow the PREVIOUS SCENE IMAGES exactly - characters must wear the SAME clothing as shown in those images. Use character reference sheets ONLY for facial features and identity, NOT for clothing. tense mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 400px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s2_seg05.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s2_seg05.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 400
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 1348,
+            "completion_tokens": 1560,
+            "total_tokens": 2908,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 316,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 200
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        },
+        {
+          "success": true,
+          "segment_id": "ch3_s2_seg06",
+          "timestamp": "2025-11-22T23:35:18.289733",
+          "input_params": {
+            "description": "A dramatic, vertical composition shows a shimmering, life-sized magical projection of Elara forming in the air above the table. Composed of glowing data and whispered secrets, the image is slightly translucent. It captures her in her attic studio, focused intently on a sketchbook, a stray strand of hair falling across her face. She is completely unaware of being watched. Altair stands before the image, his head tilted as he gazes at her ethereal form with an intense, unreadable expression.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "medium_wide",
+            "mood": "mysterious",
+            "height_hint": "dramatic",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/locations/the_nebula_lounge.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s2_seg05.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s2_seg02.jpg",
+              "webtoons/the_last_constellation_v2/assets/characters/altair_blackwood.png",
+              "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x1200 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. medium wide shot. A dramatic, vertical composition shows a shimmering, life-sized magical projection of Elara forming in the air above the table. Composed of glowing data and whispered secrets, the image is slightly translucent. It captures her in her attic studio, focused intently on a sketchbook, a stray strand of hair falling across her face. She is completely unaware of being watched. Altair stands before the image, his head tilted as he gazes at her ethereal form with an intense, unreadable expression.. REFERENCE IMAGES PROVIDED: Image 1: Location/background reference for the_nebula_lounge | Image 2: Previous scene (ch3_s2_seg05) - USE FOR altair_blackwood CLOTHING/APPEARANCE | Image 3: Previous scene (ch3_s2_seg02) - USE FOR altair_blackwood CLOTHING/APPEARANCE | Image 4: Character reference for Altair (The Void Walker) - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING | Image 5: Character reference for Elara Vance - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. CRITICAL: For clothing and appearance, follow the PREVIOUS SCENE IMAGES exactly - characters must wear the SAME clothing as shown in those images. Use character reference sheets ONLY for facial features and identity, NOT for clothing. mysterious mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 1200px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s2_seg06.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s2_seg06.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 1200
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 1924,
+            "completion_tokens": 1629,
+            "total_tokens": 3553,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 376,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 249
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        },
+        {
+          "success": true,
+          "segment_id": "ch3_s2_seg07",
+          "timestamp": "2025-11-22T23:36:21.215276",
+          "input_params": {
+            "description": "A tight close-up on Altair\u2019s face, half-lit by the ethereal blue glow of Elara's projection. His dark eyes are narrowed, reflecting the magical image as he studies every detail of her face with sharp, predatory focus. His expression is a cold mask of concentration, but there's a flicker of profound curiosity in his gaze. The soft light contrasts with the harsh, defined lines of his features, creating an atmosphere of dangerous obsession. The background is completely black.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "close_up",
+            "mood": "tense",
+            "height_hint": "tall",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/locations/the_nebula_lounge.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s2_seg06.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s2_seg05.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s2_seg02.jpg",
+              "webtoons/the_last_constellation_v2/assets/characters/altair_blackwood.png",
+              "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x900 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. close up shot. A tight close-up on Altair\u2019s face, half-lit by the ethereal blue glow of Elara's projection. His dark eyes are narrowed, reflecting the magical image as he studies every detail of her face with sharp, predatory focus. His expression is a cold mask of concentration, but there's a flicker of profound curiosity in his gaze. The soft light contrasts with the harsh, defined lines of his features, creating an atmosphere of dangerous obsession. The background is completely black.. REFERENCE IMAGES PROVIDED: Image 1: Location/background reference for the_nebula_lounge | Image 2: Previous scene (ch3_s2_seg06) - USE FOR elara_vance, altair_blackwood CLOTHING/APPEARANCE | Image 3: Previous scene (ch3_s2_seg05) - USE FOR altair_blackwood CLOTHING/APPEARANCE | Image 4: Previous scene (ch3_s2_seg02) - USE FOR altair_blackwood CLOTHING/APPEARANCE | Image 5: Character reference for Altair (The Void Walker) - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING | Image 6: Character reference for Elara Vance - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. CRITICAL: For clothing and appearance, follow the PREVIOUS SCENE IMAGES exactly - characters must wear the SAME clothing as shown in those images. Use character reference sheets ONLY for facial features and identity, NOT for clothing. tense mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 900px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s2_seg07.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s2_seg07.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 900
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 2221,
+            "completion_tokens": 1563,
+            "total_tokens": 3784,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 415,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 220
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        },
+        {
+          "success": true,
+          "segment_id": "ch3_s2_seg08",
+          "timestamp": "2025-11-22T23:37:37.279161",
+          "input_params": {
+            "description": "A wide shot from across the lounge shows Altair turning his back and walking away without another word. His long coat billows behind him, a swath of pure darkness against the lounge's dim lighting. The magical projection of Elara dissolves into fading motes of light, leaving the Whisper Broker slumped and trembling at his table. Altair's silhouette is framed by the archway of the lounge exit as he departs, leaving an unnerving silence in his wake.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "wide",
+            "mood": "melancholic",
+            "height_hint": "standard",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/locations/the_nebula_lounge.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s2_seg07.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s2_seg06.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s2_seg05.jpg",
+              "webtoons/the_last_constellation_v2/assets/characters/altair_blackwood.png"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x600 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. wide shot. A wide shot from across the lounge shows Altair turning his back and walking away without another word. His long coat billows behind him, a swath of pure darkness against the lounge's dim lighting. The magical projection of Elara dissolves into fading motes of light, leaving the Whisper Broker slumped and trembling at his table. Altair's silhouette is framed by the archway of the lounge exit as he departs, leaving an unnerving silence in his wake.. REFERENCE IMAGES PROVIDED: Image 1: Location/background reference for the_nebula_lounge | Image 2: Previous scene (ch3_s2_seg07) - USE FOR altair_blackwood CLOTHING/APPEARANCE | Image 3: Previous scene (ch3_s2_seg06) - USE FOR altair_blackwood CLOTHING/APPEARANCE | Image 4: Previous scene (ch3_s2_seg05) - USE FOR altair_blackwood CLOTHING/APPEARANCE | Image 5: Character reference for Altair (The Void Walker) - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. CRITICAL: For clothing and appearance, follow the PREVIOUS SCENE IMAGES exactly - characters must wear the SAME clothing as shown in those images. Use character reference sheets ONLY for facial features and identity, NOT for clothing. melancholic mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 600px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s2_seg08.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s2_seg08.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 600
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 3599,
+            "completion_tokens": 1442,
+            "total_tokens": 5041,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 365,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 322
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        }
+      ]
+    },
+    {
+      "scene_id": "ch3_s3",
+      "title": "Cornered by the Void",
+      "location_id": "st_judes_sculpture_hall",
+      "segments": [
+        {
+          "success": true,
+          "segment_id": "ch3_s3_seg01",
+          "timestamp": "2025-11-22T23:38:39.493609",
+          "input_params": {
+            "description": "A worm's eye view from the rain-slicked cobblestones of a narrow, deserted alley behind the university. Towering, dark brick walls rise on either side, creating a claustrophobic canyon against a churning, bruised-purple storm sky. A single, antique gas lamp sputters, casting a weak, oily yellow light onto the wet ground and reflecting in growing puddles. The atmosphere is heavy, oppressive, and charged with the feeling of an impending storm, setting a foreboding tone for the confrontation to come.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "worms_eye",
+            "mood": "mysterious",
+            "height_hint": "tall",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/locations/st_judes_sculpture_hall.jpg"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x900 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. worms eye shot. A worm's eye view from the rain-slicked cobblestones of a narrow, deserted alley behind the university. Towering, dark brick walls rise on either side, creating a claustrophobic canyon against a churning, bruised-purple storm sky. A single, antique gas lamp sputters, casting a weak, oily yellow light onto the wet ground and reflecting in growing puddles. The atmosphere is heavy, oppressive, and charged with the feeling of an impending storm, setting a foreboding tone for the confrontation to come.. REFERENCE IMAGES PROVIDED: Image 1: Location/background reference for st_judes_sculpture_hall. mysterious mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 900px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg01.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s3_seg01.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 900
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 1308,
+            "completion_tokens": 1399,
+            "total_tokens": 2707,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 218,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 279
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        },
+        {
+          "success": true,
+          "segment_id": "ch3_s3_seg02",
+          "timestamp": "2025-11-22T23:39:40.961776",
+          "input_params": {
+            "description": "An extreme close-up on Elara\u2019s face, dramatically lit from below by an unseen source, casting sharp shadows upwards. Her eyes are wide with primal fear, pupils contracted, reflecting the ominous darkness before her. Raindrops cling to her eyelashes and trace paths down her pale cheeks, mixing with the start of tears. Her breath is a visible mist in the cold air, lips parted in a silent gasp of terror. The focus is tight, blurring the wet brick wall just behind her, emphasizing her complete isolation and panic.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "extreme_close_up",
+            "mood": "horror",
+            "height_hint": "standard",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/locations/st_judes_sculpture_hall.jpg",
+              "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x600 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. extreme close up shot. An extreme close-up on Elara\u2019s face, dramatically lit from below by an unseen source, casting sharp shadows upwards. Her eyes are wide with primal fear, pupils contracted, reflecting the ominous darkness before her. Raindrops cling to her eyelashes and trace paths down her pale cheeks, mixing with the start of tears. Her breath is a visible mist in the cold air, lips parted in a silent gasp of terror. The focus is tight, blurring the wet brick wall just behind her, emphasizing her complete isolation and panic.. REFERENCE IMAGES PROVIDED: Image 1: Location/background reference for st_judes_sculpture_hall | Image 2: Character reference for Elara Vance - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. horror mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 600px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg02.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s3_seg02.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 600
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 1022,
+            "completion_tokens": 1613,
+            "total_tokens": 2635,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 248,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 228
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        },
+        {
+          "success": true,
+          "segment_id": "ch3_s3_seg03",
+          "timestamp": "2025-11-22T23:41:10.094999",
+          "input_params": {
+            "description": "A low-angle medium shot reveals Altair standing before Elara, his form cloaked in an unnatural darkness that seems to absorb the faint lamplight. His shadow stretches long and sharp, pinning Elara's smaller form against the wall like a spear. Dressed in impeccable, dark modern clothing, the air around him shimmers with a cosmic void, hints of distant starlight glinting in the abyss. His expression is cold, intense, and utterly inhuman. Rain hisses and evaporates just before it touches his clothes, defying the downpour around him.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "medium",
+            "mood": "tense",
+            "height_hint": "dramatic",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/locations/st_judes_sculpture_hall.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg02.jpg",
+              "webtoons/the_last_constellation_v2/assets/characters/altair_blackwood.png",
+              "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x1200 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. medium shot. A low-angle medium shot reveals Altair standing before Elara, his form cloaked in an unnatural darkness that seems to absorb the faint lamplight. His shadow stretches long and sharp, pinning Elara's smaller form against the wall like a spear. Dressed in impeccable, dark modern clothing, the air around him shimmers with a cosmic void, hints of distant starlight glinting in the abyss. His expression is cold, intense, and utterly inhuman. Rain hisses and evaporates just before it touches his clothes, defying the downpour around him.. REFERENCE IMAGES PROVIDED: Image 1: Location/background reference for st_judes_sculpture_hall | Image 2: Previous scene (ch3_s3_seg02) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 3: Character reference for Altair (The Void Walker) - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING | Image 4: Character reference for Elara Vance - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. CRITICAL: For clothing and appearance, follow the PREVIOUS SCENE IMAGES exactly - characters must wear the SAME clothing as shown in those images. Use character reference sheets ONLY for facial features and identity, NOT for clothing. tense mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 1200px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg03.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s3_seg03.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 1200
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 1652,
+            "completion_tokens": 1746,
+            "total_tokens": 3398,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 362,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 264
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        },
+        {
+          "success": true,
+          "segment_id": "ch3_s3_seg04",
+          "timestamp": "2025-11-22T23:42:17.910413",
+          "input_params": {
+            "description": "An over-the-shoulder shot from behind Altair, looking down at Elara. His broad shoulder and the dark fabric of his coat dominate the foreground, framing her trapped figure. She is pressed hard against the rough, rain-soaked brick wall, her hands flattened against it as if trying to push through the stone. Her face is a mask of disbelief and fear, upturned towards his intimidating presence. The composition makes her appear small and helpless, emphasizing the suffocating power dynamic between them in the narrow, dark alley.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "over_shoulder",
+            "mood": "tense",
+            "height_hint": "standard",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/locations/st_judes_sculpture_hall.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg03.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg02.jpg",
+              "webtoons/the_last_constellation_v2/assets/characters/altair_blackwood.png",
+              "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x600 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. over shoulder shot. An over-the-shoulder shot from behind Altair, looking down at Elara. His broad shoulder and the dark fabric of his coat dominate the foreground, framing her trapped figure. She is pressed hard against the rough, rain-soaked brick wall, her hands flattened against it as if trying to push through the stone. Her face is a mask of disbelief and fear, upturned towards his intimidating presence. The composition makes her appear small and helpless, emphasizing the suffocating power dynamic between them in the narrow, dark alley.. REFERENCE IMAGES PROVIDED: Image 1: Location/background reference for st_judes_sculpture_hall | Image 2: Previous scene (ch3_s3_seg03) - USE FOR elara_vance, altair_blackwood CLOTHING/APPEARANCE | Image 3: Previous scene (ch3_s3_seg02) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 4: Character reference for Altair (The Void Walker) - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING | Image 5: Character reference for Elara Vance - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. CRITICAL: For clothing and appearance, follow the PREVIOUS SCENE IMAGES exactly - characters must wear the SAME clothing as shown in those images. Use character reference sheets ONLY for facial features and identity, NOT for clothing. tense mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 600px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg04.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s3_seg04.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 600
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 1939,
+            "completion_tokens": 1852,
+            "total_tokens": 3791,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 391,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 369
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        },
+        {
+          "success": true,
+          "segment_id": "ch3_s3_seg05",
+          "timestamp": "2025-11-22T23:43:31.722551",
+          "input_params": {
+            "description": "A tight close-up on Elara's face, angled from the side. Her expression is a frantic mix of denial and terror, shaking her head slightly as hair, plastered to her skin by the rain, whips across her cheek. Her jaw is tense, teeth nearly chattering from cold and fear as she forces out a stammered reply. The background is a dark, out-of-focus blur of wet brick and deep shadow, isolating her completely in her terror. The lighting is harsh and cold, highlighting the panic in her wide, pleading eyes.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "close_up",
+            "mood": "sad",
+            "height_hint": "standard",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/locations/st_judes_sculpture_hall.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg04.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg03.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg02.jpg",
+              "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x600 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. close up shot. A tight close-up on Elara's face, angled from the side. Her expression is a frantic mix of denial and terror, shaking her head slightly as hair, plastered to her skin by the rain, whips across her cheek. Her jaw is tense, teeth nearly chattering from cold and fear as she forces out a stammered reply. The background is a dark, out-of-focus blur of wet brick and deep shadow, isolating her completely in her terror. The lighting is harsh and cold, highlighting the panic in her wide, pleading eyes.. REFERENCE IMAGES PROVIDED: Image 1: Location/background reference for st_judes_sculpture_hall | Image 2: Previous scene (ch3_s3_seg04) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 3: Previous scene (ch3_s3_seg03) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 4: Previous scene (ch3_s3_seg02) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 5: Character reference for Elara Vance - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. CRITICAL: For clothing and appearance, follow the PREVIOUS SCENE IMAGES exactly - characters must wear the SAME clothing as shown in those images. Use character reference sheets ONLY for facial features and identity, NOT for clothing. sad mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 600px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg05.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s3_seg05.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 600
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 1947,
+            "completion_tokens": 1682,
+            "total_tokens": 3629,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 399,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 287
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        },
+        {
+          "success": true,
+          "segment_id": "ch3_s3_seg06",
+          "timestamp": "2025-11-22T23:44:33.601084",
+          "input_params": {
+            "description": "A low-angle shot captures Altair leaning forward, bracing one hand against the wall beside Elara's head, boxing her in completely. His face is cast in deep shadow, but his eyes seem to hold a faint, cold light, like distant supernovas. A condescending, almost cruel smirk touches his lips as he looms over her. The darkness around him seems to intensify, the air crackling with unseen energy. The composition is deliberately unbalanced, making him feel overwhelmingly powerful and menacing as he invades her personal space.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "medium",
+            "mood": "tense",
+            "height_hint": "tall",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/locations/st_judes_sculpture_hall.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg05.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg04.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg03.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg02.jpg",
+              "webtoons/the_last_constellation_v2/assets/characters/altair_blackwood.png",
+              "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x900 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. medium shot. A low-angle shot captures Altair leaning forward, bracing one hand against the wall beside Elara's head, boxing her in completely. His face is cast in deep shadow, but his eyes seem to hold a faint, cold light, like distant supernovas. A condescending, almost cruel smirk touches his lips as he looms over her. The darkness around him seems to intensify, the air crackling with unseen energy. The composition is deliberately unbalanced, making him feel overwhelmingly powerful and menacing as he invades her personal space.. REFERENCE IMAGES PROVIDED: Image 1: Location/background reference for st_judes_sculpture_hall | Image 2: Previous scene (ch3_s3_seg05) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 3: Previous scene (ch3_s3_seg04) - USE FOR elara_vance, altair_blackwood CLOTHING/APPEARANCE | Image 4: Previous scene (ch3_s3_seg03) - USE FOR elara_vance, altair_blackwood CLOTHING/APPEARANCE | Image 5: Previous scene (ch3_s3_seg02) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 6: Character reference for Altair (The Void Walker) - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING | Image 7: Character reference for Elara Vance - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. CRITICAL: For clothing and appearance, follow the PREVIOUS SCENE IMAGES exactly - characters must wear the SAME clothing as shown in those images. Use character reference sheets ONLY for facial features and identity, NOT for clothing. tense mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 900px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg06.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s3_seg06.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 900
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 2528,
+            "completion_tokens": 1665,
+            "total_tokens": 4193,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 464,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 268
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        },
+        {
+          "success": true,
+          "segment_id": "ch3_s3_seg07",
+          "timestamp": "2025-11-22T23:46:08.737704",
+          "input_params": {
+            "description": "An intense extreme close-up on Altair's eyes. They are not human; they are twin pools of absolute void, flecked with the cold, distant light of dying galaxies. The camera is so tight that the tiny, warped reflection of Elara's terrified face is visible in the center of one of his pupils. The focus is razor-sharp on the otherworldly nature of his gaze, while everything else blurs into an inky blackness. The image is suffocating, conveying his immense power and singular, predatory focus on his question.",
+            "art_style": "manhwa",
+            "color_palette": "vibrant",
+            "shot_type": "extreme_close_up",
+            "mood": "horror",
+            "height_hint": "standard",
+            "canvas_width": 800,
+            "characters": null,
+            "reference_images": [
+              "webtoons/the_last_constellation_v2/assets/locations/st_judes_sculpture_hall.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg06.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg05.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg04.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg03.jpg",
+              "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg02.jpg",
+              "webtoons/the_last_constellation_v2/assets/characters/altair_blackwood.png",
+              "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png"
+            ],
+            "model": "hard"
+          },
+          "prompt": "Draw on the provided 800x600 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. extreme close up shot. An intense extreme close-up on Altair's eyes. They are not human; they are twin pools of absolute void, flecked with the cold, distant light of dying galaxies. The camera is so tight that the tiny, warped reflection of Elara's terrified face is visible in the center of one of his pupils. The focus is razor-sharp on the otherworldly nature of his gaze, while everything else blurs into an inky blackness. The image is suffocating, conveying his immense power and singular, predatory focus on his question.. REFERENCE IMAGES PROVIDED: Image 1: Location/background reference for st_judes_sculpture_hall | Image 2: Previous scene (ch3_s3_seg06) - USE FOR elara_vance, altair_blackwood CLOTHING/APPEARANCE | Image 3: Previous scene (ch3_s3_seg05) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 4: Previous scene (ch3_s3_seg04) - USE FOR elara_vance, altair_blackwood CLOTHING/APPEARANCE | Image 5: Previous scene (ch3_s3_seg03) - USE FOR elara_vance, altair_blackwood CLOTHING/APPEARANCE | Image 6: Previous scene (ch3_s3_seg02) - USE FOR elara_vance CLOTHING/APPEARANCE | Image 7: Character reference for Altair (The Void Walker) - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING | Image 8: Character reference for Elara Vance - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. CRITICAL: For clothing and appearance, follow the PREVIOUS SCENE IMAGES exactly - characters must wear the SAME clothing as shown in those images. Use character reference sheets ONLY for facial features and identity, NOT for clothing. horror mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 600px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+          "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/ch3_s3_seg07.jpg",
+          "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch3/raw/ch3_s3_seg07.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 600
+          },
+          "model_used": "gemini-3-pro-image-preview",
+          "usage": {
+            "prompt_tokens": 5352,
+            "completion_tokens": 1480,
+            "total_tokens": 6832,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 482,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "text_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 360
+            },
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "input_tokens_details": null,
+            "output_tokens_details": null,
+            "claude_cache_creation_5_m_tokens": 0,
+            "claude_cache_creation_1_h_tokens": 0
+          },
+          "error": ""
+        }
+      ]
+    }
+  ],
+  "output_dir": "webtoons/the_last_constellation_v2/assets/chapters/ch3",
+  "metadata_dir": "webtoons/the_last_constellation_v2/assets/chapters/ch3/metadata"
+}

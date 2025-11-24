@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "character_id": "lysander_sterling",
+  "character_name": "Lysander Sterling",
+  "timestamp": "2025-11-23T09:43:25.450572",
+  "input_params": {
+    "name": "Lysander Sterling",
+    "visual_traits": "Male, looks late 20s, lean androgynous elegance, shoulder-length platinum silver hair tied half-up with a black ribbon, sharp fox-like facial features, heterochromia eyes (one emerald green, one sapphire blue) hidden behind thin gold wire-rimmed glasses, wearing a burgundy velvet blazer over a silk ruffle shirt, black fitted trousers, multiple gold rings on long fingers, sly smirk.",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "pose": "bust",
+    "expression": "confident",
+    "background": "simple gradient dark blue to black",
+    "model": "hard"
+  },
+  "prompt": "Character reference sheet for webtoon production. manhwa art style. vibrant color palette. Character: Lysander Sterling. Key visual traits to emphasize: Male, looks late 20s, lean androgynous elegance, shoulder-length platinum silver hair tied half-up with a black ribbon, sharp fox-like facial features, heterochromia eyes (one emerald green, one sapphire blue) hidden behind thin gold wire-rimmed glasses, wearing a burgundy velvet blazer over a silk ruffle shirt, black fitted trousers, multiple gold rings on long fingers, sly smirk.. Pose: bust shot from chest up, front facing. Expression: confident. Background: simple gradient dark blue to black, no environment details. Clean lines, professional character design. Consistent proportions for repeated use in scenes. Focus on distinguishing features for visual consistency. No text, no watermarks, no logos",
+  "output_path": "webtoons/the_last_constellation_v2/assets/characters/lysander_sterling.png",
+  "model_used": "gemini-3-pro-image-preview",
+  "usage": {
+    "prompt_tokens": 175,
+    "completion_tokens": 1464,
+    "total_tokens": 1639,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 175,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 344
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "output_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  },
+  "error": ""
+}

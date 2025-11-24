@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "segment_id": "ch1_s2_seg01",
+  "timestamp": "2025-11-22T20:26:21.640628",
+  "input_params": {
+    "description": "High-angle establishing shot of St. Jude's Sculpture Hall. Afternoon sunlight pours through tall windows, casting long shadows between rows of white marble statues and plaster busts. Students mill about in soft focus. Elara sits alone on a wooden bench in the lower third, sketchbook in lap, a small figure dwarfed by the classical grandeur.",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "shot_type": "extreme_wide",
+    "mood": "neutral",
+    "height_hint": "tall",
+    "canvas_width": 800,
+    "characters": null,
+    "reference_images": [
+      "webtoons/the_last_constellation_v2/assets/locations/st_judes_sculpture_hall.jpg",
+      "webtoons/the_last_constellation_v2/assets/characters/elara_vance.png"
+    ],
+    "model": "hard"
+  },
+  "prompt": "Draw on the provided 800x900 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. extreme wide shot. High-angle establishing shot of St. Jude's Sculpture Hall. Afternoon sunlight pours through tall windows, casting long shadows between rows of white marble statues and plaster busts. Students mill about in soft focus. Elara sits alone on a wooden bench in the lower third, sketchbook in lap, a small figure dwarfed by the classical grandeur.. neutral mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 900px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+  "output_path": "webtoons/the_last_constellation_v2/assets/chapters/ch1/ch1_s2_seg01.jpg",
+  "raw_path": "webtoons/the_last_constellation_v2/assets/chapters/ch1/raw/ch1_s2_seg01.jpg",
+  "dimensions": {
+    "width": 800,
+    "height": 900
+  },
+  "model_used": "gemini-3-pro-image-preview",
+  "usage": {
+    "prompt_tokens": 935,
+    "completion_tokens": 1667,
+    "total_tokens": 2602,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 161,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 279
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "output_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  },
+  "error": ""
+}

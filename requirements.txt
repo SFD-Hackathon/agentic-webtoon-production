@@ -1,0 +1,33 @@
+# Agentic Webtoon Production - Python Dependencies
+
+# Pydantic for schema validation and LLM structured output
+pydantic>=2.5.0
+
+# HTTP requests
+requests>=2.31.0
+
+# Google Gemini API
+google-generativeai>=0.5.0
+
+# Image processing
+Pillow>=10.0.0
+
+# AWS SDK for R2 (S3-compatible)
+boto3>=1.34.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# JSON schema validation
+jsonschema>=4.20.0
+
+# CLI utilities
+click>=8.1.0
+rich>=13.0.0
+
+# Optional: OpenAI
+openai>=1.0.0
+
+# Optional: async support
+aiohttp>=3.9.0
+aiofiles>=23.0.0

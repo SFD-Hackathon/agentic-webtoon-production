@@ -1,0 +1,2938 @@
+{
+  "id": "the_last_constellation_v2",
+  "title": "The Last Constellation",
+  "description": "A struggling art student discovers she can see the true forms of ancient gods hiding among humans - and the most powerful god of all has just noticed her looking back.",
+  "premise": "A struggling art student discovers she can see the true forms of ancient gods hiding among humans - and the most powerful god of all has just noticed her looking back.",
+  "style": {
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "line_weight": "medium",
+    "shading_style": "cel",
+    "canvas_width": 800,
+    "background_style": "detailed"
+  },
+  "characters": [
+    {
+      "id": "elara_vance",
+      "name": "Elara Vance",
+      "description": "A sleep-deprived, cynicism-fueled oil painting major at the brink of academic probation. She believes she is hallucinating due to stress, but she actually possesses the 'Gods' Eye,' an ancient curse allowing her to see the celestial forms hidden beneath human disguises. She is messy, wildly creative, and fiercely protective of her personal space.",
+      "visual_traits": "Female, early 20s, messy auburn hair tied in a loose chaotic bun with stray strands falling over face, distinct hazel eyes with unnatural glowing golden rings around the pupils, pale skin with visible colorful oil paint smudges on her cheek and hands, wearing an oversized beige cable-knit cardigan hanging off one shoulder, black leggings, worn-out white canvas sneakers, carrying a battered large sketchbook, tired expression with dark undereye circles.",
+      "age": "21",
+      "main": true,
+      "first_name": "Elara",
+      "last_name": "Vance",
+      "nickname": null
+    },
+    {
+      "id": "altair_blackwood",
+      "name": "Altair (The Void Walker)",
+      "description": "The physical manifestation of the Void between stars, currently masquerading as a reclusive, wealthy philanthropist. He is the most powerful entity on Earth. Cold, stoic, and terrifyingly calm, he finds humanity boring until Elara makes direct eye contact with him across a crowded subway platform.",
+      "visual_traits": "Male, looks mid-20s, tall and imposing broad-shouldered build, alabaster pale skin, jet black hair styled in a sleek modern undercut with bangs slightly over eyes, piercing iridescent violet eyes that look like deep space nebulas, wearing a sharp charcoal grey three-piece suit with a high collar shirt, a silver lapel pin shaped like a fractured star, faint dark mist swirling around his ankles, intense unsmiling gaze.",
+      "age": "Unknown",
+      "main": true,
+      "first_name": "Altair",
+      "last_name": null,
+      "nickname": "The Void Walker"
+    },
+    {
+      "id": "lysander_sterling",
+      "name": "Lysander Sterling",
+      "description": "A forgotten trickster god of light and illusions posing as an avant-garde art professor. He is charming, manipulative, and chaotic. He recognizes Elara's power immediately and wants to use her to overthrow Altair's hierarchy. He acts as a dangerous mentor figure.",
+      "visual_traits": "Male, looks late 20s, lean androgynous elegance, shoulder-length platinum silver hair tied half-up with a black ribbon, sharp fox-like facial features, heterochromia eyes (one emerald green, one sapphire blue) hidden behind thin gold wire-rimmed glasses, wearing a burgundy velvet blazer over a silk ruffle shirt, black fitted trousers, multiple gold rings on long fingers, sly smirk.",
+      "age": "Ancient",
+      "main": false,
+      "first_name": "Lysander",
+      "last_name": "Sterling",
+      "nickname": null
+    },
+    {
+      "id": "kora_wilde",
+      "name": "Kora Wilde",
+      "description": "Elara's roommate and a former deity of the hearth who gave up her immortality for the taste of pizza. She serves as the comedic relief and the exposition provider, explaining the god-world to Elara while trying to pay rent working at a coffee shop.",
+      "visual_traits": "Female, looks early 20s, curvy athletic build, warm deep brown skin, vibrant pink hair styled in twin space buns, bright amber eyes, wearing a neon yellow crop top under denim overalls, colorful chunky plastic jewelry, combat boots, holding a bubble tea, energetic and wide-mouthed laughing expression.",
+      "age": "22",
+      "main": false,
+      "first_name": "Kora",
+      "last_name": "Wilde",
+      "nickname": null
+    }
+  ],
+  "locations": [
+    {
+      "id": "elaras_attic_studio",
+      "name": "Elara's Attic Studio",
+      "description": "A cramped but cozy attic apartment with a sharply slanted ceiling and a single, massive skylight that frames the night sky perfectly. The space is chaotic and lived-in, dominated by half-finished canvases, jars of dirty paint water, and sketches taped to the walls. The lighting is warm and intimate, provided by strung fairy lights and a vintage desk lamp, contrasting with the cool blue moonlight often pouring in from above. The floorboards are worn wood, heavily stained with splashes of acrylic and oil paint."
+    },
+    {
+      "id": "the_obsidian_penthouse",
+      "name": "The Obsidian Penthouse",
+      "description": "The residence of the male lead, located at the pinnacle of the city's tallest skyscraper. It is a vast, open-concept space with floor-to-ceiling glass walls offering a panoramic view of the city grid below. The interior design is stark, cold, and majestic, featuring polished black marble floors that reflect the stars like a dark lake. Furniture is minimalist and expensive, accented with gold and deep navy velvet. The atmosphere is silent and air-conditioned, feeling more like a modern temple than a home, with subtle, unnatural motes of light floating near the ceiling."
+    },
+    {
+      "id": "st_judes_sculpture_hall",
+      "name": "St. Jude's University Sculpture Hall",
+      "description": "A high-ceilinged, industrial university hall lined with rows of white plaster busts and classical statues. During the day, it is dusty and sunlit through tall warehouse windows; at night, it becomes a labyrinth of long, eerie shadows. The air is thick with chalk dust and the smell of wet clay. This is the transitional space where the protagonist often studies late, and where the statues sometimes seem to turn their heads in the corner of her vision."
+    },
+    {
+      "id": "the_nebula_lounge",
+      "name": "The Nebula Lounge",
+      "description": "A hidden speakeasy accessible only through a nondescript brick wall in a rainy back alley. Inside, the laws of physics are loose; the ceiling is not a roof but a swirling, live projection of the galaxy. The lighting is dim, bathed in violets and magentas from neon signs written in a forgotten divine language. The bar itself is carved from a single piece of driftwood that looks like bone. It is populated by elegant figures who look human until caught in the reflection of the mirrors, creating a sultry, dangerous, and magical atmosphere."
+    },
+    {
+      "id": "st_judes_coffee_shop",
+      "name": "St. Jude's University Coffee Shop",
+      "description": "A bustling campus coffee shop with large windows letting in warm afternoon sunlight. The space has exposed brick walls, mismatched vintage furniture, and worn wooden floors. Students crowd small tables with laptops and textbooks. The counter displays pastries under glass domes, and the air is thick with the aroma of espresso. Cozy corner booths provide semi-private spots for studying. The atmosphere is warm, mundane, and academically chaotic - a stark contrast to the divine encounters that occur within."
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch1",
+      "number": 1,
+      "title": "The Golden Gaze",
+      "synopsis": "After another sleepless night in her attic studio, Elara heads to the university sculpture hall for her portfolio assignment, plagued by strange visual disturbances. When she locks eyes with a mysterious stranger whose true form blazes like a dark star, she realizes her 'hallucinations' are terrifyingly real\u2014and now something ancient has noticed her looking back.",
+      "scenes": [
+        {
+          "id": "ch1_s1",
+          "sequence": 1,
+          "title": "The Sleepless Artist",
+          "location_id": "elaras_attic_studio",
+          "time_of_day": "early morning",
+          "summary": "Elara pulls an all-nighter in her attic studio, struggling with her portfolio. Her roommate Kora tries to drag her out for coffee, but Elara insists she needs to finish. We see hints of her 'hallucinations' in the distorted figures she paints.",
+          "mood": "neutral",
+          "segments": [
+            {
+              "id": "ch1_s1_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "Wide establishing shot of Elara's attic studio at dawn. Pale blue morning light streams through the skylight, mixing with warm fairy lights strung along exposed beams. The room is cluttered chaos\u2014canvases stacked against walls, paint-stained drop cloths, jars of murky brush water. In the center, Elara sits hunched at an easel, a small figure surrounded by her creative mess.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": "4:47 AM. Eighteen hours without sleep. Portfolio due in five.",
+              "sfx": null,
+              "shot_type": "wide",
+              "mood": "melancholic",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch1_s1_seg02",
+              "sequence": 2,
+              "segment_type": "dialogue",
+              "description": "Medium shot of Elara at her easel. Her auburn hair is escaping its bun, dark circles prominent under her hazel eyes. Paint smudges her cheek and hands. She squints at her canvas with frustration, brush hovering mid-stroke. Coffee cups litter the floor around her feet.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "Why do you keep coming out wrong..."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s1_seg03",
+              "sequence": 3,
+              "segment_type": "reveal",
+              "description": "Close-up of Elara's canvas. The painting should be a simple portrait study, but the figure has warped into something unsettling\u2014multiple overlapping eyes, limbs that bend wrong, a halo of fractured light. It looks like a monster disguised as a person. The brush strokes are frantic, desperate.",
+              "characters": [],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "mysterious",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s1_seg04",
+              "sequence": 4,
+              "segment_type": "dialogue",
+              "description": "Medium shot from doorway. Kora Wilde bursts in, pink hair bouncing, holding two coffee cups. She's wearing bright pajamas, looking impossibly energetic for the hour. Morning light silhouettes her in the doorway. Elara doesn't look up from her easel.",
+              "characters": [
+                "kora_wilde",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "kora_wilde",
+                  "text": "Elara! Have you slept at ALL?"
+                },
+                {
+                  "character_id": "elara_vance",
+                  "text": "Sleep is for people who aren't failing art school."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "neutral",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s1_seg05",
+              "sequence": 5,
+              "segment_type": "dialogue",
+              "description": "Close-up of Kora's face, expression shifting from playful concern to genuine worry as she looks at something off-panel (Elara's painting). Her amber eyes widen slightly. The coffee cups steam in her hands.",
+              "characters": [
+                "kora_wilde"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "kora_wilde",
+                  "text": "El... what is that supposed to be?"
+                },
+                {
+                  "character_id": "elara_vance",
+                  "text": "Professor Kim. For the portrait assignment."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "tense",
+              "height_hint": "short"
+            },
+            {
+              "id": "ch1_s1_seg06",
+              "sequence": 6,
+              "segment_type": "reaction",
+              "description": "Close-up of Elara's face, exhausted and defensive. The golden rings in her hazel eyes catch the morning light strangely, almost glowing. She rubs her temple with paint-stained fingers, leaving a smear of cadmium red near her hairline.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "I know what I saw. I just... can't paint what they want me to see."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s1_seg07",
+              "sequence": 7,
+              "segment_type": "dialogue",
+              "description": "Two-shot of Kora gently placing a coffee cup into Elara's reluctant hand. Kora's expression is warm but firm. The attic's cozy chaos frames them\u2014fairy lights above, paint-splattered floor below.",
+              "characters": [
+                "kora_wilde",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "kora_wilde",
+                  "text": "Okay, monster vision aside\u2014go to the sculpture hall. Sketch something real. Fresh air. Statues that don't move."
+                },
+                {
+                  "character_id": "elara_vance",
+                  "text": "...Fine. But if I fail, I'm blaming you."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "neutral",
+              "height_hint": "standard"
+            }
+          ]
+        },
+        {
+          "id": "ch1_s2",
+          "sequence": 2,
+          "title": "The Sculpture Hall",
+          "location_id": "st_judes_sculpture_hall",
+          "time_of_day": "afternoon",
+          "summary": "Elara sketches in the university gallery, battling exhaustion and her strange visions. Then she sees HIM\u2014Altair Blackwood\u2014and for the first time, sees a true form so overwhelming she can't look away. And he notices.",
+          "mood": "mysterious",
+          "segments": [
+            {
+              "id": "ch1_s2_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "High-angle establishing shot of St. Jude's Sculpture Hall. Afternoon sunlight pours through tall windows, casting long shadows between rows of white marble statues and plaster busts. Students mill about in soft focus. Elara sits alone on a wooden bench in the lower third, sketchbook in lap, a small figure dwarfed by the classical grandeur.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "extreme_wide",
+              "mood": "neutral",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch1_s2_seg02",
+              "sequence": 2,
+              "segment_type": "action",
+              "description": "Over-the-shoulder shot of Elara sketching. Her charcoal moves quickly across the page, capturing a marble bust. The drawing looks normal\u2014clean lines, proper proportions. She pauses, examining her work with cautious hope.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": "Normal. It looks normal. Maybe Kora was right.",
+              "sfx": "SKRITCH SKRITCH",
+              "shot_type": "over_shoulder",
+              "mood": "neutral",
+              "height_hint": "short"
+            },
+            {
+              "id": "ch1_s2_seg03",
+              "sequence": 3,
+              "segment_type": "internal",
+              "description": "Close-up of Elara's face as pain strikes. She winces, pressing her palm to her temple. The background blurs with a subtle chromatic aberration effect\u2014reality glitching at the edges. Her eyes squeeze shut.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": "No. Not now. Not here.",
+              "sfx": "THROB",
+              "shot_type": "close_up",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s2_seg04",
+              "sequence": 4,
+              "segment_type": "reveal",
+              "description": "Wide shot from Elara's blurred POV. The crowd of students appears washed out, grey, almost transparent. But one figure stands in sharp, impossible focus at the far end of the hall\u2014Altair Blackwood. He wears a dark suit that seems to absorb light. He stands before a statue, but HE is what demands attention.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "wide",
+              "mood": "mysterious",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch1_s2_seg05",
+              "sequence": 5,
+              "segment_type": "reveal",
+              "description": "DRAMATIC SPLASH: Altair's true form revealed. The human facade overlays with his cosmic nature\u2014a silhouette filled with swirling galaxies and void-black space. Geometric golden rings orbit slowly around his head like a broken halo. His violet eyes burn like dying stars. The image should feel overwhelming, terrifying, beautiful.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium_wide",
+              "mood": "mysterious",
+              "height_hint": "dramatic"
+            },
+            {
+              "id": "ch1_s2_seg06",
+              "sequence": 6,
+              "segment_type": "reaction",
+              "description": "Extreme close-up of Elara's face\u2014frozen in shock and awe. Her hazel eyes are wide, the golden rings in her irises glowing faintly in response to what she's seeing. Her lips are parted. Her sketchbook slips from nerveless fingers.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": "What... what ARE you?",
+              "sfx": null,
+              "shot_type": "extreme_close_up",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s2_seg07",
+              "sequence": 7,
+              "segment_type": "action",
+              "description": "Close-up of Elara's sketchbook hitting the marble floor with a loud clatter. The pages flutter open, revealing her earlier 'monster' sketches. The sound echoes in the quiet hall.",
+              "characters": [],
+              "dialogues": [],
+              "narration": null,
+              "sfx": "CLATTER",
+              "shot_type": "close_up",
+              "mood": "tense",
+              "height_hint": "short"
+            },
+            {
+              "id": "ch1_s2_seg08",
+              "sequence": 8,
+              "segment_type": "action",
+              "description": "Medium shot of Altair, still in his cosmic-overlaid form. He was looking at the statue, but now his head turns sharply toward the camera (toward Elara). His expression shifts from bored indifference to sharp, predatory interest. The shadows around him seem to deepen.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "tense",
+              "height_hint": "standard"
+            }
+          ]
+        },
+        {
+          "id": "ch1_s3",
+          "sequence": 3,
+          "title": "Eye Contact",
+          "location_id": "st_judes_sculpture_hall",
+          "time_of_day": "afternoon",
+          "summary": "Altair approaches Elara, drawn by the impossible\u2014a mortal who can truly SEE him. Their first confrontation is tense, electric, and ends with Elara fleeing while Altair watches with dangerous curiosity.",
+          "mood": "tense",
+          "segments": [
+            {
+              "id": "ch1_s3_seg01",
+              "sequence": 1,
+              "segment_type": "action",
+              "description": "Wide shot showing the distance between them. Altair begins walking toward Elara, cutting through the oblivious crowd like a knife. The other students part unconsciously around him. Elara remains frozen on her bench, unable to look away.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "wide",
+              "mood": "tense",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch1_s3_seg02",
+              "sequence": 2,
+              "segment_type": "reaction",
+              "description": "Close-up of Elara's trembling hand gripping the edge of the bench. Her knuckles are white. A bead of cold sweat runs down her temple. She's terrified but can't move.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": "Run. RUN. Why can't I move?",
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "tense",
+              "height_hint": "short"
+            },
+            {
+              "id": "ch1_s3_seg03",
+              "sequence": 3,
+              "segment_type": "reveal",
+              "description": "Low angle shot (worm's eye) as Altair arrives, towering over Elara. From this angle, he looks impossibly tall, his cosmic form flickering at the edges\u2014starlight drifting from his shoulders like snow. His shadow falls over her completely.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "worms_eye",
+              "mood": "tense",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch1_s3_seg04",
+              "sequence": 4,
+              "segment_type": "dialogue",
+              "description": "Close-up two-shot of their faces. Altair looking down with cold curiosity, his violet eyes intense and searching. Elara looking up, terrified but defiant, her golden-ringed eyes meeting his. The air between them feels electric.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "You're staring rather boldly for a mortal."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s3_seg05",
+              "sequence": 5,
+              "segment_type": "dialogue",
+              "description": "Close-up of Elara's face. Despite her fear, something fierce sparks in her expression. She forces words out through a tight throat. Her hands are shaking but her gaze doesn't waver.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "I-I wasn't... I don't know what you're\u2014"
+                },
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "Lying is beneath you. You see me. The real me."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s3_seg06",
+              "sequence": 6,
+              "segment_type": "dialogue",
+              "description": "Medium shot as Altair leans closer, invading Elara's space. His human facade is perfect, but his eyes betray something ancient and hungry. His voice is low, meant only for her.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "Interesting. I haven't been truly seen in... centuries."
+                },
+                {
+                  "character_id": "elara_vance",
+                  "text": "Please. I don't want any trouble. I'll forget I saw anything."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s3_seg07",
+              "sequence": 7,
+              "segment_type": "reveal",
+              "description": "Extreme close-up of Altair's lips curving into a slight, dangerous smile\u2014the first emotion he's shown. It's not a kind smile. It's the smile of someone who's found something fascinating after eons of boredom.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "Forget? No. I don't think you will."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "extreme_close_up",
+              "mood": "mysterious",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s3_seg08",
+              "sequence": 8,
+              "segment_type": "action",
+              "description": "Wide shot as Elara suddenly bolts, snatching her sketchbook from the floor and running toward the exit. Other students look confused by her sudden departure. Altair remains standing, watching her flee with that unsettling smile.",
+              "characters": [
+                "elara_vance",
+                "altair_blackwood"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "wide",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s3_seg09",
+              "sequence": 9,
+              "segment_type": "transition",
+              "description": "Final panel: Dark, stylized shot of Altair standing alone among the white statues, now in shadow as clouds cover the sun. His cosmic form flickers more visibly. His violet eyes glow in the darkness, still fixed on where Elara disappeared.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [],
+              "narration": "And so it begins.",
+              "sfx": null,
+              "shot_type": "medium_wide",
+              "mood": "mysterious",
+              "height_hint": "tall"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "ch2",
+      "number": 2,
+      "title": "Echoes of the Void",
+      "synopsis": "Terrified by her encounter with Altair, Elara attempts to hide in her art, hoping to dismiss the event as a mental breakdown. However, the god of the void begins his search for her, and a chaotic new professor enters her life with dangerous knowledge of her secret.",
+      "scenes": [
+        {
+          "id": "ch2_s1",
+          "sequence": 1,
+          "title": "The Manic Canvas",
+          "location_id": "elaras_attic_studio",
+          "time_of_day": "night",
+          "summary": "Elara frantically tries to paint the eyes of the god she saw to prove she is hallucinating, while Kora dismisses her panic as art school burnout.",
+          "mood": "tense",
+          "segments": [
+            {
+              "id": "ch2_s1_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "A low-angle, extreme wide shot of the cramped attic studio at night. The room is a chaotic sanctuary of creativity and mess. Moonlight floods in through the large, slanted skylight, casting long, cool blue shadows that clash with the warm, yellow glow of fairy lights strung haphazardly across the beams. Stacks of canvases lean against the walls, and the floor is littered with crumpled sketches and open paint tubes. The atmosphere is suffocatingly cluttered yet intimate.",
+              "characters": [],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "extreme_wide",
+              "mood": "mysterious",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch2_s1_seg02",
+              "sequence": 2,
+              "segment_type": "action",
+              "description": "Medium shot of Elara Vance standing before a large easel, her back slightly arched in tension. She is covered in smears of dark blue and black oil paint\u2014on her cheek, her oversized t-shirt, and her hands. Her hair is tied up in a messy, falling-apart bun. She attacks the canvas with a palette knife, applying thick, aggressive strokes of black paint. The lighting is dramatic, with the desk lamp spotlighting the canvas and her frantic expression, leaving the rest of the room in shadow.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "tense",
+              "height_hint": "short"
+            },
+            {
+              "id": "ch2_s1_seg03",
+              "sequence": 3,
+              "segment_type": "internal",
+              "description": "Close-up on the canvas itself, filling the frame. The painting is a rough, terrifying rendering of two piercing eyes set against a void of swirling darkness. The eyes are not human; they are painted with flecks of silver and violet to resemble nebulae. The texture of the paint is thick and wet, catching the light to look almost slimy and alive. The composition centers strictly on the gaze, creating an uncomfortable feeling of being watched by the artwork.",
+              "characters": [],
+              "dialogues": [],
+              "narration": "If I paint it, it becomes just an image. Just pigment and oil. Just a hallucination caused by seventy-two hours without REM sleep.",
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "horror",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch2_s1_seg04",
+              "sequence": 4,
+              "segment_type": "dialogue",
+              "description": "Medium wide shot revealing Kora Wilde leaning casually against the doorframe in the background, contrasting Elara's panic. Kora is dressed in comfortable loungewear, holding a greasy slice of pepperoni pizza in one hand and a coffee mug in the other. She looks unimpressed and slightly bored. Elara is in the foreground, frozen mid-stroke, looking back over her shoulder with wide, frantic eyes. The depth of field keeps Elara sharp while Kora is slightly softer but clearly visible.",
+              "characters": [
+                "elara_vance",
+                "kora_wilde"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "kora_wilde",
+                  "text": "You know, usually when people have a mental breakdown, they cry. You just ruin the security deposit with acrylics."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium_wide",
+              "mood": "comedic",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch2_s1_seg05",
+              "sequence": 5,
+              "segment_type": "dialogue",
+              "description": "Over-the-shoulder shot from Kora's perspective looking at Elara. Elara has turned fully around, gesturing wildly with her palette knife, flinging a small droplet of black paint into the air. Her expression is desperate and exhausted, dark circles heavy under her eyes. The warm light of the fairy lights behind her creates a halo effect that contrasts with her manic energy.",
+              "characters": [
+                "elara_vance",
+                "kora_wilde"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "It wasn't a breakdown, Kora! I saw him. I saw the space between the stars looking at me on the subway!"
+                },
+                {
+                  "character_id": "kora_wilde",
+                  "text": "Subway weirdos stare at everyone, El. It\u2019s practically a public transit requirement."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch2_s1_seg06",
+              "sequence": 6,
+              "segment_type": "reaction",
+              "description": "Close-up on Elara's face, high angle looking down slightly to make her look small and overwhelmed. She drops her hand holding the knife, her shoulders slumping. The panic fades into a look of genuine fear and confusion. The lighting shifts, with the cool blue moonlight from the skylight catching her eyes, making them glisten. She looks vulnerable, questioning her own sanity.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "This was different. It felt... ancient. Like gravity."
+                },
+                {
+                  "character_id": "kora_wilde",
+                  "text": "That's called low blood sugar. Eat the crust, at least."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "melancholic",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch2_s1_seg07",
+              "sequence": 7,
+              "segment_type": "reveal",
+              "description": "A bird's-eye view looking straight down at the attic floor. Elara is sitting on the floor, knees pulled to her chest, surrounded by the chaos of her art supplies. The painting on the easel is angled up towards the camera/skylight. Through the glass skylight above, the real night sky is visible, and for a split second, the stars align perfectly with the painted eyes on the canvas below, creating a visual link between the art and the cosmos. The mood is ominous and silent.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": "Whoosh...",
+              "shot_type": "birds_eye",
+              "mood": "mysterious",
+              "height_hint": "dramatic"
+            }
+          ]
+        },
+        {
+          "id": "ch2_s2",
+          "sequence": 2,
+          "title": "The Void Stares Back",
+          "location_id": "the_obsidian_penthouse",
+          "time_of_day": "night",
+          "summary": "In his high-rise sanctuary, Altair contemplates the anomaly of Elara seeing his true form. Disturbed by her lack of madness upon witnessing the void, he resolves to hunt her down to protect the secret of the gods.",
+          "mood": "tense",
+          "segments": [
+            {
+              "id": "ch2_s2_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "A breathtaking, slightly vertigo-inducing wide shot of the Obsidian Penthouse interior. The camera is positioned high, looking down at the polished black marble floor which reflects the city lights like a dark mirror. The floor-to-ceiling glass walls reveal a sprawling, electric-blue cityscape below, emphasizing the immense height. The room is cold, minimalist, and devoid of warmth, with expensive navy velvet furniture sitting like islands in a black sea. Unnatural motes of white light float lazily near the ceiling.",
+              "characters": [],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "extreme_wide",
+              "mood": "mysterious",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch2_s2_seg02",
+              "sequence": 2,
+              "segment_type": "action",
+              "description": "Medium shot of Altair from the back, silhouetted against the blinding luminance of the city grid outside. He stands perfectly still, watching the street far below where two figures\u2014a couple kissing under a streetlamp\u2014are tiny specks. He holds a crystal tumbler of clear liquid, swirling it absently. His posture is rigid and dismissive. The lighting is high-contrast, with the room in deep shadow and the window acting as a massive light box behind him.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "Millions of souls beneath my feet. Blinking in and out of existence like dying sparks."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "melancholic",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch2_s2_seg03",
+              "sequence": 3,
+              "segment_type": "action",
+              "description": "Medium shot as Altair turns away from the window. A holographic projection flickers to life above the black marble table\u2014security footage from the subway platform in Chapter 1, frozen on Elara's face. His violet eyes narrow as he examines the image, fingers brushing against the hologram and causing it to ripple. The light from the hologram casts an eerie blue glow across his sharp features.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "And yet... one of them dared to look up."
+                },
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "She looked directly into the abyss. She saw what I am."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium_wide",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch2_s2_seg04",
+              "sequence": 4,
+              "segment_type": "reveal",
+              "description": "Close-up of Altair's hand pressing against the holographic image of Elara's face. Where his fingers touch, black fractals spread across the projection like frost on glass. His reflection is visible in the hologram's surface\u2014for a split second showing his true form, a silhouette of pure darkness and starlight.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "Usually, the mortal mind shatters upon witnessing the Void."
+                },
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "But she didn't scream. She didn't break."
+                }
+              ],
+              "narration": null,
+              "sfx": "KRRR-CHK (glass frosting)",
+              "shot_type": "close_up",
+              "mood": "horror",
+              "height_hint": "dramatic"
+            },
+            {
+              "id": "ch2_s2_seg05",
+              "sequence": 5,
+              "segment_type": "internal",
+              "description": "Medium shot, low angle (worm's eye view) looking up at Altair. He has turned away from the window and is walking toward the camera across the black marble floor. The shadows in the room seem to lengthen and reach toward his ankles like living smoke. His face is cast in shadow, making him look menacing and god-like. The ambient fairy-lights of the penthouse turn a sharper, colder blue.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "An anomaly. A flaw in the design."
+                }
+              ],
+              "narration": "For five centuries, no human has pierced his veil.",
+              "sfx": null,
+              "shot_type": "worms_eye",
+              "mood": "tense",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch2_s2_seg06",
+              "sequence": 6,
+              "segment_type": "dialogue",
+              "description": "Over-the-shoulder shot from behind Altair. He is looking at a holographic projection hovering above a sleek black table. The projection is a blurry, security-camera style capture of the subway platform from Chapter 1, circling Elara's face. The light from the hologram illuminates Altair's sharp jawline and the expensive fabric of his suit. The mood is analytical and predatory.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "If she possesses the Sight, she is a danger to the hierarchy."
+                },
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "I cannot allow a loose thread to unravel the tapestry."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "mysterious",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch2_s2_seg07",
+              "sequence": 7,
+              "segment_type": "reaction",
+              "description": "Close-up, front view. Altair swipes his hand through the hologram, dispersing Elara's image into motes of digital light. His expression hardens into resolved coldness. The background is completely dark now, focusing entirely on his face and the ruthless determination in his violet-tinged eyes. The lighting is stark 'Rembrandt' style, illuminating only half his face.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "I will find you, little stargazer."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "tense",
+              "height_hint": "short"
+            }
+          ]
+        },
+        {
+          "id": "ch2_s3",
+          "sequence": 3,
+          "title": "The Critique",
+          "location_id": "st_judes_sculpture_hall",
+          "time_of_day": "late afternoon",
+          "summary": "Elara is working late in the sculpture hall when she is approached by Professor Lysander. He critiques her work, subtly hinting that he knows her 'abstract' monsters are real beings, leaving Elara terrified and suspicious.",
+          "mood": "mysterious",
+          "segments": [
+            {
+              "id": "ch2_s3_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "A high-angle extreme wide shot of St. Jude's University Sculpture Hall. Late afternoon sun cuts through the warehouse-style windows, casting long amber shadows across rows of white plaster busts and classical statues. Dust motes dance in the thick beams of light. The hall feels empty and labyrinthine. A single figure\u2014Elara\u2014works alone in the corner, dwarfed by the classical grandeur.",
+              "characters": [],
+              "dialogues": [],
+              "narration": "The next evening, 5:47 PM. Twenty-three hours since I saw things that shouldn't exist.",
+              "sfx": null,
+              "shot_type": "extreme_wide",
+              "mood": "melancholic",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch2_s3_seg02",
+              "sequence": 2,
+              "segment_type": "action",
+              "description": "Medium shot of Elara Vance standing before an easel, her posture slumped with exhaustion. She is messy, wearing an oversized paint-stained cardigan, with charcoal smudged on her cheek. She aggressively scrubs a palette knife against the canvas, trying to fix a chaotic swirl of black and deep violet oil paint. Her expression is one of frustration and sleep deprivation, eyes narrowed in critical focus. The background is blurred statues, framing her in a prison of white plaster.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch2_s3_seg03",
+              "sequence": 3,
+              "segment_type": "dialogue",
+              "description": "Medium wide shot capturing both Elara and Professor Lysander Sterling. Lysander has approached silently from the shadows, leaning casually against a podium holding a bust of Zeus. He looks impeccably sharp in a tailored suit that contrasts with the dusty environment. He is smiling with a charming but predatory grace. Elara jumps slightly, turning her head sharply toward him, startled by his sudden appearance.",
+              "characters": [
+                "elara_vance",
+                "lysander_sterling"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "Jesus! You scared me."
+                },
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "My apologies, Miss Vance. I didn't mean to interrupt your... exorcism."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium_wide",
+              "mood": "neutral",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch2_s3_seg04",
+              "sequence": 4,
+              "segment_type": "dialogue",
+              "description": "Over-the-shoulder shot from behind Elara, looking at Lysander. He steps closer to the canvas, inspecting the dark, swirling shapes she has painted. His eyes, bright and piercing, seem to glow faintly in the dimming light. His expression shifts from amusement to keen interest. The composition focuses on his face framed by the chaotic art on the canvas in the foreground.",
+              "characters": [
+                "elara_vance",
+                "lysander_sterling"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "It's just an abstract study, Professor. I'm scrapping it anyway."
+                },
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "Don't be hasty. It's rare to see such anatomical accuracy in 'abstract' work."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "mysterious",
+              "height_hint": "short"
+            },
+            {
+              "id": "ch2_s3_seg05",
+              "sequence": 5,
+              "segment_type": "reaction",
+              "description": "Close-up on Elara's face, centered. Her pupils are dilated, and a bead of sweat is visible near her temple. The lighting casts half her face in shadow, emphasizing her sudden anxiety. She looks frozen, her guard going up immediately. The background is dark and out of focus, isolating her in her moment of realization.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": "Accuracy? He thinks this mess looks accurate?",
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "tense",
+              "height_hint": "short"
+            },
+            {
+              "id": "ch2_s3_seg06",
+              "sequence": 6,
+              "segment_type": "reveal",
+              "description": "A tall, dramatic low-angle shot looking up at Lysander. He stands before a large window where the setting sun silhouettes him against deep amber and indigo twilight. His shadow stretches across the floor behind him\u2014but it's wrong. The shadow splits into nine writhing tails, and where his head should be, a fox's grinning maw takes shape. The illusion lasts only a heartbeat before snapping back to normal. He holds a hand out toward the canvas, fingers impossibly elegant.",
+              "characters": [
+                "lysander_sterling"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "Most people see shadows and think of nothing. You see the teeth hiding inside them."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "mysterious",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch2_s3_seg07",
+              "sequence": 7,
+              "segment_type": "dialogue",
+              "description": "Extreme close-up on Lysander's eyes. They are vibrant, unnaturally clear, and seemingly amused. The reflection in his iris shows Elara's terrified face clearly. The lighting focuses a harsh strip of light across his eyes while the rest of his face remains in partial darkness, highlighting the duality of his trickster nature.",
+              "characters": [
+                "lysander_sterling"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "A word of advice, Elara: if you keep painting the truth, the truth might eventually come to pose for you."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "extreme_close_up",
+              "mood": "tense",
+              "height_hint": "short"
+            },
+            {
+              "id": "ch2_s3_seg08",
+              "sequence": 8,
+              "segment_type": "action",
+              "description": "Wide shot. Lysander walks away down the long hall of statues, his back to the camera. Elara is left small in the foreground, clutching her palette knife like a weapon, staring after him. The hall is now darker, the shadows of the busts looking more menacing and distorted than before. The scene fades into the gloom of the corridor.",
+              "characters": [
+                "elara_vance",
+                "lysander_sterling"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": "step... step... step...",
+              "shot_type": "wide",
+              "mood": "mysterious",
+              "height_hint": "standard"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "ch3",
+      "number": 3,
+      "title": "Whispers in the Stacks",
+      "synopsis": "Haunted by Professor Lysander\u2019s cryptic words, Elara retreats to the university library, searching for answers in ancient lore to explain her terrifying visions. As she hunts for knowledge, Altair hunts for her, navigating the city's hidden divine society to pinpoint her location. The search ends when the god of the void finally corners the terrified artist, demanding to know how she survived seeing his true form.",
+      "scenes": [
+        {
+          "id": "ch3_s1",
+          "sequence": 1,
+          "title": "The Dust of Forgotten Gods",
+          "location_id": null,
+          "time_of_day": "Late Afternoon",
+          "summary": "In a forgotten corner of the university's special collections, Elara frantically searches for answers in ancient texts. She discovers a terrifying clue about 'void walkers' just as her mysterious new professor, Lysander Sterling, confronts her, revealing he knows about her secret sight.",
+          "mood": "mysterious",
+          "segments": [
+            {
+              "id": "ch3_s1_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "An extreme wide shot captures the cavernous, forgotten special collections library. Sunlight streams through a high, arched window, illuminating swirling dust motes that dance in the air. Towering, dark wood shelves packed with ancient books stretch into the shadows, creating a maze of lost knowledge. A lone figure, Elara, is barely visible, a small silhouette hunched over a heavy wooden table deep within the grand, silent space, emphasizing her isolation.",
+              "characters": [],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "extreme_wide",
+              "mood": "mysterious",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch3_s1_seg02",
+              "sequence": 2,
+              "segment_type": "internal",
+              "description": "A medium shot focusing on Elara at the table. Her expression is a taut mask of desperation and intense concentration, brow furrowed as she frantically scans the pages of a massive, leather-bound tome. Her fingers grip the edge of the delicate, yellowed paper. Open books with arcane diagrams and strange scripts are piled around her, creating a chaotic fortress of research. The lighting is low and focused, like a scholar's lamp, drawing attention to her search.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": "It can't be real. Gods. Monsters. A man made of... starlight and nothingness. There has to be a rational explanation. A myth, a forgotten legend, something...",
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch3_s1_seg03",
+              "sequence": 3,
+              "segment_type": "reveal",
+              "description": "An extreme close-up shot, looking directly down at a specific page. The texture of the ancient, fibrous paper is visible, covered in faded, spidery ink. The camera focuses on a single ominous phrase: 'The Walker of the Void.' Beside the text is a hand-drawn, complex symbol resembling a black star or a fractured constellation. Elara's trembling finger enters the frame, pointing directly at the words, her nail unvarnished and slightly smudged with charcoal.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": "GASP",
+              "shot_type": "extreme_close_up",
+              "mood": "horror",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch3_s1_seg04",
+              "sequence": 4,
+              "segment_type": "reaction",
+              "description": "A tight close-up on Elara's face, her eyes wide with a terrifying realization. Her pupils are dilated, reflecting the dim light of the library. Her hand is pressed against her lips, as if stifling a scream, her knuckles pale. The background is completely out of focus, a blur of dark shelves, isolating her in this moment of pure shock. A single shard of light from the high window cuts across her features, highlighting the moisture in her eyes.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "horror",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch3_s1_seg05",
+              "sequence": 5,
+              "segment_type": "dialogue",
+              "description": "A low-angle shot from just behind Elara's shoulder. An immense, sharp shadow suddenly falls across her and the open book, engulfing the page in darkness. Looming over her is the tall, imposing figure of Professor Lysander Sterling, his face obscured in shadow, making him appear menacing. He holds a slim book in one hand, his posture relaxed but authoritative. Elara looks up, her small frame contrasted against his towering presence.",
+              "characters": [
+                "elara_vance",
+                "lysander_sterling"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "Finding some light reading, Ms. Vance?"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "tense",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch3_s1_seg06",
+              "sequence": 6,
+              "segment_type": "dialogue",
+              "description": "An over-the-shoulder shot from behind Lysander, looking down at Elara. Her face is a picture of panic as she instinctively tries to slam the huge book shut, her movements clumsy and loud in the silent library. Her eyes are wide and fixed on his shadowed face, her body language defensive and startled. The composition places the viewer in Lysander's intimidating position, emphasizing Elara's vulnerability and her feeling of being caught.",
+              "characters": [
+                "elara_vance",
+                "lysander_sterling"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "Professor Sterling! I... I didn't see you there. It's just... research. For a personal project."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch3_s1_seg07",
+              "sequence": 7,
+              "segment_type": "dialogue",
+              "description": "A piercing close-up on Lysander Sterling's face. The shadows finally part to reveal a sharp, intelligent expression and a knowing smirk playing on his lips. One of his eyebrows is raised slightly, and his eyes, a cool grey, seem to look right through Elara's weak excuse. The dramatic, low lighting from the side carves out his handsome features, creating an aura of both charisma and danger. He is entirely unconvinced and clearly enjoying her discomfort.",
+              "characters": [
+                "lysander_sterling"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "A personal project on pre-Sumerian cosmology? Fascinating. Most students find these texts... impenetrable."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "mysterious",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch3_s1_seg08",
+              "sequence": 8,
+              "segment_type": "dialogue",
+              "description": "A dramatic medium shot captures the tense power dynamic. Lysander leans forward, placing his free hand firmly on the table, right beside the book, his body invading her personal space. Elara recoils, pressing herself back into her chair, her path of escape now blocked. The composition is deliberately unbalanced, with Lysander's dark suit jacket dominating the frame. The background shelves blur into an oppressive darkness, trapping them together in this confrontation.",
+              "characters": [
+                "elara_vance",
+                "lysander_sterling"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "I... have an interest in obscure myths."
+                },
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "Tell me, Ms. Vance. Are you searching for myths... or for answers about what you saw in the sculpture hall?"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "tense",
+              "height_hint": "dramatic"
+            }
+          ]
+        },
+        {
+          "id": "ch3_s2",
+          "sequence": 2,
+          "title": "The Whisper Market",
+          "location_id": "the_nebula_lounge",
+          "time_of_day": "Night",
+          "summary": "To find the mortal who saw his true form, Altair visits a clandestine lounge for supernatural beings. He forcefully intimidates a lesser god, the Whisper Broker, into revealing Elara Vance's name and location through a magical projection.",
+          "mood": "tense",
+          "segments": [
+            {
+              "id": "ch3_s2_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "An extreme wide shot captures The Nebula Lounge, a clandestine market hidden within the cavernous, forgotten opulence of an abandoned subway station. Arcane lanterns cast a dim, multi-colored glow on strange patrons\u2014shadowy figures and beings of faint light\u2014bartering over glowing artifacts at makeshift stalls. The air is thick with mystery and unspoken power, with celestial patterns faintly visible on the arched tile ceiling, suggesting a space existing between worlds. The atmosphere is hushed and secretive.",
+              "characters": [],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "extreme_wide",
+              "mood": "mysterious",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch3_s2_seg02",
+              "sequence": 2,
+              "segment_type": "action",
+              "description": "From a low, worms-eye view, Altair makes his entrance. His imposing figure, clad in a long, impeccably tailored black coat, parts the crowd effortlessly. Other patrons instinctively recoil, their forms dissolving into shadow or averting their gazes. The camera angle emphasizes his dominance and the chilling aura that surrounds him. His polished shoes click silently on the grimy platform floor, the only sound in the suddenly quiet lounge. His expression is one of cold, unwavering purpose.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "worms_eye",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch3_s2_seg03",
+              "sequence": 3,
+              "segment_type": "dialogue",
+              "description": "A tense medium shot focuses on a small, anxious god hunched over a floating orb of swirling information. This is the Whisper Broker. He is gaunt, with multiple glowing eyes that dart nervously. Altair\u2019s imposing shadow suddenly falls over him, plunging the scene into darkness, save for the Broker's frightened, illuminated face. The Broker looks up, his expression one of pure terror as he recognizes the visitor looming over him. The background is a nervous blur of out-of-focus lounge activity.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "Broker. You deal in secrets. I am in need of one."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "tense",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch3_s2_seg04",
+              "sequence": 4,
+              "segment_type": "dialogue",
+              "description": "An over-the-shoulder shot from behind Altair shows his immense frame dominating the much smaller Whisper Broker. Altair\u2019s gloved hand rests calmly on the Broker's table, a stark black shape against the chaotic glow of the Broker's informational orb. The Broker is visibly trembling, his multiple eyes wide with panic as he stares up at the unseen face of the powerful god. The composition clearly establishes the terrifying power dynamic between the two figures.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "A mortal girl. An art student at St. Jude's. She saw me. Who is she?"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch3_s2_seg05",
+              "sequence": 5,
+              "segment_type": "dialogue",
+              "description": "An extreme close-up on Altair's gloved hand as it slowly clenches into a fist on the table. As his fingers tighten, veins of pure darkness, like black lightning, crackle across the stone surface, emanating from his knuckles. The sound is sharp and violent, drawing the attention of the entire lounge. It is a quiet, controlled, but overwhelmingly menacing display of power. The Broker flinches violently, his resolve completely shattering under the silent threat.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "Do not make me ask again."
+                }
+              ],
+              "narration": null,
+              "sfx": "CRACKLE",
+              "shot_type": "extreme_close_up",
+              "mood": "tense",
+              "height_hint": "short"
+            },
+            {
+              "id": "ch3_s2_seg06",
+              "sequence": 6,
+              "segment_type": "reveal",
+              "description": "A dramatic, vertical composition shows a shimmering, life-sized magical projection of Elara forming in the air above the table. Composed of glowing data and whispered secrets, the image is slightly translucent. It captures her in her attic studio, focused intently on a sketchbook, a stray strand of hair falling across her face. She is completely unaware of being watched. Altair stands before the image, his head tilted as he gazes at her ethereal form with an intense, unreadable expression.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium_wide",
+              "mood": "mysterious",
+              "height_hint": "dramatic"
+            },
+            {
+              "id": "ch3_s2_seg07",
+              "sequence": 7,
+              "segment_type": "dialogue",
+              "description": "A tight close-up on Altair\u2019s face, half-lit by the ethereal blue glow of Elara's projection. His dark eyes are narrowed, reflecting the magical image as he studies every detail of her face with sharp, predatory focus. His expression is a cold mask of concentration, but there's a flicker of profound curiosity in his gaze. The soft light contrasts with the harsh, defined lines of his features, creating an atmosphere of dangerous obsession. The background is completely black.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "Her name."
+                },
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "Elara Vance..."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "tense",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch3_s2_seg08",
+              "sequence": 8,
+              "segment_type": "transition",
+              "description": "A wide shot from across the lounge shows Altair turning his back and walking away without another word. His long coat billows behind him, a swath of pure darkness against the lounge's dim lighting. The magical projection of Elara dissolves into fading motes of light, leaving the Whisper Broker slumped and trembling at his table. Altair's silhouette is framed by the archway of the lounge exit as he departs, leaving an unnerving silence in his wake.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "wide",
+              "mood": "melancholic",
+              "height_hint": "standard"
+            }
+          ]
+        },
+        {
+          "id": "ch3_s3",
+          "sequence": 3,
+          "title": "Cornered by the Void",
+          "location_id": "st_judes_sculpture_hall",
+          "time_of_day": "Dusk",
+          "summary": "As a storm breaks, Elara is trapped in a deserted campus alleyway by Altair. His immense power creates a terrifying atmosphere as he pins her against the wet brick and demands to know how she was able to see his true form.",
+          "mood": "tense",
+          "segments": [
+            {
+              "id": "ch3_s3_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "A worm's eye view from the rain-slicked cobblestones of a narrow, deserted alley behind the university. Towering, dark brick walls rise on either side, creating a claustrophobic canyon against a churning, bruised-purple storm sky. A single, antique gas lamp sputters, casting a weak, oily yellow light onto the wet ground and reflecting in growing puddles. The atmosphere is heavy, oppressive, and charged with the feeling of an impending storm, setting a foreboding tone for the confrontation to come.",
+              "characters": [],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "worms_eye",
+              "mood": "mysterious",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch3_s3_seg02",
+              "sequence": 2,
+              "segment_type": "reaction",
+              "description": "An extreme close-up on Elara\u2019s face, dramatically lit from below by an unseen source, casting sharp shadows upwards. Her eyes are wide with primal fear, pupils contracted, reflecting the ominous darkness before her. Raindrops cling to her eyelashes and trace paths down her pale cheeks, mixing with the start of tears. Her breath is a visible mist in the cold air, lips parted in a silent gasp of terror. The focus is tight, blurring the wet brick wall just behind her, emphasizing her complete isolation and panic.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "extreme_close_up",
+              "mood": "horror",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch3_s3_seg03",
+              "sequence": 3,
+              "segment_type": "reveal",
+              "description": "A low-angle medium shot reveals Altair standing before Elara, his form cloaked in an unnatural darkness that seems to absorb the faint lamplight. His shadow stretches long and sharp, pinning Elara's smaller form against the wall like a spear. Dressed in impeccable, dark modern clothing, the air around him shimmers with a cosmic void, hints of distant starlight glinting in the abyss. His expression is cold, intense, and utterly inhuman. Rain hisses and evaporates just before it touches his clothes, defying the downpour around him.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "tense",
+              "height_hint": "dramatic"
+            },
+            {
+              "id": "ch3_s3_seg04",
+              "sequence": 4,
+              "segment_type": "dialogue",
+              "description": "An over-the-shoulder shot from behind Altair, looking down at Elara. His broad shoulder and the dark fabric of his coat dominate the foreground, framing her trapped figure. She is pressed hard against the rough, rain-soaked brick wall, her hands flattened against it as if trying to push through the stone. Her face is a mask of disbelief and fear, upturned towards his intimidating presence. The composition makes her appear small and helpless, emphasizing the suffocating power dynamic between them in the narrow, dark alley.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "You. In the sculpture hall. You looked at me."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch3_s3_seg05",
+              "sequence": 5,
+              "segment_type": "dialogue",
+              "description": "A tight close-up on Elara's face, angled from the side. Her expression is a frantic mix of denial and terror, shaking her head slightly as hair, plastered to her skin by the rain, whips across her cheek. Her jaw is tense, teeth nearly chattering from cold and fear as she forces out a stammered reply. The background is a dark, out-of-focus blur of wet brick and deep shadow, isolating her completely in her terror. The lighting is harsh and cold, highlighting the panic in her wide, pleading eyes.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "I... I don't know what you're talking about. I was just looking around."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "sad",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch3_s3_seg06",
+              "sequence": 6,
+              "segment_type": "dialogue",
+              "description": "A low-angle shot captures Altair leaning forward, bracing one hand against the wall beside Elara's head, boxing her in completely. His face is cast in deep shadow, but his eyes seem to hold a faint, cold light, like distant supernovas. A condescending, almost cruel smirk touches his lips as he looms over her. The darkness around him seems to intensify, the air crackling with unseen energy. The composition is deliberately unbalanced, making him feel overwhelmingly powerful and menacing as he invades her personal space.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "Mortals glance. They do not *see*. You saw."
+                },
+                {
+                  "character_id": "elara_vance",
+                  "text": "Please... just leave me alone."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "tense",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch3_s3_seg07",
+              "sequence": 7,
+              "segment_type": "dialogue",
+              "description": "An intense extreme close-up on Altair's eyes. They are not human; they are twin pools of absolute void, flecked with the cold, distant light of dying galaxies. The camera is so tight that the tiny, warped reflection of Elara's terrified face is visible in the center of one of his pupils. The focus is razor-sharp on the otherworldly nature of his gaze, while everything else blurs into an inky blackness. The image is suffocating, conveying his immense power and singular, predatory focus on his question.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "I will ask you once, little star-gazer."
+                },
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "What are you?"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "extreme_close_up",
+              "mood": "horror",
+              "height_hint": "standard"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "ch4",
+      "number": 4,
+      "title": "The Mortal Anomaly",
+      "synopsis": "After being saved from Altair's terrifying interrogation by the timely arrival of Professor Lysander, Elara is given a stark warning about the god she has provoked. Lysander's cryptic guidance pushes her deeper into the divine world she accidentally discovered. Meanwhile, Altair, intrigued and frustrated by this mortal anomaly, changes his tactics from intimidation to infiltration, deciding he must get closer to understand her secret.",
+      "scenes": [
+        {
+          "id": "ch4_s1",
+          "sequence": 1,
+          "title": "An Unlikely Savior",
+          "location_id": null,
+          "time_of_day": "Night",
+          "summary": "Cornered by Altair in a dark, rain-soaked alley, Elara's fear turns to defiance. Just as the confrontation escalates, Professor Lysander intervenes, causing Altair to vanish and leaving a stunned Elara with her unexpected rescuer.",
+          "mood": "tense",
+          "segments": [
+            {
+              "id": "ch4_s1_seg01",
+              "sequence": 1,
+              "segment_type": "dialogue",
+              "description": "A dramatic worm's-eye view looking up at the imposing figure of Altair, who looms over a cornered Elara. Backlit by a single, grimy streetlight, his face is cast in deep shadow, making his unnaturally intense eyes glow menacingly. Elara is pressed against a wet brick wall, rain plastering her hair to her face, her expression a mask of pure terror. The composition emphasizes Altair's overwhelming height and power, with vertical rain streaks catching the harsh light and adding to the oppressive atmosphere.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "I will ask you one last time, human. How can you see me?"
+                }
+              ],
+              "narration": null,
+              "sfx": "Steady rain",
+              "shot_type": "worms_eye",
+              "mood": "tense",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch4_s1_seg02",
+              "sequence": 2,
+              "segment_type": "dialogue",
+              "description": "A tight, emotional close-up on Elara's face. Rainwater drips from her chin and eyelashes, tracking like tears. Her initial fear is hardening into a spark of desperate defiance. Her eyes, wide and reflecting the dim alley light, are narrowed as she glares back at him. The focus is razor-sharp on her determined expression, while Altair's dark form is a menacing, out-of-focus shape in the background, maintaining his oppressive presence in the frame.",
+              "characters": [
+                "elara_vance",
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "I told you, I don't know! I just... see things. I always have."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch4_s1_seg03",
+              "sequence": 3,
+              "segment_type": "dialogue",
+              "description": "Over-the-shoulder shot from behind Elara, looking up at Altair's partially illuminated face, which is twisted in a snarl of frustration. One of his hands is raised near her head, dark energy crackling faintly around his fingertips. Raindrops sizzle into vapor before they can touch his supernaturally charged form. The shot clearly communicates his barely restrained power and the immediate danger Elara is in, making the viewer feel her vulnerability.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "Lies. Mortals break. Their minds shatter."
+                },
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "Tell me what you are, or I will peel the answer from your very soul."
+                }
+              ],
+              "narration": null,
+              "sfx": "Low crackle",
+              "shot_type": "over_shoulder",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch4_s1_seg04",
+              "sequence": 4,
+              "segment_type": "dialogue",
+              "description": "A sudden medium-wide shot from the alley's entrance, introducing a new figure. Professor Lysander stands calmly under a large black umbrella, his tailored suit immaculate despite the downpour. He is silhouetted against the brighter streetlights behind him, his expression unreadable but his focus locked on Altair. This composition abruptly breaks the two-person tension, framing the confrontation deeper in the alley and establishing Lysander as a powerful, unexpected interloper.",
+              "characters": [
+                "lysander_sterling",
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "Is this really the place for such... intense recruitment, Void Walker?"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium_wide",
+              "mood": "mysterious",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch4_s1_seg05",
+              "sequence": 5,
+              "segment_type": "action",
+              "description": "A dramatic, low-angle shot captures Altair dissolving into pure shadow. His physical form becomes indistinct, a swirling vortex of cosmic dust and darkness that is rapidly pulled backward into the deeper gloom of the alley. Elara, still pressed against the wall, watches with a mask of shocked disbelief. The shadows seem to writhe and climb the wet brick walls around him as he vanishes, leaving only the scent of ozone and the continuing sound of the rain.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": "FWOOSH",
+              "shot_type": "medium",
+              "mood": "mysterious",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch4_s1_seg06",
+              "sequence": 6,
+              "segment_type": "dialogue",
+              "description": "A medium shot focusing on Lysander as he takes a measured step forward, closing his umbrella with a soft 'click'. The alley is now quiet except for the rain. His expression is calm, almost clinical, as he looks down at Elara. The lighting from the street now catches the side of his face, revealing a sharp, intelligent gaze that seems to assess her situation completely. The empty space where Altair stood feels unnervingly vacant, emphasizing their new isolation.",
+              "characters": [
+                "lysander_sterling",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "Miss Vance, are you quite alright? You seem to have found some rather dangerous company."
+                }
+              ],
+              "narration": null,
+              "sfx": "Umbrella clicks shut",
+              "shot_type": "medium",
+              "mood": "mysterious",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch4_s1_seg07",
+              "sequence": 7,
+              "segment_type": "dialogue",
+              "description": "A low-angle close-up on Elara's face as she finally slides down the brick wall, the adrenaline crash hitting her. Her expression is a chaotic storm of relief, overwhelming confusion, and deep suspicion. Rain and sweat mingle on her skin. Her wide, haunted eyes are fixed on Lysander, searching his unreadable face for answers that she desperately needs. The camera angle emphasizes her vulnerability and exhaustion as she looks up at her cryptic professor and unlikely savior.",
+              "characters": [
+                "elara_vance",
+                "lysander_sterling"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "Professor... What was that? Who... Who are you?"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "melancholic",
+              "height_hint": "standard"
+            }
+          ]
+        },
+        {
+          "id": "ch4_s2",
+          "sequence": 2,
+          "title": "The God of the Void",
+          "location_id": "st_judes_sculpture_hall",
+          "time_of_day": "Late Afternoon",
+          "summary": "Inside his cluttered office, Professor Lysander reveals the terrifying truth about Altair's identity to a shaken Elara, explaining that her unique ability to see his true form has put her in grave danger.",
+          "mood": "tense",
+          "segments": [
+            {
+              "id": "ch4_s2_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "A wide shot establishes Professor Lysander's office, a chaotic sanctuary of knowledge adjacent to the main university sculpture hall. Towering bookshelves overflow with ancient tomes, strange artifacts and celestial maps clutter every surface. Dust motes dance in the slanted afternoon light filtering through a large, grimy arched window. Elara stands hesitantly in the doorway, dwarfed by the clutter, while Lysander gestures towards an old leather armchair, the room exuding an aura of forgotten secrets and academic obsession.",
+              "characters": [
+                "elara_vance",
+                "lysander_sterling"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "wide",
+              "mood": "mysterious",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch4_s2_seg02",
+              "sequence": 2,
+              "segment_type": "dialogue",
+              "description": "Medium shot focusing on Lysander Sterling as he stands beside his massive oak desk. He has a calm, yet intense expression, his tweed jacket slightly rumpled. One hand rests on a stack of books, the other is extended in a reassuring gesture towards Elara, who is partially visible in the foreground. The lighting is warm but creates deep shadows, highlighting the sharp lines of his face and the glint in his scholarly eyes, creating a mood of cautious authority.",
+              "characters": [
+                "lysander_sterling",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "Please, sit. The worst is over."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch4_s2_seg03",
+              "sequence": 3,
+              "segment_type": "dialogue",
+              "description": "A tight close-up on Elara's face as she looks up at Lysander, refusing to sit. Her expression is a maelstrom of fear, defiance, and confusion. Her hair is slightly disheveled, and her wide eyes reflect the dim light of the office, pupils constricted with lingering terror. The background is a soft blur of book spines, keeping the focus entirely on her raw, desperate emotional state as she challenges the professor for answers.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "Over? That... that thing... Who are you? How do you know about him?"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "sad",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch4_s2_seg04",
+              "sequence": 4,
+              "segment_type": "reveal",
+              "description": "An over-the-shoulder shot from behind Elara, looking up at Lysander. His face is half-shrouded in shadow, lending immense gravity to his words. His eyes are piercing, fixed on Elara with an unnerving intensity. The composition uses the towering bookshelves behind him to create a sense of being trapped by ancient, heavy knowledge. As he speaks, the shadows in the room seem to subtly deepen, as if responding to the name he is about to utter. The atmosphere is thick with foreboding.",
+              "characters": [
+                "lysander_sterling",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "My name is Lysander Sterling. And 'him' is not just some 'thing'. You saw the true form of Altair. The God of the Void. The Last Constellation."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "mysterious",
+              "height_hint": "dramatic"
+            },
+            {
+              "id": "ch4_s2_seg05",
+              "sequence": 5,
+              "segment_type": "reaction",
+              "description": "An extreme close-up on Elara's eye. It is wide with pure shock and terror, the pupil fully dilated. The reflection in her iris is a distorted image of the dusty office window, but it almost seems to shimmer with a faint, star-like cosmic horror. A single tear begins to well at the corner of her eye, capturing the overwhelming weight of Lysander's revelation in a single, silent, heart-stopping moment. The focus is razor-sharp on the details of her eye, blurring everything else into insignificance.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "extreme_close_up",
+              "mood": "horror",
+              "height_hint": "short"
+            },
+            {
+              "id": "ch4_s2_seg06",
+              "sequence": 6,
+              "segment_type": "dialogue",
+              "description": "A medium-wide shot captures the power dynamic. Elara has sunk into the leather armchair, looking small and vulnerable. Lysander now leans forward against his desk, his posture dominating the space between them. He gestures with one hand, emphasizing his point. The cluttered office surrounds them, a silent witness to the dangerous truth being unveiled. The lighting casts a stark contrast between the illuminated professor and the shadowed, retreating student, visually representing her peril.",
+              "characters": [
+                "elara_vance",
+                "lysander_sterling"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "And by seeing him, you've painted a target on your back. The Void does not tolerate loose ends."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium_wide",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch4_s2_seg07",
+              "sequence": 7,
+              "segment_type": "internal",
+              "description": "A low-angle shot from Elara's point of view, looking up at the ceiling where shadows seem to twist and swirl like a dark nebula. The edges of the frame are slightly distorted, a fisheye effect conveying her dizzying panic and the fracturing of her reality. Dust motes hang in the air like distant, dead stars. Her hands, gripping the arms of the chair, are visible at the very bottom of the panel, knuckles white with strain. The focus is on the oppressive, looming ceiling, a visual metaphor for her crushing fear.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": "A god... It was a god... and he knows I saw him. He knows.",
+              "sfx": null,
+              "shot_type": "worms_eye",
+              "mood": "melancholic",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch4_s2_seg08",
+              "sequence": 8,
+              "segment_type": "dialogue",
+              "description": "A final close-up on Elara. Her face is pale, streaked with a single tear track. Her expression is no longer just terrified, but filled with a desperate, pleading need to understand. She looks directly at Lysander, her voice barely a whisper. The background is completely out of focus, just a wash of dark colors from the office, ensuring her vulnerable face and questioning eyes are the absolute focal point of the scene's concluding beat.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "What... what does he want with me?"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "sad",
+              "height_hint": "standard"
+            }
+          ]
+        },
+        {
+          "id": "ch4_s3",
+          "sequence": 3,
+          "title": "A Closer Look",
+          "location_id": "the_obsidian_penthouse",
+          "time_of_day": "Night",
+          "summary": "From his minimalist penthouse, Altair observes Elara through a magical projection of swirling starlight. Finding remote observation lacking, he makes a call to arrange his enrollment at her university, determined to study her abilities firsthand.",
+          "mood": "mysterious",
+          "segments": [
+            {
+              "id": "ch4_s3_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "An extreme wide shot of a stark, minimalist penthouse apartment at night. Floor-to-ceiling windows reveal a sprawling city skyline below, glittering like a fallen constellation. The room is dominated by obsidian floors and sparse, modern furniture. In the center, a lone figure, Altair, stands before a swirling vortex of cosmic energy, his back to the camera. The atmosphere is cold, sterile, and powerful, with the city lights casting long, sharp shadows across the polished floor.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "extreme_wide",
+              "mood": "mysterious",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch4_s3_seg02",
+              "sequence": 2,
+              "segment_type": "action",
+              "description": "A medium shot focusing on Altair as he gestures with one hand, his fingers outstretched. The swirling vortex of starlight and shadow in front of him coalesces, forming a shimmering, magical projection. Within the projection, a clear image of Elara's attic studio begins to take shape. Altair's expression is one of intense, cold focus, his eyes glowing faintly with an inner light. The lighting is dramatic, with the only illumination coming from the projection itself, casting a celestial glow on his sharp features.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "mysterious",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch4_s3_seg03",
+              "sequence": 3,
+              "segment_type": "reaction",
+              "description": "An over-the-shoulder shot from behind Altair, looking directly into the magical projection. We see Elara in her attic studio, hunched over a canvas, sketching frantically. She looks exhausted and paranoid, her hair messy with dark circles under her eyes. The projection flickers slightly, like heat haze, giving the image an ethereal, voyeuristic quality. Altair's sharp-suited shoulder and the side of his head are visible in the foreground, framing the scene and emphasizing his observant role.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch4_s3_seg04",
+              "sequence": 4,
+              "segment_type": "internal",
+              "description": "An extreme close-up on Altair's eyes. They are dark and intense, reflecting the swirling nebula of the projection. His brow is slightly furrowed, and his expression is unreadable but deeply contemplative. The focus is sharp on his irises, which seem to contain galaxies. The lighting is low and focused solely on his face, emphasizing his otherworldly nature and the cold calculation in his gaze. He is analyzing, processing what he sees with an ancient, detached intelligence.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [],
+              "narration": "This mortal... she frayed the edges of my being, yet she remains. A paradox. A puzzle that cannot be solved from a distance.",
+              "sfx": null,
+              "shot_type": "extreme_close_up",
+              "mood": "mysterious",
+              "height_hint": "short"
+            },
+            {
+              "id": "ch4_s3_seg05",
+              "sequence": 5,
+              "segment_type": "dialogue",
+              "description": "A medium shot as Altair turns away from the projection, which dissipates into cosmic dust behind him. He pulls a sleek, obsidian smartphone from his pocket, the screen casting a stark white light on his hand. His posture is rigid, purposeful. The background shows the vast city skyline through the window, creating a sense of isolation and power. His face is set in a look of grim decision, his thumb tapping the screen with sharp precision.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "This remote observation is... insufficient."
+                }
+              ],
+              "narration": null,
+              "sfx": "tap... tap...",
+              "shot_type": "medium",
+              "mood": "neutral",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch4_s3_seg06",
+              "sequence": 6,
+              "segment_type": "dialogue",
+              "description": "A tight close-up on Altair's face in profile as he holds the phone to his ear. The cool light from the unseen city below illuminates his sharp jawline and cheekbone, while the rest of his face is in deep shadow. His expression is impatient and commanding. The focus is on his lips as he speaks, his tone flat and utterly authoritative, leaving no room for argument. A sliver of the city's reflection is visible in his dark, focused eye.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "It's me. I require an immediate enrollment."
+                },
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "St. Jude's University. Fine Arts, sculpture."
+                },
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "Make the donation generous enough that they ask no questions."
+                },
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "The name is Altair Blackwood. I expect to begin tomorrow."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "tense",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch4_s3_seg07",
+              "sequence": 7,
+              "segment_type": "action",
+              "description": "A worms-eye view looking up at Altair as he ends the call, his hand lowering the phone. He stands silhouetted against the massive panoramic window overlooking the city. The angle emphasizes his height, power, and the immense scale of his influence. The city lights stretch out beneath him like a conquered territory. A faint, predatory smile touches the corner of his lips, a stark contrast to his previously cold demeanor, signaling his chilling intent.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "worms_eye",
+              "mood": "mysterious",
+              "height_hint": "dramatic"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "ch5",
+      "number": 5,
+      "title": "The Last Constellation",
+      "synopsis": "Armed with Professor Lysander\u2019s grim warnings, Elara\u2019s world is turned upside down when Altair enrolls at her university, becoming an inescapable and magnetic presence. As she grapples with his unsettling proximity, Lysander reveals a potential key to her survival\u2014controlling her Sight. The chapter ends with Altair confronting her not with power, but with disarming curiosity, proving far more dangerous than she could have imagined.",
+      "scenes": [
+        {
+          "id": "ch5_s1",
+          "sequence": 1,
+          "title": "The New Model",
+          "location_id": "st_judes_sculpture_hall",
+          "time_of_day": "Afternoon",
+          "summary": "Elara attempts to find normalcy in her life drawing class, but her peace is shattered when the professor introduces a new transfer student, Altair Blackwood. Altair's unnerving, focused gaze makes it clear his presence is no coincidence, filling Elara with dread.",
+          "mood": "tense",
+          "segments": [
+            {
+              "id": "ch5_s1_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "A wide, atmospheric shot of the St. Jude's University Sculpture Hall, prepared for a life drawing session. Bright afternoon sunlight streams through massive arched windows, illuminating dust motes dancing in the air. Student easels are arranged in a large semicircle around a central, empty model's platform. Along the walls, classical marble statues stand in silent observation, their timeless forms contrasting with the lived-in, creative mess of art supplies. The room is filled with a quiet, studious hum of anticipation.",
+              "characters": [],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "wide",
+              "mood": "neutral",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch5_s1_seg02",
+              "sequence": 2,
+              "segment_type": "dialogue",
+              "description": "An over-the-shoulder shot focusing on Elara and her friend, Kora, at their easels. Elara's expression is exhausted as she listlessly sharpens a piece of charcoal, with faint, dark circles under her eyes. Kora, vibrant and smiling, gestures enthusiastically with a clean brush. The soft, diffuse light from the nearby window gently illuminates their space, creating a momentary bubble of normalcy. The background is a soft-focus blur of other students settling in.",
+              "characters": [
+                "elara_vance",
+                "kora_wilde"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "kora_wilde",
+                  "text": "Finally, a normal day. No cryptic professors, no... whatever happened the other night. You look like you haven't slept in a week."
+                },
+                {
+                  "character_id": "elara_vance",
+                  "text": "I'm trying, Kora. I really am. 'Normal' sounds like a dream right now."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "melancholic",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch5_s1_seg03",
+              "sequence": 3,
+              "segment_type": "dialogue",
+              "description": "A medium shot of the art professor, a portly man with a kind face, standing near the model's platform. He claps his hands together, drawing the attention of the class. Students in the foreground turn towards him, their faces out of focus. He has a warm, academic air about him, beaming at his students as he prepares to make an announcement. The atmosphere is one of routine and comfortable authority, the calm before the storm.",
+              "characters": [],
+              "dialogues": [
+                {
+                  "character_id": "professor_davies",
+                  "text": "Alright everyone, settle down! We have a new student joining our little atelier today. A late transfer, but his portfolio was... exceptional."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "neutral",
+              "height_hint": "short"
+            },
+            {
+              "id": "ch5_s1_seg04",
+              "sequence": 4,
+              "segment_type": "reveal",
+              "description": "A dramatic worm's-eye view captures Altair Blackwood's entrance. He is perfectly framed by the tall, arched doorway, backlit by the hallway light which creates a stark, imposing silhouette and casts his face in deep shadow. His dark, fashionable clothing and effortlessly confident posture command immediate attention. His silver eyes seem to cut through the dimness, already sweeping across the room with a palpable intensity. The low angle makes him appear powerful and otherworldly, a divine figure descending into a mortal space.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "worms_eye",
+              "mood": "mysterious",
+              "height_hint": "dramatic"
+            },
+            {
+              "id": "ch5_s1_seg05",
+              "sequence": 5,
+              "segment_type": "reaction",
+              "description": "An extreme close-up on Elara's face, capturing her raw terror. Her eyes are wide, pupils shrunk to pinpricks, reflecting the imposing figure of Altair. The charcoal pencil drops from her suddenly nerveless fingers. The lighting turns cold and harsh, casting sharp, blue-toned shadows across her features and highlighting her pale skin. The background dissolves into an abstract blur, isolating her completely in her silent, suffocating panic. The shot is tight, claustrophobic, and focused entirely on her shock.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "extreme_close_up",
+              "mood": "horror",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch5_s1_seg06",
+              "sequence": 6,
+              "segment_type": "dialogue",
+              "description": "A chilling medium shot of Altair as he moves to stand beside the oblivious professor. A faint, predatory smirk touches his lips, but it doesn't reach his eyes, which are fixed on an off-camera Elara. The natural light from the windows seems to favor him, carving out the sharp planes of his face and making his silver eyes glint with unnerving focus. He is a study in controlled intensity, his calm demeanor a thin veil for the dangerous power beneath.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "A pleasure. I'm looking forward to... studying the local talent."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch5_s1_seg07",
+              "sequence": 7,
+              "segment_type": "dialogue",
+              "description": "A close-up two-shot contrasting Kora and Elara. Kora leans in conspiratorially, a star-struck, admiring grin on her face as she looks towards Altair. Beside her, Elara is a portrait of anxiety, hunched over and trying to make herself invisible, her knuckles white where she grips her drawing board. The composition starkly juxtaposes Kora's cheerful obliviousness with Elara's escalating terror, highlighting Elara's utter isolation in her fear.",
+              "characters": [
+                "elara_vance",
+                "kora_wilde"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "kora_wilde",
+                  "text": "Whoa. Exceptional is one word for it. Did you see his eyes?"
+                },
+                {
+                  "character_id": "elara_vance",
+                  "text": "He can't be here. He can't..."
+                },
+                {
+                  "character_id": "kora_wilde",
+                  "text": "Can't be here? Elara, he's a masterpiece. I hope *he's* the model."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch5_s1_seg08",
+              "sequence": 8,
+              "segment_type": "internal",
+              "description": "An over-the-shoulder shot from behind Elara, whose hunched form fills the foreground. Across the room, Altair takes a seat at an easel directly in her line of sight. He is a dark, sharp figure against a bright window, but his head is turned, his piercing gaze still locked on her. He is an unblinking point of pressure in the otherwise mundane classroom scene. The visual focus on him from her perspective emphasizes her feeling of being pinned down and watched.",
+              "characters": [
+                "elara_vance",
+                "altair_blackwood"
+              ],
+              "dialogues": [],
+              "narration": "He wasn't just looking. He was watching. The way a star collapses into a black hole. Inevitable. Absolute. He found me. Again.",
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "horror",
+              "height_hint": "tall"
+            }
+          ]
+        },
+        {
+          "id": "ch5_s2",
+          "sequence": 2,
+          "title": "Lessons in Sight",
+          "location_id": null,
+          "time_of_day": "Afternoon",
+          "summary": "A panicked Elara confronts Professor Lysander in his cluttered office, where he begins to teach her the basics of controlling her Sight to avoid drawing unwanted divine attention.",
+          "mood": "tense",
+          "segments": [
+            {
+              "id": "ch5_s2_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "A wide shot of a profoundly cluttered professor's office. Books are stacked to the ceiling in precarious towers, overflowing from every shelf. Ancient maps and astronomical charts are pinned haphazardly to the walls. Sunlight streams through a large, grimy arched window, illuminating countless dust motes dancing in the air. The room is a chaotic treasure trove of forgotten knowledge, centered around a large oak desk buried under manuscripts and strange artifacts, creating a mystical, academic atmosphere.",
+              "characters": [],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "wide",
+              "mood": "mysterious",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch5_s2_seg02",
+              "sequence": 2,
+              "segment_type": "dialogue",
+              "description": "A medium-wide shot captures Elara bursting through the office door, her hand still on the frame. Her posture is rigid with panic, her eyes wide and haunted. The messy, towering bookshelves seem to press in on her, visually representing her overwhelmed state. The sharp afternoon light from the window slices across her face, highlighting her frayed nerves and casting long, dramatic shadows behind her. She looks like a cornered animal seeking refuge in a lion's den.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "Professor! You have to tell me what's happening. That... that *thing* in the library... Altair. He almost\u2014"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium_wide",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch5_s2_seg03",
+              "sequence": 3,
+              "segment_type": "dialogue",
+              "description": "An over-the-shoulder shot from Elara's perspective, focusing on a perfectly calm Lysander Sterling. He sits behind his fortress of books, spectacles perched on his nose, looking up from a manuscript. A warm, focused light from a banker's lamp illuminates his patient expression, creating a pocket of serenity amidst the chaos. He steeples his fingers, his demeanor utterly unflappable as he gestures with his head toward a worn leather chair opposite his desk.",
+              "characters": [
+                "lysander_sterling",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "Breathe, Ms. Vance. Panic is a beacon to the things you wish to avoid. Sit. What you saw was real, and what you need now is not fear, but control."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "neutral",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch5_s2_seg04",
+              "sequence": 4,
+              "segment_type": "dialogue",
+              "description": "A tight close-up on Lysander's hands as he picks up an old, tarnished silver compass from his desk. The focus is sharp on the intricate details of the object\u2014the delicate needle, the faded markings\u2014while his scholarly fingers gently cradle it. In the blurred background, Elara's anxious face is visible as she hesitantly sits down. The shot isolates the compass, presenting it as the key to the lesson about to unfold. The air feels heavy with unspoken knowledge.",
+              "characters": [
+                "lysander_sterling",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "Control? How can I control seeing... star-fire and voids where people should be?"
+                },
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "By learning to look without *seeing*. Your Sight is a lens. Right now, it's wide open. You must learn to adjust the aperture."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "mysterious",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch5_s2_seg05",
+              "sequence": 5,
+              "segment_type": "internal",
+              "description": "An extreme close-up on Elara's face, her eyes squeezed shut in concentration. Her brow is furrowed, and the muscles in her jaw are tense with effort. The lighting is soft but dramatic, catching the slight sheen of sweat on her forehead. The shallow depth of field blurs the chaotic office into an indistinct background, isolating Elara in her internal struggle. The composition is tight and claustrophobic, mirroring the pressure she feels inside her own mind.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": "Look without seeing... What does that even mean? It's like trying to hold back the ocean. But I have to. If I don't... he'll find me again.",
+              "sfx": null,
+              "shot_type": "extreme_close_up",
+              "mood": "tense",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch5_s2_seg06",
+              "sequence": 6,
+              "segment_type": "dialogue",
+              "description": "A medium shot from the side, capturing both Lysander and Elara. Lysander leans forward slightly over his desk, his expression calm and instructive, his hands gesturing gently. Elara sits opposite him, her posture rigid, hands clenched into fists on her lap as she focuses on the compass between them. The composition highlights the mentor-student dynamic, a transfer of arcane knowledge happening in a seemingly ordinary, albeit cluttered, university office. The space between them feels charged with potential.",
+              "characters": [
+                "elara_vance",
+                "lysander_sterling"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "Don't fight the visions. Acknowledge them and let them pass. Anchor your perception to the mundane. The cold metal. The faint scratches. Its physical reality."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "neutral",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch5_s2_seg07",
+              "sequence": 7,
+              "segment_type": "reveal",
+              "description": "A dramatic worm's eye view from the surface of the desk, looking up past the compass. As Elara's control wavers and then focuses, the compass begins to glow with a soft, internal starlight. Faint, ethereal lines of constellations trace themselves in the air around it, a miniature nebula swirling within its glass face. In the background, Elara's eyes are wide open, her face a mask of pure astonishment and awe, softly illuminated by the object's otherworldly light.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": "shhhhmmmm",
+              "shot_type": "worms_eye",
+              "mood": "mysterious",
+              "height_hint": "dramatic"
+            },
+            {
+              "id": "ch5_s2_seg08",
+              "sequence": 8,
+              "segment_type": "dialogue",
+              "description": "A medium close-up of Lysander, a rare, small smile gracing his lips. He observes Elara's breakthrough with an expression of quiet satisfaction and pride. The faint, magical glow from the compass on the desk casts a warm, golden light on the lower half of his face, his eyes twinkling with knowing amusement above the rims of his spectacles. The background chaos of his office is soft and out of focus, all attention on this pivotal moment of success.",
+              "characters": [
+                "lysander_sterling",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "I... I see it. It's... it's telling a story. Of stars and sea voyages..."
+                },
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "Excellent. That is the first step. Now for the harder part: learning when to close the lens again."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "happy",
+              "height_hint": "standard"
+            }
+          ]
+        },
+        {
+          "id": "ch5_s3",
+          "sequence": 3,
+          "title": "An Unsettling Offer",
+          "location_id": "st_judes_coffee_shop",
+          "time_of_day": "Afternoon",
+          "summary": "Altair approaches Elara in the bustling campus coffee shop, disarming her with a charming demeanor. He offers to buy her coffee and shows an unsettling, sincere interest in the monstrous figures in her art, leaving Elara tense and suspicious.",
+          "mood": "tense",
+          "segments": [
+            {
+              "id": "ch5_s3_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "A high-angle, wide shot of a bustling university coffee shop, sunlight streaming through large windows. Students are scattered at tables, creating a lively but anonymous backdrop. In a corner, Elara Vance sits alone, hunched over her sketchbook with a stressed expression. The camera angle emphasizes her isolation within the crowd, making her seem small and vulnerable. The atmosphere is warm and mundane, a stark contrast to the divine encounter about to unfold.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "wide",
+              "mood": "neutral",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch5_s3_seg02",
+              "sequence": 2,
+              "segment_type": "dialogue",
+              "description": "An over-the-shoulder shot from behind Elara, focusing on Altair's sudden presence. His hand, impeccably manicured, places a steaming coffee cup on her table, invading her personal space. He leans into the frame, his handsome face breaking into a disarmingly charming smile, though his dark eyes are piercing and intense. Elara looks up, startled, her body language immediately defensive. The background blurs, zeroing in on this abrupt, unwelcome intrusion into her world.",
+              "characters": [
+                "elara_vance",
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "Mind if I join you? You look like you could use this more than I do."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch5_s3_seg03",
+              "sequence": 3,
+              "segment_type": "reaction",
+              "description": "A tight close-up on Elara\u2019s face, capturing her pure, unfiltered panic. Her eyes are wide, pupils constricted, and her lips are slightly parted in a silent gasp. The warm ambient light of the coffee shop casts harsh, contrasting shadows across her features, highlighting the beads of sweat on her temple. Her hand is frozen above her sketchbook, pencil held in a white-knuckled grip. The background is a complete blur of color, symbolizing her world narrowing to the threat before her.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "horror",
+              "height_hint": "short"
+            },
+            {
+              "id": "ch5_s3_seg04",
+              "sequence": 4,
+              "segment_type": "dialogue",
+              "description": "A medium shot capturing both characters at the small table. Altair has seated himself, exuding a relaxed, confident aura as he leans forward, elbows on the table. In stark contrast, Elara is rigid, pulling her sketchbook towards her chest like a shield. The composition places the table between them as a clear dividing line. His casual posture and her tense defensiveness create a powerful visual dynamic of predator and prey engaged in a deceptively civil conversation.",
+              "characters": [
+                "elara_vance",
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "What do you want?"
+                },
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "Just a conversation. I saw your portfolio work. It's... evocative. Tell me about the monsters you draw."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "mysterious",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch5_s3_seg05",
+              "sequence": 5,
+              "segment_type": "reveal",
+              "description": "A dramatic low-angle shot from the surface of the table, looking up at the two. Altair's hand is in the foreground, gesturing gracefully towards Elara's sketchbook. The visible page reveals a chaotic, swirling charcoal drawing of cosmic horrors that subtly echoes Altair's true, starry void form. This worms-eye view makes Altair seem overwhelmingly powerful and all-knowing, while Elara appears cornered and exposed, her deepest secret laid bare on the page between them.",
+              "characters": [
+                "elara_vance",
+                "altair_blackwood"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "worms_eye",
+              "mood": "tense",
+              "height_hint": "dramatic"
+            },
+            {
+              "id": "ch5_s3_seg06",
+              "sequence": 6,
+              "segment_type": "dialogue",
+              "description": "A reverse over-the-shoulder shot from behind Altair. His dark, tailored suit jacket dominates the foreground, visually boxing Elara in. She clutches her sketchbook tighter, her expression a mix of defiance and fear as she tries to lie. The camera focuses on her desperate attempt to appear calm, but the slight tremor in her hands gives her away. The shot composition emphasizes the immense pressure he is putting on her with his calm, probing questions.",
+              "characters": [
+                "elara_vance",
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "They're just drawings. It's for a class."
+                },
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "Are they? They feel... familiar. Like something you've seen with your own eyes."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch5_s3_seg07",
+              "sequence": 7,
+              "segment_type": "dialogue",
+              "description": "An extreme close-up on Elara's wide, terrified eye. The reflection shows a distorted image of Altair leaning forward, his smile unwavering. His voice seems to echo in her mind. The intense focus on her eye magnifies her internal state of panic and disbelief. The lighting is sharp, catching the moisture in her eye and making the reflection of her tormentor horribly clear. This invasive shot brings the reader directly into her moment of terror and realization.",
+              "characters": [
+                "elara_vance",
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "I... I don't know what you're talking about."
+                },
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "I think you do, Elara Vance."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "extreme_close_up",
+              "mood": "horror",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch5_s3_seg08",
+              "sequence": 8,
+              "segment_type": "action",
+              "description": "A medium-wide shot showing Elara abruptly pushing her chair back, the legs scraping loudly against the floor. She shoves her sketchbook into her bag and turns to flee without another word, her movements jerky with panic. Altair remains seated, unmoving, a thoughtful and slightly amused smile on his lips as he watches her go. He makes no move to stop her, confident in his position. The surrounding students glance over momentarily at the noise before returning to their own worlds.",
+              "characters": [
+                "elara_vance",
+                "altair_blackwood"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": "SCRAPE!",
+              "shot_type": "medium_wide",
+              "mood": "tense",
+              "height_hint": "standard"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "ch6",
+      "number": 6,
+      "title": "A Study in Starlight",
+      "synopsis": "Forced into an academic partnership, Elara must navigate Altair's unsettlingly charming proximity, putting Professor Lysander's lessons on controlling her Sight to the ultimate test. As they work on their project, a shared moment of vulnerability reveals a flicker of something other than monstrous power within the god of the void. This newfound complexity proves far more dangerous to Elara's resolve than his previous threats.",
+      "scenes": [
+        {
+          "id": "ch6_s1",
+          "sequence": 1,
+          "title": "A Fated Partnership",
+          "location_id": "st_judes_sculpture_hall",
+          "time_of_day": "Afternoon",
+          "summary": "In their advanced painting class, Professor Lysander announces a semester-long partner project. Despite a supposedly random selection, Altair deftly manipulates the outcome to be paired with a horrified Elara.",
+          "mood": "tense",
+          "segments": [
+            {
+              "id": "ch6_s1_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "A wide, sun-drenched view of the St. Jude's University painting studio. Rows of wooden easels stand at attention, some holding blank canvases, others works-in-progress. The air is thick with the scent of oil paint and turpentine. Light streams through massive arched windows, illuminating floating dust motes and creating long shadows on the paint-splattered floor. The room is filled with the quiet hum of students preparing for class, a calm before the storm.",
+              "characters": [],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "wide",
+              "mood": "neutral",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch6_s1_seg02",
+              "sequence": 2,
+              "segment_type": "dialogue",
+              "description": "Medium shot focusing on Professor Lysander Sterling at the front of the room. He leans against a desk with a wry smile, his tweed jacket slightly rumpled. In the blurred foreground, the back of Elara's head is visible, showing her tense posture as she listens. The composition draws the eye to Lysander, whose casual demeanor belies the gravity of his announcement. The classroom buzzes with anticipation.",
+              "characters": [
+                "lysander_sterling",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "Alright class, settle down. For your final project, you'll be working in pairs. The theme is 'Duality'."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "neutral",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch6_s1_seg03",
+              "sequence": 3,
+              "segment_type": "reaction",
+              "description": "A tight close-up on Elara's face, capturing her immediate, quiet panic. Her eyes are wide, her lips slightly parted in apprehension. The background melts into an indistinct, soft-focus blur of the studio. The lighting is soft, yet it carves out the anxious lines of her expression, with a subtle shadow falling across one side of her face, visually reinforcing the theme of duality and her internal conflict. Her knuckles are white where she grips a paintbrush.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": "Partners? Oh no. Anyone but him. Please, anyone but him.",
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch6_s1_seg04",
+              "sequence": 4,
+              "segment_type": "dialogue",
+              "description": "Over-the-shoulder shot from behind Elara, looking towards Altair a few seats away. He has a relaxed, confident posture, but his eyes are locked onto Elara with unnerving intensity. A small, knowing smirk plays on his lips as he raises his hand. The framing places Elara's tense shoulder in the foreground, making her feel small and cornered, while Altair dominates the center of the shot, a predator who has already singled out his prey.",
+              "characters": [
+                "elara_vance",
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "Professor, perhaps we could choose our own partners? It might foster better creative synergy."
+                },
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "An interesting proposal, Mr. Blackwood. But randomness has its own magic."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "tense",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch6_s1_seg05",
+              "sequence": 5,
+              "segment_type": "dialogue",
+              "description": "Medium shot of Professor Lysander holding up a small glass jar filled with folded slips of paper. He swirls it gently, his gaze fixed on Altair with a challenging, almost amused glint in his eye. The atmosphere in the room is thick with suspense. The lighting focuses on Lysander and the jar, casting the rest of the classroom into slightly softer focus, making this moment between the two knowing figures the central point of tension.",
+              "characters": [
+                "lysander_sterling",
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "So, we will let fate decide. The first name is..."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "mysterious",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch6_s1_seg06",
+              "sequence": 6,
+              "segment_type": "dialogue",
+              "description": "An extreme close-up on the two slips of paper Lysander has drawn from the jar, held between his thumb and forefinger. The focus is incredibly sharp on the texture of the paper. Just as he is about to read them, a barely visible, ephemeral wisp of shadow snakes across the paper slips, seemingly unnoticed. The lighting is dramatic, highlighting the papers and the subtle, dark magic at play, a secret act of manipulation hidden in plain sight.",
+              "characters": [
+                "lysander_sterling"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "Elara Vance."
+                }
+              ],
+              "narration": null,
+              "sfx": "A faint, soundless whisper",
+              "shot_type": "extreme_close_up",
+              "mood": "mysterious",
+              "height_hint": "short"
+            },
+            {
+              "id": "ch6_s1_seg07",
+              "sequence": 7,
+              "segment_type": "reveal",
+              "description": "A dramatic worm's-eye view looking up at Altair, who now stands beside Elara's easel. He looms over her, his expression a mask of polite victory, but his dark eyes hold a predatory gleam. Elara is frozen in her seat, looking up at him with an expression of pure horror and resignation. The low angle makes Altair seem impossibly tall and powerful, casting a long, oppressive shadow over Elara and her canvas. The composition is deliberately unbalanced to emphasize her powerlessness.",
+              "characters": [
+                "elara_vance",
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "lysander_sterling",
+                  "text": "And her partner will be... Altair Blackwood. What a coincidence."
+                },
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "It seems fate has made its choice. I look forward to our... collaboration, Elara."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "worms_eye",
+              "mood": "tense",
+              "height_hint": "dramatic"
+            }
+          ]
+        },
+        {
+          "id": "ch6_s2",
+          "sequence": 2,
+          "title": "Echoes on Canvas",
+          "location_id": "elaras_attic_studio",
+          "time_of_day": "night",
+          "summary": "In Elara's chaotic attic studio, Altair calmly examines her monstrous paintings. He offers critiques with an uncanny accuracy that reveals a sliver of ancient loneliness behind his divine power, leaving Elara both terrified and confused by the intimacy of his insight.",
+          "mood": "tense",
+          "segments": [
+            {
+              "id": "ch6_s2_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "A wide shot captures the entirety of Elara's cluttered attic studio. Moonlight streams through a large, slanted dormer window, illuminating dust motes dancing in the air. Canvases of all sizes lean against walls, furniture, and each other, many displaying half-finished cosmic horrors. In the center of this artistic chaos stands Altair, a figure of still, dark elegance. Elara is partially visible by her easel, a tense silhouette against the moonlit mess.",
+              "characters": [
+                "elara_vance",
+                "altair_blackwood"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "wide",
+              "mood": "mysterious",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch6_s2_seg02",
+              "sequence": 2,
+              "segment_type": "dialogue",
+              "description": "An over-the-shoulder view from behind Elara, who stands rigid, her knuckles white around a paintbrush. In front of her, Altair inspects a huge canvas depicting a swirling vortex of shadowy limbs and cold, distant eyes. His head is tilted in contemplation, his profile sharp against the painting's dark hues. The single light source from a desk lamp creates a dramatic chiaroscuro effect, deepening the shadows that writhe on the canvas and in the room.",
+              "characters": [
+                "elara_vance",
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "You capture their rage well. The desperation."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch6_s2_seg03",
+              "sequence": 3,
+              "segment_type": "reaction",
+              "description": "A tight close-up on Elara's face, her expression a mixture of shock and suspicion. Her wide, hazel eyes are fixed on Altair, her lips slightly parted as if to speak but no words come out. A single smear of cerulean blue paint stands out on her cheek, forgotten. The limited depth of field blurs the monstrous painting behind her into a swirl of dark color, focusing all attention on her unnerved and vulnerable reaction.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch6_s2_seg04",
+              "sequence": 4,
+              "segment_type": "dialogue",
+              "description": "A medium shot frames Altair as he turns from the canvas, his gaze locking onto Elara. His expression is placid, almost gentle, yet his dark eyes hold an unnerving depth. One hand gestures dismissively at the artwork, while the moonlight catches the sharp lines of his tailored black coat. The background is her world\u2014paint-splattered and chaotic\u2014while he remains an island of perfect, terrifying calm within it.",
+              "characters": [
+                "altair_blackwood",
+                "elara_vance"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "But you miss the loneliness. The crushing weight of an endless existence."
+                },
+                {
+                  "character_id": "elara_vance",
+                  "text": "What would you know about it?"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "mysterious",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch6_s2_seg05",
+              "sequence": 5,
+              "segment_type": "dialogue",
+              "description": "Medium-wide shot establishing the tense distance that has opened between them. Elara has taken a step back, her defensive posture contrasting with Altair's relaxed stance. He stands by the largest canvas, a dark void in human form, while she is framed by her work desk, tools and sketches creating a protective barrier. The composition uses the vertical space of the attic to emphasize their separation, the slanted ceiling beams pressing down on the scene.",
+              "characters": [
+                "elara_vance",
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "More than you can imagine."
+                },
+                {
+                  "character_id": "elara_vance",
+                  "text": "They're just... nightmares. Things I see."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium_wide",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch6_s2_seg06",
+              "sequence": 6,
+              "segment_type": "dialogue",
+              "description": "A striking close-up on Altair's hand as he reaches out and gently touches the canvas. His long, immaculate fingers press against a heavily textured, chaotic splash of paint meant to be a monstrous eye. The gesture is unexpectedly tender, a quiet, intimate moment amidst the horror depicted. The sharp focus is on the point of contact, blurring his form and the rest of the painting into a melancholic background.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "Nightmares are merely truths we are not ready to accept. You see them more clearly than anyone."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "melancholic",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch6_s2_seg07",
+              "sequence": 7,
+              "segment_type": "reveal",
+              "description": "A dramatic worm's-eye view looking up at Altair. He lowers his hand from the canvas and looks down at Elara, his face mostly in shadow except for his eyes, which hold a faint, cold, cosmic glow like distant nebulae. He appears impossibly tall and ancient, the low angle making the attic's slanted ceiling feel like the dome of the night sky itself. His expression is one of profound, sorrowful understanding, a look that chills Elara to the bone.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "worms_eye",
+              "mood": "mysterious",
+              "height_hint": "dramatic"
+            },
+            {
+              "id": "ch6_s2_seg08",
+              "sequence": 8,
+              "segment_type": "reaction",
+              "description": "An extreme close-up on Elara's wide, terrified eye. The reflection is crystal clear: two points of cold, starlike light are mirrored in her pupil, a direct reflection of Altair's gaze. A single tear welled at the corner of her eye threatens to fall. The focus is so tight that individual eyelashes and the texture of her iris are visible, capturing the precise moment that his abstract words become a terrifying, concrete reality for her.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "extreme_close_up",
+              "mood": "horror",
+              "height_hint": "standard"
+            }
+          ]
+        },
+        {
+          "id": "ch6_s3",
+          "sequence": 3,
+          "title": "Piercing the Veil",
+          "location_id": "st_judes_sculpture_hall",
+          "time_of_day": "Afternoon",
+          "summary": "While sketching in a sunlit corner of the university sculpture hall filled with plants, Elara intentionally uses her controlled Sight on Altair. Her focused gaze shatters his human glamour, causing the god of the void to recoil in shock and pain for the first time, irrevocably shifting the power dynamic between them.",
+          "mood": "tense",
+          "segments": [
+            {
+              "id": "ch6_s3_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "A wide, tranquil shot of a sun-drenched corner of the university sculpture hall, functioning as a makeshift greenhouse. Golden afternoon light streams through massive arched windows, illuminating classical plaster busts and marble statues draped in lush ivy. Numerous large potted plants and small trees are interspersed between the art pieces, creating a serene, verdant atmosphere. A small wooden table with two chairs, sketchbooks, and art supplies sits in the center, bathed in light.",
+              "characters": [],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "wide",
+              "mood": "neutral",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch6_s3_seg02",
+              "sequence": 2,
+              "segment_type": "dialogue",
+              "description": "Medium shot focusing on Elara and Altair seated at the table. Altair leans back with an air of relaxed confidence, a faint, challenging smirk on his lips as he gazes at her instead of his sketchbook. Elara is visibly tense, her posture rigid as she grips her charcoal pencil. Sunlight from a nearby window catches the side of her face, highlighting her worried expression as she avoids his intense stare. The air between them feels charged and heavy with unspoken tension.",
+              "characters": [
+                "elara_vance",
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "You seem distracted. Is my face truly so difficult to capture?"
+                },
+                {
+                  "character_id": "elara_vance",
+                  "text": "I'm just trying to get the details right."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch6_s3_seg03",
+              "sequence": 3,
+              "segment_type": "internal",
+              "description": "Extreme close-up on Elara's eyes, which are narrowed in intense concentration. A faint, ethereal silver light flickers within her irises, reflecting the greenhouse plants with an otherworldly glow. Her brow is deeply furrowed, capturing the immense mental strain of consciously activating and focusing her Sight. The shot is tight and intimate, emphasizing her internal struggle and resolve as she prepares to look past his facade. The focus is purely on the power building within her gaze.",
+              "characters": [
+                "elara_vance"
+              ],
+              "dialogues": [],
+              "narration": "Lysander's voice echoed in my head. 'Don't just see, Elara. *Look*. Pierce the glamour.'",
+              "sfx": "low thrum",
+              "shot_type": "extreme_close_up",
+              "mood": "mysterious",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch6_s3_seg04",
+              "sequence": 4,
+              "segment_type": "reveal",
+              "description": "A dramatic, tall panel from Elara's point-of-view. Altair's handsome face cracks like dark glass, the fractures revealing a terrifying, swirling abyss of deep space beneath his skin. Miniature stars and violet nebulas churn within the void. He flinches back violently, his body language shifting instantly from casual ease to sharp, agonizing shock. The air around him ripples and distorts, the tranquil greenhouse background warping as if seen through intense heat, signaling the immense power of her gaze.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": "SHATTER",
+              "shot_type": "medium",
+              "mood": "horror",
+              "height_hint": "dramatic"
+            },
+            {
+              "id": "ch6_s3_seg05",
+              "sequence": 5,
+              "segment_type": "reaction",
+              "description": "A tight, visceral close-up on Altair's face, his human glamour restored but his composure utterly broken. His eyes are wide with a mixture of disbelief and genuine pain, his pupils contracted to pinpricks. For the first time, he looks truly vulnerable, his mask of control gone. A single hand is raised slightly, as if to ward off a physical blow. His lips are parted in a silent gasp, his gaze locked on Elara with a new, dangerous intensity.",
+              "characters": [
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "What... was that?"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "tense",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch6_s3_seg06",
+              "sequence": 6,
+              "segment_type": "dialogue",
+              "description": "Over-the-shoulder shot from behind Altair, focused on Elara. She is breathing heavily, her chest rising and falling from the exertion, looking both terrified and empowered by what she has done. Her eyes are wide, but her chin is held high, meeting his shocked stare without flinching. Her sketchbook lies forgotten on the floor beside her chair. The power dynamic in the room has been completely rewritten, and the dawning realization is clear on her face.",
+              "characters": [
+                "elara_vance",
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "I told you. I was getting the details right."
+                },
+                {
+                  "character_id": "altair_blackwood",
+                  "text": "No mortal can see my details."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "tense",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch6_s3_seg07",
+              "sequence": 7,
+              "segment_type": "dialogue",
+              "description": "A low-angle medium shot. Altair slowly rises from his chair, his previous casual demeanor replaced by a predatory stillness that commands the space. He looms over the still-seated Elara, casting a long, imposing shadow that engulfs her. Elara tilts her head back to maintain eye contact, her expression a defiant mask hiding her fear. The lush plants around them suddenly feel like the bars of a cage, trapping them in this new, dangerous confrontation.",
+              "characters": [
+                "elara_vance",
+                "altair_blackwood"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "elara_vance",
+                  "text": "Then maybe you shouldn't assume what I am."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "worms_eye",
+              "mood": "tense",
+              "height_hint": "tall"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    }
+  ],
+  "genre": "fantasy romance",
+  "tags": [
+    "fantasy",
+    "webtoon",
+    "vertical scroll"
+  ]
+}

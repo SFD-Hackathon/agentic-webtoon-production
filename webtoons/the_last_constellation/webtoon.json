@@ -1,0 +1,703 @@
+{
+  "id": "the_last_constellation",
+  "title": "The Last Constellation",
+  "description": "In a world where ancient gods walk among mortals disguised as CEOs and celebrities, a struggling art student discovers she can see their true forms. When the cold and enigmatic God of the Night Sky takes an interest in her unusual ability, she's pulled into a dangerous game of divine politics, forbidden attraction, and a prophecy that could reshape both realms.",
+  "premise": "An art student who can see through divine disguises catches the attention of a powerful god hiding a dark secret.",
+  "style": {
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "line_weight": "medium",
+    "shading_style": "cel",
+    "canvas_width": 800,
+    "background_style": "detailed"
+  },
+  "characters": [
+    {
+      "id": "hana",
+      "name": "Hana Lee",
+      "description": "A talented but struggling 22-year-old art student working part-time at a luxury hotel to pay tuition. Kind-hearted and observant, she's always felt like an outsider who sees the world differently. Determined and resourceful despite her circumstances. Has a habit of sketching people she finds interesting.",
+      "visual_traits": "Young Korean woman, early 20s, long wavy dark brown hair often in a messy bun, large expressive honey-brown eyes with flecks of gold, fair skin with a small beauty mark under her left eye, petite build. Usually wears simple clothes - oversized sweaters, jeans, canvas sneakers. Always carries a worn leather sketchbook.",
+      "age": "22",
+      "main": true,
+      "expressions": [
+        {
+          "expression": "neutral",
+          "url": null,
+          "prompt": null
+        },
+        {
+          "expression": "happy",
+          "url": null,
+          "prompt": null
+        },
+        {
+          "expression": "sad",
+          "url": null,
+          "prompt": null
+        },
+        {
+          "expression": "surprised",
+          "url": null,
+          "prompt": null
+        },
+        {
+          "expression": "determined",
+          "url": null,
+          "prompt": null
+        },
+        {
+          "expression": "blushing",
+          "url": null,
+          "prompt": null
+        }
+      ],
+      "url": null,
+      "assets": [],
+      "first_name": "Hana",
+      "last_name": "Lee",
+      "nickname": null
+    },
+    {
+      "id": "caelum",
+      "name": "Caelum / James Shin",
+      "description": "The God of the Night Sky, one of the most powerful celestial deities. In his mortal disguise as James Shin, he's the mysterious 28-year-old CEO of Stellaris Corp, known for his cold demeanor and impossibly perfect appearance. Beneath his icy exterior lies centuries of loneliness and a tragic past. He's drawn to Hana because she's the first mortal in millennia who can see his true form.",
+      "visual_traits": "Impossibly handsome man appearing late 20s, tall and lean muscular build, silver-white hair that seems to shimmer like starlight, piercing ice-blue eyes that glow faintly in darkness, sharp aristocratic features, pale luminous skin. In mortal form: styled black hair, dark blue eyes, always in immaculate black designer suits. True form: hair flows like liquid starlight, constellation patterns visible on skin, eyes like galaxies.",
+      "age": "immortal (appears 28)",
+      "main": true,
+      "expressions": [
+        {
+          "expression": "neutral",
+          "url": null,
+          "prompt": null
+        },
+        {
+          "expression": "cold",
+          "url": null,
+          "prompt": null
+        },
+        {
+          "expression": "intrigued",
+          "url": null,
+          "prompt": null
+        },
+        {
+          "expression": "protective",
+          "url": null,
+          "prompt": null
+        },
+        {
+          "expression": "vulnerable",
+          "url": null,
+          "prompt": null
+        },
+        {
+          "expression": "angry",
+          "url": null,
+          "prompt": null
+        }
+      ],
+      "url": null,
+      "assets": [],
+      "first_name": "Caelum",
+      "last_name": "/ James Shin",
+      "nickname": null
+    },
+    {
+      "id": "mira",
+      "name": "Mira Kang",
+      "description": "Hana's bubbly best friend and roommate, also an art student. Obsessed with celebrity gossip and the mysterious CEO James Shin. Fiercely loyal and always trying to get Hana to have more fun.",
+      "visual_traits": "Korean woman, early 20s, short bobbed black hair with purple highlights, bright dark eyes, round cheerful face, average height, trendy colorful fashion sense, multiple ear piercings.",
+      "age": "22",
+      "main": false,
+      "expressions": [],
+      "url": null,
+      "assets": [],
+      "first_name": "Mira",
+      "last_name": "Kang",
+      "nickname": null
+    }
+  ],
+  "locations": [
+    {
+      "id": "hotel_lobby",
+      "name": "Grand Celestial Hotel - Lobby",
+      "description": "Opulent luxury hotel lobby with soaring marble columns, crystal chandeliers casting prismatic light, polished black marble floors reflecting golden accents, towering windows with city views, elegant guests in designer clothes, subtle celestial motifs in the architecture - star patterns in the floor, constellation murals on the ceiling.",
+      "time_variants": [
+        "day",
+        "evening",
+        "night"
+      ],
+      "url": null,
+      "assets": []
+    },
+    {
+      "id": "hana_apartment",
+      "name": "Hana's Apartment",
+      "description": "Small but cozy studio apartment, walls covered in sketches and paintings, art supplies everywhere, warm fairy lights strung across the ceiling, a cluttered desk by the window, plants on the windowsill, a worn but comfortable couch, stacks of art books.",
+      "time_variants": [
+        "morning",
+        "night"
+      ],
+      "url": null,
+      "assets": []
+    },
+    {
+      "id": "rooftop_garden",
+      "name": "Hotel Rooftop Garden",
+      "description": "Secret rooftop garden at the top of the hotel, lush greenery and flowers, stone pathways lit by soft lanterns, a central fountain, panoramic view of the glittering city skyline, stars visible above, intimate and magical atmosphere.",
+      "time_variants": [
+        "sunset",
+        "night"
+      ],
+      "url": null,
+      "assets": []
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch1",
+      "number": 1,
+      "title": "The Eyes That See",
+      "synopsis": "Hana works a late shift at the Grand Celestial Hotel when she encounters the infamous CEO James Shin. But unlike everyone else, she sees something terrifying and beautiful beneath his human facade - his true divine form. Their eyes meet, and he realizes she can see him. Everything changes.",
+      "scenes": [
+        {
+          "id": "ch1_s1",
+          "sequence": 1,
+          "title": "Late Night Shift",
+          "location_id": "hotel_lobby",
+          "time_of_day": "night",
+          "weather": null,
+          "summary": "Hana works late at the hotel, tired but pushing through. She sketches guests during quiet moments.",
+          "mood": "neutral",
+          "segments": [
+            {
+              "id": "ch1_s1_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "Extreme wide shot of the Grand Celestial Hotel at night. The building towers against the dark sky, every window glowing warm gold. Stars twinkle above. The city sprawls below, alive with lights. Elegant cars pull up to the entrance.",
+              "characters": [],
+              "dialogues": [],
+              "narration": "The Grand Celestial Hotel. Where the city's elite come to be seen.",
+              "sfx": null,
+              "shot_type": "extreme_wide",
+              "mood": "mysterious",
+              "scroll_pacing": "slow",
+              "height_hint": "tall",
+              "location_id": "hotel_lobby",
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s1_seg02",
+              "sequence": 2,
+              "segment_type": "establishing",
+              "description": "Wide shot of the opulent hotel lobby interior. Crystal chandeliers sparkle overhead, marble floors gleam, wealthy guests mill about in designer clothes. In the corner, behind the concierge desk, a small figure in a hotel uniform - Hana - can be seen.",
+              "characters": [
+                "hana"
+              ],
+              "dialogues": [],
+              "narration": "And where I come to pay my rent.",
+              "sfx": null,
+              "shot_type": "wide",
+              "mood": "neutral",
+              "scroll_pacing": "normal",
+              "height_hint": "standard",
+              "location_id": "hotel_lobby",
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s1_seg03",
+              "sequence": 3,
+              "segment_type": "dialogue",
+              "description": "Medium shot of Hana at the concierge desk, leaning on her hand tiredly. Her hair is escaping her bun, dark circles under her eyes. She's sneakily sketching in a small notebook hidden behind the desk. Her expression is one of tired determination.",
+              "characters": [
+                "hana"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "hana",
+                  "text": "Just three more hours...",
+                  "style": "thought"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "neutral",
+              "scroll_pacing": "normal",
+              "height_hint": "standard",
+              "location_id": "hotel_lobby",
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s1_seg04",
+              "sequence": 4,
+              "segment_type": "internal",
+              "description": "Close-up of Hana's sketchbook showing quick gesture drawings of hotel guests - a woman in furs, a businessman on his phone, a couple laughing. The sketches are skilled and capture personality in just a few lines.",
+              "characters": [
+                "hana"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "hana",
+                  "text": "At least I get good reference material here.",
+                  "style": "thought"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "neutral",
+              "scroll_pacing": "normal",
+              "height_hint": "short",
+              "location_id": null,
+              "url": null,
+              "local_path": null
+            }
+          ]
+        },
+        {
+          "id": "ch1_s2",
+          "sequence": 2,
+          "title": "The Arrival",
+          "location_id": "hotel_lobby",
+          "time_of_day": "night",
+          "weather": null,
+          "summary": "The atmosphere shifts as James Shin arrives. Everyone notices him. Hana looks up and sees something impossible - his true divine form overlaid on his human appearance.",
+          "mood": "mysterious",
+          "segments": [
+            {
+              "id": "ch1_s2_seg01",
+              "sequence": 1,
+              "segment_type": "transition",
+              "description": "Wide shot of the lobby as the main doors open. A cold wind seems to sweep through. All heads turn toward the entrance. The lighting shifts subtly cooler. A silhouette stands in the doorway, backlit dramatically.",
+              "characters": [],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "wide",
+              "mood": "mysterious",
+              "scroll_pacing": "slow",
+              "height_hint": "standard",
+              "location_id": "hotel_lobby",
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s2_seg02",
+              "sequence": 2,
+              "segment_type": "reaction",
+              "description": "Quick panels showing reactions: a woman gasps, hand to chest. A businessman straightens his tie nervously. Two women whisper to each other excitedly. Everyone stares at the entrance.",
+              "characters": [],
+              "dialogues": [],
+              "narration": "The air changed. Everyone felt it.",
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "tense",
+              "scroll_pacing": "quick",
+              "height_hint": "short",
+              "location_id": "hotel_lobby",
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s2_seg03",
+              "sequence": 3,
+              "segment_type": "reveal",
+              "description": "Medium-wide shot of James Shin walking into the lobby. Impeccably dressed in a black suit, black hair perfectly styled, devastatingly handsome with cold, sharp features. He moves with predatory grace. Hotel staff bow as he passes. But to normal eyes, he looks merely like a beautiful, intimidating man.",
+              "characters": [
+                "caelum"
+              ],
+              "dialogues": [],
+              "narration": "James Shin. CEO of Stellaris Corp. The man everyone wanted to know.",
+              "sfx": null,
+              "shot_type": "medium_wide",
+              "mood": "mysterious",
+              "scroll_pacing": "slow",
+              "height_hint": "tall",
+              "location_id": "hotel_lobby",
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s2_seg04",
+              "sequence": 4,
+              "segment_type": "reaction",
+              "description": "Medium shot of Hana looking up from her sketchbook, curious about the commotion. Her expression is mildly interested but not impressed - she's seen rich people before.",
+              "characters": [
+                "hana"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "hana",
+                  "text": "What's all the fuss about\u2014",
+                  "style": "thought"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "neutral",
+              "scroll_pacing": "normal",
+              "height_hint": "standard",
+              "location_id": null,
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s2_seg05",
+              "sequence": 5,
+              "segment_type": "reveal",
+              "description": "DRAMATIC SPLASH: What Hana sees. James Shin's true form overlaid on his human body like a double exposure. His hair transforms to flowing liquid starlight, his skin covered in glowing constellation patterns, his eyes are swirling galaxies of blue and silver. Ethereal, terrifying, impossibly beautiful. Divine power radiates from him like visible light.",
+              "characters": [
+                "caelum"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "mysterious",
+              "scroll_pacing": "dramatic",
+              "height_hint": "dramatic",
+              "location_id": null,
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s2_seg06",
+              "sequence": 6,
+              "segment_type": "reaction",
+              "description": "Extreme close-up of Hana's face. Her honey-brown eyes are wide with shock, the golden flecks in her irises seeming to glow. Her lips are parted. Her sketchbook slips from her fingers. Pure, visceral shock.",
+              "characters": [
+                "hana"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": "!!",
+              "shot_type": "extreme_close_up",
+              "mood": "tense",
+              "scroll_pacing": "dramatic",
+              "height_hint": "standard",
+              "location_id": null,
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s2_seg07",
+              "sequence": 7,
+              "segment_type": "sfx",
+              "description": "Close-up of Hana's sketchbook hitting the marble floor with a loud clatter. Pages flutter open. The sound echoes in the suddenly quiet lobby.",
+              "characters": [],
+              "dialogues": [],
+              "narration": null,
+              "sfx": "CLATTER",
+              "shot_type": "close_up",
+              "mood": "tense",
+              "scroll_pacing": "quick",
+              "height_hint": "short",
+              "location_id": null,
+              "url": null,
+              "local_path": null
+            }
+          ]
+        },
+        {
+          "id": "ch1_s3",
+          "sequence": 3,
+          "title": "Seen",
+          "location_id": "hotel_lobby",
+          "time_of_day": "night",
+          "weather": null,
+          "summary": "Caelum senses something wrong. He turns and his eyes meet Hana's. He realizes immediately - she can see him. Really see him. For the first time in centuries, someone sees his true form.",
+          "mood": "tense",
+          "segments": [
+            {
+              "id": "ch1_s3_seg01",
+              "sequence": 1,
+              "segment_type": "reaction",
+              "description": "Medium shot of Caelum mid-stride, suddenly freezing. His eyes narrow almost imperceptibly. A micro-expression of confusion crosses his usually stoic face. Something has caught his attention.",
+              "characters": [
+                "caelum"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "tense",
+              "scroll_pacing": "slow",
+              "height_hint": "standard",
+              "location_id": null,
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s3_seg02",
+              "sequence": 2,
+              "segment_type": "reveal",
+              "description": "Over-shoulder shot from behind Caelum, looking toward the concierge desk. Through the crowd, he spots Hana - small, trembling, staring directly at him with those strange golden-flecked eyes. Everyone else looks away respectfully. But she stares. She SEES.",
+              "characters": [
+                "caelum",
+                "hana"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "tense",
+              "scroll_pacing": "slow",
+              "height_hint": "tall",
+              "location_id": null,
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s3_seg03",
+              "sequence": 3,
+              "segment_type": "reaction",
+              "description": "Close-up of Caelum's face. His cold mask cracks slightly - his eyes widen a fraction, his jaw tightens. For just a moment, something ancient and hungry flashes in his galaxy eyes. Interest. Danger. Recognition.",
+              "characters": [
+                "caelum"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "caelum",
+                  "text": "...Impossible.",
+                  "style": "whisper"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "tense",
+              "scroll_pacing": "dramatic",
+              "height_hint": "standard",
+              "location_id": null,
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s3_seg04",
+              "sequence": 4,
+              "segment_type": "dialogue",
+              "description": "Wide shot showing the distance between them across the lobby - Caelum on one side, Hana on the other, the crowd parting between them like water. Their eyes locked. An invisible tension connects them like a thread.",
+              "characters": [
+                "caelum",
+                "hana"
+              ],
+              "dialogues": [],
+              "narration": "In that moment, across a room full of people, everything changed.",
+              "sfx": null,
+              "shot_type": "wide",
+              "mood": "tense",
+              "scroll_pacing": "slow",
+              "height_hint": "tall",
+              "location_id": "hotel_lobby",
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s3_seg05",
+              "sequence": 5,
+              "segment_type": "reaction",
+              "description": "Close-up of Hana's hand trembling as she grips the edge of the concierge desk. Her knuckles are white. She can't look away, even though every instinct screams at her to run.",
+              "characters": [
+                "hana"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "hana",
+                  "text": "What... what is he?",
+                  "style": "thought"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "tense",
+              "scroll_pacing": "normal",
+              "height_hint": "short",
+              "location_id": null,
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s3_seg06",
+              "sequence": 6,
+              "segment_type": "action",
+              "description": "Medium shot of Caelum changing direction mid-step, now walking directly toward the concierge desk. Toward Hana. His movement is fluid, predatory. The crowd parts for him unconsciously. His eyes never leave her.",
+              "characters": [
+                "caelum"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "tense",
+              "scroll_pacing": "slow",
+              "height_hint": "standard",
+              "location_id": null,
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s3_seg07",
+              "sequence": 7,
+              "segment_type": "reaction",
+              "description": "Medium shot of Hana backing up slightly, pressing against the wall behind the desk. Fear and fascination war on her face. She wants to run but can't move. He's getting closer.",
+              "characters": [
+                "hana"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "hana",
+                  "text": "He's coming this way. He knows. He knows I can see\u2014",
+                  "style": "thought"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "tense",
+              "scroll_pacing": "normal",
+              "height_hint": "standard",
+              "location_id": null,
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s3_seg08",
+              "sequence": 8,
+              "segment_type": "reveal",
+              "description": "Dramatic low angle shot as Caelum arrives at the desk, towering over Hana. His shadow falls over her. Up close, his divine form is even more overwhelming - starlight seems to drift off his shoulders like snow. His expression is unreadable, but his galaxy eyes burn with intensity.",
+              "characters": [
+                "caelum",
+                "hana"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "worms_eye",
+              "mood": "tense",
+              "scroll_pacing": "dramatic",
+              "height_hint": "tall",
+              "location_id": null,
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s3_seg09",
+              "sequence": 9,
+              "segment_type": "dialogue",
+              "description": "Close-up two-shot of their faces. Caelum looking down with dangerous curiosity, Hana looking up with terrified defiance. The air between them crackles with tension. He speaks, his voice low enough that only she can hear.",
+              "characters": [
+                "caelum",
+                "hana"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "caelum",
+                  "text": "You can see me.",
+                  "style": "whisper"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "tense",
+              "scroll_pacing": "dramatic",
+              "height_hint": "standard",
+              "location_id": null,
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s3_seg10",
+              "sequence": 10,
+              "segment_type": "dialogue",
+              "description": "Extreme close-up of Hana's face, her golden-flecked eyes reflecting his starlight. Despite her fear, something fierce sparks in her expression. She speaks before she can stop herself.",
+              "characters": [
+                "hana"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "hana",
+                  "text": "What... are you?",
+                  "style": "whisper"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "extreme_close_up",
+              "mood": "tense",
+              "scroll_pacing": "dramatic",
+              "height_hint": "standard",
+              "location_id": null,
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s3_seg11",
+              "sequence": 11,
+              "segment_type": "reveal",
+              "description": "Final panel: extreme close-up of Caelum's lips curving into the ghost of a smile - the first emotion he's shown. It's not a kind smile. It's the smile of someone who's found something interesting after centuries of boredom. Dangerous. Captivating.",
+              "characters": [
+                "caelum"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "caelum",
+                  "text": "Interesting.",
+                  "style": "normal"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "extreme_close_up",
+              "mood": "mysterious",
+              "scroll_pacing": "dramatic",
+              "height_hint": "standard",
+              "location_id": null,
+              "url": null,
+              "local_path": null
+            },
+            {
+              "id": "ch1_s3_seg12",
+              "sequence": 12,
+              "segment_type": "narration",
+              "description": "Black panel with stylized starfield background. Text overlay. End of chapter hook.",
+              "characters": [],
+              "dialogues": [],
+              "narration": "That night, I learned that gods walk among us. And one of them had just noticed me.",
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "mysterious",
+              "scroll_pacing": "slow",
+              "height_hint": "tall",
+              "location_id": null,
+              "url": null,
+              "local_path": null
+            }
+          ]
+        }
+      ],
+      "cover_url": null,
+      "assets": [],
+      "status": "draft"
+    }
+  ],
+  "cover_url": null,
+  "assets": [],
+  "genre": "fantasy_romance",
+  "tags": [
+    "romance",
+    "fantasy",
+    "gods",
+    "modern_fantasy",
+    "slow_burn",
+    "supernatural"
+  ],
+  "target_audience": "young_adult",
+  "estimated_chapters": 50
+}

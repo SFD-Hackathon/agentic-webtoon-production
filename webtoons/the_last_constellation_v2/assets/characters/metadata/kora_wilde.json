@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "character_id": "kora_wilde",
+  "character_name": "Kora Wilde",
+  "timestamp": "2025-11-23T09:43:44.380924",
+  "input_params": {
+    "name": "Kora Wilde",
+    "visual_traits": "Female, looks early 20s, curvy athletic build, warm deep brown skin, vibrant pink hair styled in twin space buns, bright amber eyes, wearing a neon yellow crop top under denim overalls, colorful chunky plastic jewelry, combat boots, holding a bubble tea, energetic and wide-mouthed laughing expression.",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "pose": "bust",
+    "expression": "confident",
+    "background": "simple gradient dark blue to black",
+    "model": "hard"
+  },
+  "prompt": "Character reference sheet for webtoon production. manhwa art style. vibrant color palette. Character: Kora Wilde. Key visual traits to emphasize: Female, looks early 20s, curvy athletic build, warm deep brown skin, vibrant pink hair styled in twin space buns, bright amber eyes, wearing a neon yellow crop top under denim overalls, colorful chunky plastic jewelry, combat boots, holding a bubble tea, energetic and wide-mouthed laughing expression.. Pose: bust shot from chest up, front facing. Expression: confident. Background: simple gradient dark blue to black, no environment details. Clean lines, professional character design. Consistent proportions for repeated use in scenes. Focus on distinguishing features for visual consistency. No text, no watermarks, no logos",
+  "output_path": "webtoons/the_last_constellation_v2/assets/characters/kora_wilde.png",
+  "model_used": "gemini-3-pro-image-preview",
+  "usage": {
+    "prompt_tokens": 153,
+    "completion_tokens": 1545,
+    "total_tokens": 1698,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 153,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 251
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "output_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  },
+  "error": ""
+}
