@@ -1048,7 +1048,7 @@ class WebtoonHandler(http.server.SimpleHTTPRequestHandler):
 
         # Build debug toggle URL
         debug_toggle_url = f"/view/{webtoon_id}/ch{ch_num}{'?debug=1' if not debug_mode else ''}"
-        debug_toggle_text = "Debug: OFF" if not debug_mode else "Debug: ON"
+        debug_toggle_text = "Developer: OFF" if not debug_mode else "Developer: ON"
 
         html = f"""<!DOCTYPE html>
 <html lang="en">
@@ -1084,14 +1084,18 @@ class WebtoonHandler(http.server.SimpleHTTPRequestHandler):
         .header h1 {{ font-size: 16px; }}
         .debug-toggle {{
             background: {'#e94560' if debug_mode else '#333'};
-            color: #fff;
+            color: #fff !important;
             padding: 6px 12px;
             border-radius: 4px;
             font-size: 12px;
             font-weight: 500;
             transition: background 0.2s;
+            text-decoration: none;
         }}
-        .debug-toggle:hover {{ background: {'#ff6b8a' if debug_mode else '#555'}; }}
+        .debug-toggle:hover {{
+            background: {'#ff6b8a' if debug_mode else '#555'};
+            color: #fff !important;
+        }}
 
         /* Debug panel for characters/locations at top */
         .debug-top-panel {{
@@ -1640,6 +1644,83 @@ class WebtoonHandler(http.server.SimpleHTTPRequestHandler):
             font-size: 9px;
         }}
 
+        /* Developer mode editable fields */
+        .description-edit, .creator-request {{
+            width: 100%;
+            background: #0a0a0f;
+            border: 1px solid #30363d;
+            border-radius: 4px;
+            color: #c9d1d9;
+            font-size: 11px;
+            font-family: 'JetBrains Mono', monospace;
+            padding: 8px;
+            margin-top: 4px;
+            resize: vertical;
+            line-height: 1.4;
+        }}
+        .description-edit:focus, .creator-request:focus {{
+            outline: none;
+            border-color: #58a6ff;
+            background: #0d1117;
+        }}
+        .creator-request {{
+            font-style: italic;
+            color: #8b949e;
+        }}
+        .creator-request:focus {{
+            color: #c9d1d9;
+        }}
+        .regen-button {{
+            width: 100%;
+            background: linear-gradient(180deg, #238636 0%, #1a6b28 100%);
+            color: #fff;
+            border: 1px solid #2ea043;
+            border-radius: 6px;
+            padding: 10px 16px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 12px;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }}
+        .regen-button:hover {{
+            background: linear-gradient(180deg, #2ea043 0%, #238636 100%);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 8px rgba(35, 134, 54, 0.3);
+        }}
+        .regen-button:active {{
+            transform: translateY(0);
+        }}
+        .regen-button:disabled {{
+            background: #333;
+            border-color: #444;
+            cursor: not-allowed;
+            opacity: 0.5;
+        }}
+        .regen-status {{
+            margin-top: 8px;
+            padding: 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            text-align: center;
+        }}
+        .regen-status.success {{
+            background: #238636;
+            color: #fff;
+        }}
+        .regen-status.error {{
+            background: #da3633;
+            color: #fff;
+        }}
+        .regen-status.loading {{
+            background: #1f6feb;
+            color: #fff;
+        }}
+
         .end-card {{
             text-align: center;
             padding: 50px 20px;
@@ -1882,7 +1963,17 @@ class WebtoonHandler(http.server.SimpleHTTPRequestHandler):
                     <div class="meta-row"><span class="meta-label">output:</span><span class="meta-value">{gen_meta.get('output_path', 'N/A')}</span></div>
                     <div class="meta-row"><span class="meta-label">dims:</span><span class="meta-value">{dimensions.get('width', '?')}x{dimensions.get('height', '?')}</span></div>
                 </div>
-                <div class="section-title" style="margin-top: 8px;">Prompt</div>
+                <div class="section-title" style="margin-top: 8px;">Description (editable)</div>
+                <textarea class="description-edit" id="desc_{seg['id']}" rows="3">{html_escape.escape(full_seg.get('description', ''))}</textarea>
+
+                <div class="section-title" style="margin-top: 8px;">Creator Request</div>
+                <textarea class="creator-request" id="request_{seg['id']}" rows="2" placeholder="e.g., 'Make Teddy's bow more red' or 'Add more flowers in background'"></textarea>
+
+                <button class="regen-button" onclick="regenerateSegment('{webtoon_id}', {ch_num}, '{seg['id']}')">🔄 Regenerate Panel</button>
+                <div class="regen-status" id="status_{seg['id']}" style="display: none;"></div>
+
+                <div class="section-title" style="margin-top: 12px;">Panel #{full_seg.get('sequence', '?')}</div>
+                <div class="section-title" style="margin-top: 8px;">Original Generation Prompt</div>
                 <div class="prompt-text">{prompt_text}</div>
                 <div class="api-info">
                     <div class="section-title">API Response</div>
@@ -1934,10 +2025,22 @@ class WebtoonHandler(http.server.SimpleHTTPRequestHandler):
     </div>
 
     <script>
-        // Auto-refresh every 5 seconds if still generating
+        // Auto-refresh only if segments are still being generated and not in developer mode
+        const debugMode = {'true' if debug_mode else 'false'};
         const segmentCount = {len(segments)};
-        if (segmentCount < 23) {{
-            setTimeout(() => location.reload(), 5000);
+        const segmentsWithImages = {sum(1 for seg in segments if seg.get('url'))};
+        const isGenerating = segmentCount > 0 && segmentsWithImages < segmentCount;
+
+        // Only auto-refresh if:
+        // 1. We're NOT in developer mode
+        // 2. Segments are still being generated
+        if (!debugMode && isGenerating) {{
+            console.log(`Auto-refresh enabled: ${{segmentsWithImages}}/${{segmentCount}} segments generated`);
+            setTimeout(() => location.reload(), 10000); // Refresh every 10 seconds
+        }} else if (debugMode) {{
+            console.log('Developer mode: Auto-refresh disabled');
+        }} else {{
+            console.log('All segments generated: Auto-refresh disabled');
         }}
 
         // Chapter modal functions
@@ -2053,6 +2156,120 @@ class WebtoonHandler(http.server.SimpleHTTPRequestHandler):
                 closeChapterModal();
             }}
         }});
+
+        // Track ongoing regenerations for parallel processing
+        const activeRegenerations = new Set();
+
+        // Regenerate segment function (supports parallel execution)
+        async function regenerateSegment(webtoonId, chapterNum, segmentId) {{
+            const descElem = document.getElementById('desc_' + segmentId);
+            const requestElem = document.getElementById('request_' + segmentId);
+            const statusElem = document.getElementById('status_' + segmentId);
+            const buttonElem = event.target;
+
+            // Check if this segment is already being regenerated
+            if (activeRegenerations.has(segmentId)) {{
+                statusElem.style.display = 'block';
+                statusElem.className = 'regen-status loading';
+                statusElem.textContent = '⏳ Already regenerating...';
+                return;
+            }}
+
+            const newDescription = descElem.value;
+            const creatorRequest = requestElem.value;
+
+            // Mark as regenerating
+            activeRegenerations.add(segmentId);
+
+            // Show loading status
+            statusElem.style.display = 'block';
+            statusElem.className = 'regen-status loading';
+            statusElem.textContent = '⏳ Regenerating panel...';
+            buttonElem.disabled = true;
+
+            try {{
+                const response = await fetch('/api/regenerate', {{
+                    method: 'POST',
+                    headers: {{
+                        'Content-Type': 'application/json',
+                    }},
+                    body: JSON.stringify({{
+                        webtoon_id: webtoonId,
+                        chapter_number: chapterNum,
+                        segment_id: segmentId,
+                        new_description: newDescription,
+                        creator_request: creatorRequest
+                    }})
+                }});
+
+                const result = await response.json();
+
+                if (result.success) {{
+                    statusElem.className = 'regen-status success';
+                    statusElem.textContent = '✓ Panel regenerated! Loading new image...';
+
+                    // Find the image element for this segment
+                    const segmentDiv = document.getElementById(segmentId);
+                    const imageElem = segmentDiv ? segmentDiv.querySelector('img') : null;
+
+                    console.log('Segment ID:', segmentId);
+                    console.log('Segment div:', segmentDiv);
+                    console.log('Image element:', imageElem);
+
+                    if (imageElem) {{
+                        const originalSrc = imageElem.src.split('?')[0]; // Remove old cache buster
+                        const newSrc = originalSrc + '?t=' + new Date().getTime();
+
+                        console.log('Original src:', originalSrc);
+                        console.log('New src:', newSrc);
+
+                        // Set a timeout in case image doesn't load
+                        const loadTimeout = setTimeout(() => {{
+                            console.log('Image load timeout - reloading page');
+                            statusElem.textContent = '✓ Reloading page to show new image...';
+                            setTimeout(() => location.reload(), 500);
+                        }}, 5000); // 5 second timeout
+
+                        // Wait for image to load
+                        imageElem.onload = function() {{
+                            clearTimeout(loadTimeout);
+                            console.log('Image loaded successfully');
+                            statusElem.textContent = '✓ Panel updated successfully!';
+                            setTimeout(() => {{
+                                statusElem.style.display = 'none';
+                                buttonElem.disabled = false;
+                                activeRegenerations.delete(segmentId);
+                            }}, 2000);
+                        }};
+
+                        imageElem.onerror = function() {{
+                            clearTimeout(loadTimeout);
+                            console.error('Image load error');
+                            statusElem.className = 'regen-status error';
+                            statusElem.textContent = '✗ Error loading new image - reloading page...';
+                            setTimeout(() => location.reload(), 1000);
+                        }};
+
+                        // Trigger reload by changing src
+                        imageElem.src = newSrc;
+                    }} else {{
+                        console.log('Image element not found - reloading page');
+                        statusElem.textContent = '✓ Reloading page to show new image...';
+                        setTimeout(() => location.reload(), 1000);
+                    }}
+                }} else {{
+                    statusElem.className = 'regen-status error';
+                    statusElem.textContent = '✗ Error: ' + (result.error || 'Unknown error');
+                    buttonElem.disabled = false;
+                    activeRegenerations.delete(segmentId);
+                }}
+            }} catch (error) {{
+                statusElem.className = 'regen-status error';
+                statusElem.textContent = '✗ Network error: ' + error.message;
+                buttonElem.disabled = false;
+                activeRegenerations.delete(segmentId);
+            }}
+        }}
     </script>
 </body>
 </html>
@@ -2091,6 +2308,77 @@ class WebtoonHandler(http.server.SimpleHTTPRequestHandler):
             self.wfile.write(webtoon_json.read_bytes())
         else:
             self.send_error(404, "Webtoon not found")
+
+    def do_POST(self):
+        """Handle POST requests for regeneration."""
+        import subprocess
+
+        parsed = urlparse(self.path)
+        path = unquote(parsed.path)
+
+        if path == "/api/regenerate":
+            # Read the request body
+            content_length = int(self.headers['Content-Length'])
+            post_data = self.rfile.read(content_length)
+            data = json.loads(post_data.decode('utf-8'))
+
+            webtoon_id = data.get('webtoon_id')
+            chapter_number = data.get('chapter_number')
+            segment_id = data.get('segment_id')
+            new_description = data.get('new_description', '')
+            creator_request = data.get('creator_request', '')
+
+            try:
+                # Load webtoon.json
+                webtoon_json_path = WEBTOONS_DIR / webtoon_id / "webtoon.json"
+                with open(webtoon_json_path, 'r') as f:
+                    webtoon_data = json.load(f)
+
+                # Update the segment description if changed
+                for chapter in webtoon_data['chapters']:
+                    if chapter['number'] == chapter_number:
+                        for scene in chapter['scenes']:
+                            for segment in scene['segments']:
+                                if segment['id'] == segment_id:
+                                    # Update description
+                                    if new_description:
+                                        segment['description'] = new_description
+
+                                    # Append creator request to description if provided
+                                    if creator_request:
+                                        segment['description'] += f" Creator note: {creator_request}"
+                                    break
+
+                # Save updated webtoon.json
+                with open(webtoon_json_path, 'w') as f:
+                    json.dump(webtoon_data, f, indent=2)
+
+                # Call regenerate_segment.py script
+                venv_python = Path.cwd() / "venv" / "bin" / "python"
+                script_path = Path.cwd() / "skills" / "image-generator" / "regenerate_segment.py"
+
+                result = subprocess.run(
+                    [str(venv_python), str(script_path), str(webtoon_json_path), segment_id, "hard"],
+                    capture_output=True,
+                    text=True,
+                    timeout=120
+                )
+
+                if result.returncode == 0:
+                    response = {"success": True, "message": "Segment regenerated successfully"}
+                else:
+                    response = {"success": False, "error": f"Regeneration failed: {result.stderr}"}
+
+            except Exception as e:
+                response = {"success": False, "error": str(e)}
+
+            # Send response
+            self.send_response(200)
+            self.send_header("Content-type", "application/json")
+            self.end_headers()
+            self.wfile.write(json.dumps(response).encode())
+        else:
+            self.send_error(404, "Endpoint not found")
 
 
 def run_server():
