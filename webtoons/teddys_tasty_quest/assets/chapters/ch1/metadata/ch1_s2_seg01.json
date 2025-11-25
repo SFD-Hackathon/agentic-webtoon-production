@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "segment_id": "ch1_s2_seg01",
+  "timestamp": "2025-11-25T20:08:14.497243",
+  "input_params": {
+    "description": "A breathtaking wide-angle shot of the Sun-Drenched Vegetable Garden bathed in the warm, golden glow of early morning light. Endless rows of vibrant orange carrots with fluffy, emerald-green tops stretch toward the horizon, creating a leading line perspective. The soil is rich, dark chocolate brown, contrasting beautifully with the greenery. Soft sunbeams filter through the leaves of nearby plants, creating a magical, inviting atmosphere. In the middle distance, the small, distinct silhouette of a teddy bear wanders curiously down the center path. Creator note: red scarf instead of napkin",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "shot_type": "extreme_wide",
+    "mood": "happy",
+    "height_hint": "tall",
+    "canvas_width": 800,
+    "characters": null,
+    "reference_images": [
+      "webtoons/teddys_tasty_quest/assets/locations/sun_drenched_vegetable_garden.jpg",
+      "webtoons/teddys_tasty_quest/assets/characters/teddy_button.png"
+    ],
+    "model": "hard"
+  },
+  "prompt": "Draw on the provided 800x900 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. extreme wide shot. A breathtaking wide-angle shot of the Sun-Drenched Vegetable Garden bathed in the warm, golden glow of early morning light. Endless rows of vibrant orange carrots with fluffy, emerald-green tops stretch toward the horizon, creating a leading line perspective. The soil is rich, dark chocolate brown, contrasting beautifully with the greenery. Soft sunbeams filter through the leaves of nearby plants, creating a magical, inviting atmosphere. In the middle distance, the small, distinct silhouette of a teddy bear wanders curiously down the center path. Creator note: red scarf instead of napkin. REFERENCE IMAGES PROVIDED: Image 1: Location/background reference for sun_drenched_vegetable_garden | Image 2: Character reference for Teddy Button - USE FOR FACE/IDENTITY ONLY, NOT CLOTHING. happy mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 900px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+  "output_path": "webtoons/teddys_tasty_quest/assets/chapters/ch1/ch1_s2_seg01.jpg",
+  "raw_path": "webtoons/teddys_tasty_quest/assets/chapters/ch1/raw/ch1_s2_seg01.jpg",
+  "dimensions": {
+    "width": 800,
+    "height": 900
+  },
+  "model_used": "gemini-3-pro-image-preview",
+  "usage": {
+    "prompt_tokens": 1026,
+    "completion_tokens": 1567,
+    "total_tokens": 2593,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 252,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 221
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "output_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  },
+  "error": ""
+}

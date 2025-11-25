@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "location_id": "rabbit_burrow_cottage",
+  "location_name": "The Rabbit's Burrow Cottage",
+  "timestamp": "2025-11-25T18:33:10.535640",
+  "input_params": {
+    "name": "The Rabbit's Burrow Cottage",
+    "description": "A quaint home built directly into a grassy hillside, reminiscent of a storybook illustration. It features a round, teal-colored wooden door with iron hinges and a shiny brass knocker. The windows are circular with flower boxes overflowing with pink petunias. A small stone chimney pokes out from the grass on top of the hill, puffing out white, pie-scented smoke. A cobblestone path leads to the door, lined with solar-powered garden lanterns.",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "time_of_day": "day",
+    "mood": "neutral",
+    "view_type": "wide",
+    "reference_images": null,
+    "model": "hard"
+  },
+  "prompt": "Location reference image for webtoon production. manhwa style background art. vibrant color palette. Location: The Rabbit's Burrow Cottage. Environment description: A quaint home built directly into a grassy hillside, reminiscent of a storybook illustration. It features a round, teal-colored wooden door with iron hinges and a shiny brass knocker. The windows are circular with flower boxes overflowing with pink petunias. A small stone chimney pokes out from the grass on top of the hill, puffing out white, pie-scented smoke. A cobblestone path leads to the door, lined with solar-powered garden lanterns.. wide establishing shot showing the full environment. Lighting: bright natural daylight, clear visibility. neutral atmosphere. Empty scene - no characters or people. Detailed background suitable for webtoon panels. Consistent perspective and lighting for reference use. No text, no watermarks, no logos. Output image should be 800px wide, 600px tall",
+  "output_path": "webtoons/teddys_tasty_quest/assets/locations/rabbit_burrow_cottage.jpg",
+  "raw_path": "webtoons/teddys_tasty_quest/assets/locations/raw/rabbit_burrow_cottage.jpg",
+  "dimensions": {
+    "width": 800,
+    "height": 600
+  },
+  "model_used": "gemini-3-pro-image-preview",
+  "usage": {
+    "prompt_tokens": 197,
+    "completion_tokens": 1622,
+    "total_tokens": 1819,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 197,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 286
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "output_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  },
+  "error": ""
+}

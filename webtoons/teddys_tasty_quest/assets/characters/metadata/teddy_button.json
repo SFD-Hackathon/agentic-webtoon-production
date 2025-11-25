@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "character_id": "teddy_button",
+  "character_name": "Teddy Button",
+  "timestamp": "2025-11-25T18:29:42.360665",
+  "input_params": {
+    "name": "Teddy Button",
+    "visual_traits": "Cute teddy bear, golden-brown plush fur with visible soft texture, shiny black button eyes, dark brown stitched nose and mouth. Wears a coarse-knit red wool scarf wrapped loosely around the neck and carries a worn brown leather satchel slung cross-body. One ear is slightly floppier than the other. Soft, warm lighting, storybook illustration style.",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "pose": "reference_sheet",
+    "expression": "neutral",
+    "background": "pure white",
+    "model": "hard"
+  },
+  "prompt": "Character reference sheet for webtoon production. manhwa art style. vibrant color palette. Character: Teddy Button. Key visual traits to emphasize: Cute teddy bear, golden-brown plush fur with visible soft texture, shiny black button eyes, dark brown stitched nose and mouth. Wears a coarse-knit red wool scarf wrapped loosely around the neck and carries a worn brown leather satchel slung cross-body. One ear is slightly floppier than the other. Soft, warm lighting, storybook illustration style.. Pose: character reference sheet, front view and three-quarter view, clear full body pose with arms slightly away from body. Expression: neutral. Background: pure white, no environment details. Clean lines, professional character design. Consistent proportions for repeated use in scenes. Focus on distinguishing features for visual consistency. No text, no watermarks, no logos",
+  "output_path": "webtoons/teddys_tasty_quest/assets/characters/teddy_button.png",
+  "model_used": "gemini-3-pro-image-preview",
+  "usage": {
+    "prompt_tokens": 174,
+    "completion_tokens": 1539,
+    "total_tokens": 1713,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 174,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 229
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "output_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  },
+  "error": ""
+}

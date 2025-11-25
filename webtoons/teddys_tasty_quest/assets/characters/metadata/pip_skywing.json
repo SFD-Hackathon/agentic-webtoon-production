@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "character_id": "pip_skywing",
+  "character_name": "Pip Skywing",
+  "timestamp": "2025-11-25T18:30:13.495616",
+  "input_params": {
+    "name": "Pip Skywing",
+    "visual_traits": "Small round bluebird, vibrant azure feathers with a fluffy white belly, bright orange beak and legs. Wears tiny vintage aviator goggles resting on his forehead. Expressive eyes. Perched often on Teddy's shoulder or flying nearby.",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "pose": "reference_sheet",
+    "expression": "neutral",
+    "background": "pure white",
+    "model": "hard"
+  },
+  "prompt": "Character reference sheet for webtoon production. manhwa art style. vibrant color palette. Character: Pip Skywing. Key visual traits to emphasize: Small round bluebird, vibrant azure feathers with a fluffy white belly, bright orange beak and legs. Wears tiny vintage aviator goggles resting on his forehead. Expressive eyes. Perched often on Teddy's shoulder or flying nearby.. Pose: character reference sheet, front view and three-quarter view, clear full body pose with arms slightly away from body. Expression: neutral. Background: pure white, no environment details. Clean lines, professional character design. Consistent proportions for repeated use in scenes. Focus on distinguishing features for visual consistency. No text, no watermarks, no logos",
+  "output_path": "webtoons/teddys_tasty_quest/assets/characters/pip_skywing.png",
+  "model_used": "gemini-3-pro-image-preview",
+  "usage": {
+    "prompt_tokens": 148,
+    "completion_tokens": 1643,
+    "total_tokens": 1791,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 148,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 339
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "output_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  },
+  "error": ""
+}

@@ -1,0 +1,554 @@
+{
+  "id": "teddys_tasty_quest",
+  "title": "Teddy's Tasty Quest",
+  "description": "A teddy bear travels the world searching for the most delicious food, meeting animal friends and hearing their stories. Chapter 1: Teddy meets a friendly rabbit in a beautiful garden who shares fresh carrots and berry pie.",
+  "premise": "A teddy bear travels the world searching for the most delicious food, meeting animal friends and hearing their stories. Chapter 1: Teddy meets a friendly rabbit in a beautiful garden who shares fresh carrots and berry pie.",
+  "style": {
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "line_weight": "medium",
+    "shading_style": "cel",
+    "canvas_width": 800,
+    "background_style": "detailed"
+  },
+  "characters": [
+    {
+      "id": "teddy_button",
+      "name": "Teddy Button",
+      "first_name": "Teddy",
+      "last_name": "Button",
+      "nickname": "Ted",
+      "description": "The protagonist of the story, Teddy is a sentient, golden-brown teddy bear brought to life by a wish. He is an eternal optimist with an insatiable curiosity for the world's flavors. Though small, his heart is huge, and he believes every meal has a story. He carries a magical journal to record recipes and memories.",
+      "visual_traits": "Cute teddy bear, golden-brown plush fur with visible soft texture, shiny black button eyes, dark brown stitched nose and mouth. Wears a coarse-knit red wool scarf wrapped loosely around the neck and carries a worn brown leather satchel slung cross-body. One ear is slightly floppier than the other. Soft, warm lighting, storybook illustration style.",
+      "age": "Ageless (appears young)",
+      "main": true,
+      "reference_image": null,
+      "user_provided": false
+    },
+    {
+      "id": "pip_skywing",
+      "name": "Pip Skywing",
+      "first_name": "Pip",
+      "last_name": "Skywing",
+      "nickname": "The Navigator",
+      "description": "Teddy's loyal companion and navigator. Pip is a small, energetic bluebird who scouts ahead for delicious smells and helps Teddy travel to hard-to-reach places. He is chatty, slightly dramatic about weather, and prides himself on his aerial knowledge.",
+      "visual_traits": "Small round bluebird, vibrant azure feathers with a fluffy white belly, bright orange beak and legs. Wears tiny vintage aviator goggles resting on his forehead. Expressive eyes. Perched often on Teddy's shoulder or flying nearby.",
+      "age": "2",
+      "main": true,
+      "reference_image": null,
+      "user_provided": false
+    },
+    {
+      "id": "barnaby_bun",
+      "name": "Barnaby Bun",
+      "first_name": "Barnaby",
+      "last_name": "Bun",
+      "nickname": "Gardener Barnaby",
+      "description": "A gentle, soft-spoken rabbit who tends to the Grand Garden. He is the first friend Teddy meets. Barnaby is generous and believes that food tastes best when shared. He takes great pride in his oversized vegetables.",
+      "visual_traits": "White rabbit with soft gray patches over the left eye and on the back. Long, expressive ears with pink interiors. Wears rugged blue denim overalls with a carrot patch embroidered on the front pocket and a battered straw sun hat. Holding a large bright orange carrot.",
+      "age": "4",
+      "main": false,
+      "reference_image": null,
+      "user_provided": false
+    },
+    {
+      "id": "rascally_ralph",
+      "name": "Rascally Ralph",
+      "first_name": "Ralph",
+      "last_name": null,
+      "nickname": "The Snacker",
+      "description": "A mischievous but harmless raccoon who serves as a recurring comic foil. He often tries to swipe Teddy's food but eventually ends up sharing the meal. He represents the wilder, fun-loving side of the adventure.",
+      "visual_traits": "Chunky raccoon with scruffy grey and black fur, distinct black 'bandit mask' markings around eyes, bushy ringed tail. Wears a ragged green bandana tied loosely around his neck. Often depicted with crumbs on his face or holding a stolen apple.",
+      "age": "3",
+      "main": false,
+      "reference_image": null,
+      "user_provided": false
+    }
+  ],
+  "locations": [
+    {
+      "id": "sun_drenched_vegetable_garden",
+      "name": "The Sun-Drenched Vegetable Garden",
+      "description": "A vibrant, lush garden viewed from a low angle to emphasize the scale of a small teddy bear. Enormous, dew-kissed cabbage leaves and towering carrot greens create a jungle-like canopy. The soil is rich and dark, contrasting with the vivid greens of the foliage and the bright orange of exposed vegetables. Soft, golden-hour sunlight filters through the leaves, creating a warm, wholesome atmosphere with sparkling bokeh effects. A white picket fence is visible in the blurry background."
+    },
+    {
+      "id": "old_oak_picnic_spot",
+      "name": "Old Oak Picnic Spot",
+      "description": "A cozy clearing beneath the twisting roots of a massive, ancient oak tree. The grass here is soft and emerald green, dappled with patches of sunlight breaking through the dense branches above. A red-and-white checkered picnic blanket is spread out on the flat ground between two large roots that serve as natural benches. Small yellow wildflowers border the area, and a gentle breeze carries floating petals through the air."
+    },
+    {
+      "id": "rabbit_burrow_cottage",
+      "name": "The Rabbit's Burrow Cottage",
+      "description": "A quaint home built directly into a grassy hillside, reminiscent of a storybook illustration. It features a round, teal-colored wooden door with iron hinges and a shiny brass knocker. The windows are circular with flower boxes overflowing with pink petunias. A small stone chimney pokes out from the grass on top of the hill, puffing out white, pie-scented smoke. A cobblestone path leads to the door, lined with solar-powered garden lanterns."
+    },
+    {
+      "id": "wild_berry_pathway",
+      "name": "Wild Berry Pathway",
+      "description": "A winding dirt trail surrounded by dense bushes heavy with ripe raspberries and blueberries. The color palette is rich with purples, reds, and deep greens. Butterflies flutter around the fruit, and the lighting is dreamy and slightly diffused, suggesting a magical discovery. The perspective is tight and immersive, showing the path stretching forward into the distance, inviting exploration."
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch1",
+      "number": 1,
+      "title": "The Secret Garden's Sweet Surprise",
+      "synopsis": "Teddy begins his culinary journey by stumbling upon a lush, hidden garden tended by a diligent rabbit named Cotton. After learning about the care that goes into growing vegetables, Teddy shares a heartwarming meal of fresh carrots and warm berry pie before setting his sights on the horizon.",
+      "scenes": [
+        {
+          "id": "ch1_s1",
+          "sequence": 1,
+          "title": "The Hidden Garden",
+          "location_id": "sun_drenched_vegetable_garden",
+          "time_of_day": "day",
+          "summary": "Teddy enters a vibrant vegetable garden through an old gate, marvels at the scents, and meets Barnaby Bun, who is harvesting carrots.",
+          "mood": "happy",
+          "segments": [
+            {
+              "id": "ch1_s1_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "A breathtaking wide shot of the Sun-Drenched Vegetable Garden. The perspective is low to the ground, emphasizing the towering height of sunflowers and tomato plants that stretch towards a bright blue sky. Dappled sunlight filters through lush green leaves, creating a warm, golden atmosphere. In the background, a weathered wooden gate stands slightly ajar. The scene is bursting with vibrant colors: deep greens, bright reds of tomatoes, and yellows of sunshine. The art style is soft and painterly, evoking a sense of wonder and safety.",
+              "characters": [],
+              "dialogues": [],
+              "narration": "The world is full of secret places, if only you know where to look.",
+              "sfx": null,
+              "shot_type": "extreme_wide",
+              "mood": "happy",
+              "height_hint": "dramatic"
+            },
+            {
+              "id": "ch1_s1_seg02",
+              "sequence": 2,
+              "segment_type": "action",
+              "description": "Teddy Button steps through the tall grass, which reaches up to his waist. Shot from a worm's-eye view to emphasize the scale of the world around him. Teddy is a small, textured golden-brown teddy bear with visible stitching and a cute red bow tie. He is pushing aside a large fern leaf with one paw, looking forward with an expression of pure amazement. Dust motes dance in the light beams surrounding him. The lighting is soft and ethereal, highlighting the fuzziness of his fur. Creator note: change the bowtie to scarf, to align with the given character exactly",
+              "characters": [
+                "teddy_button"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": "Rustle",
+              "shot_type": "worms_eye",
+              "mood": "happy",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s1_seg03",
+              "sequence": 3,
+              "segment_type": "internal",
+              "description": "Extreme close-up on Teddy Button's face. His black button eyes are reflecting the greenery around him, and his stitched mouth is slightly open in a smile. He has his nose tilted upward, sniffing the air intently. Visual cues of 'scent' depicted as faint, swirling colorful vapor or sparkles drifting past his nose. The background is a creamy, out-of-focus bokeh of garden greens and yellows. The mood is sensory and delightful. Creator note: change the bowtie to scarf, to align with the given character exactly, make the eye normal not this big",
+              "characters": [
+                "teddy_button"
+              ],
+              "dialogues": [],
+              "narration": "That smell... fresh earth, sweet sap, and something crisp!",
+              "sfx": "*Sniff sniff*",
+              "shot_type": "extreme_close_up",
+              "mood": "happy",
+              "height_hint": "short"
+            },
+            {
+              "id": "ch1_s1_seg04",
+              "sequence": 4,
+              "segment_type": "reveal",
+              "description": "Over-the-shoulder shot from behind Teddy. We see what he sees: a clearing in the vegetables where Barnaby Bun is working. Barnaby is a fluffy, white rabbit with long lop ears, bent over a patch of soil. He is surrounded by leafy carrot tops. The sunlight hits Barnaby's white fur, making him look like a glowing cloud. The composition leads the eye from Teddy's fuzzy shoulder in the foreground to the rabbit in the middle ground, framed by large zucchini leaves. Creator note: chaneg bowtie to red scarf and make the rabbit align exactly as the given character",
+              "characters": [
+                "teddy_button",
+                "barnaby_bun"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "happy",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch1_s1_seg05",
+              "sequence": 5,
+              "segment_type": "dialogue",
+              "description": "Medium shot of Barnaby Bun turning around, surprised but welcoming. He is standing on his hind legs now, wiping a bit of soil from his paw. His long ears are perked up, and he has a gentle, friendly smile. The background is a vibrant blur of the garden. The lighting is bright and cheerful, emphasizing the softness of the rabbit character. He looks directly at the 'camera' (at Teddy). Creator note: make rabbit align exactly as the given character",
+              "characters": [
+                "barnaby_bun"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "barnaby_bun",
+                  "text": "Oh! A visitor? I didn't hear the gate squeak."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "happy",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s1_seg06",
+              "sequence": 6,
+              "segment_type": "dialogue",
+              "description": "Medium shot of Teddy Button bowing politely. He holds his paws together in front of him. He looks respectful and eager. The shot captures him from the waist up, showing his texture and the small travel satchel strap across his chest. The lighting casts a warm glow on the side of his face. He is looking slightly up, addressing the rabbit. Creator note: make eyes smaller exactly as the given character",
+              "characters": [
+                "teddy_button"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "teddy_button",
+                  "text": "Hello! I'm Teddy. I just followed the delicious smell."
+                },
+                {
+                  "character_id": "teddy_button",
+                  "text": "I hope I'm not intruding on your harvest."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "happy",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s1_seg07",
+              "sequence": 7,
+              "segment_type": "action",
+              "description": "Dynamic medium-wide shot of Barnaby Bun pulling a large, bright orange carrot out of the ground. Clumps of dark soil fly into the air, frozen in time. Barnaby has a triumphant expression, eyes squeezed shut with effort and joy. The carrot is vibrant orange with bushy green tops. The action lines emphasize the 'pop' of the vegetable leaving the earth. The scene is energetic and colorful. Creator note: make rabbit align exactly as the given character",
+              "characters": [
+                "barnaby_bun"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "barnaby_bun",
+                  "text": "Intruding? Nonsense! You're just in time."
+                }
+              ],
+              "narration": null,
+              "sfx": "POP!",
+              "shot_type": "medium_wide",
+              "mood": "happy",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch1_s1_seg08",
+              "sequence": 8,
+              "segment_type": "dialogue",
+              "description": "A warm two-shot showing both characters. Barnaby is holding out the freshly pulled carrot toward Teddy. The carrot is huge compared to Teddy, almost as big as his body. Teddy has his paws raised in delight/awe. The composition is balanced and wholesome, with soft sunlight rimming both characters. It encapsulates a moment of friendship and sharing. Creator note: make rabbit and bear align exactly as the given characters in clothes, rabbit clothes hat and bear scarf Creator note: bear red scarf; rabbit blue clothes + hat",
+              "characters": [
+                "teddy_button",
+                "barnaby_bun"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "barnaby_bun",
+                  "text": "Best crunch in the county. Here, try a bite!"
+                },
+                {
+                  "character_id": "teddy_button",
+                  "text": "Wow! It's beautiful! Thank you so much, Mr. Rabbit."
+                },
+                {
+                  "character_id": "barnaby_bun",
+                  "text": "Please, call me Barnaby. And wait until you see the berry pie!"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "happy",
+              "height_hint": "standard"
+            }
+          ]
+        },
+        {
+          "id": "ch1_s2",
+          "sequence": 2,
+          "title": "The Carrot Patch Lesson",
+          "location_id": "sun_drenched_vegetable_garden",
+          "time_of_day": "morning",
+          "summary": "Teddy wanders into the vegetable garden and meets Barnaby Bun, who teaches him the proper way to harvest a carrot. After a comedic struggle, Teddy succeeds.",
+          "mood": "happy",
+          "segments": [
+            {
+              "id": "ch1_s2_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "A breathtaking wide-angle shot of the Sun-Drenched Vegetable Garden bathed in the warm, golden glow of early morning light. Endless rows of vibrant orange carrots with fluffy, emerald-green tops stretch toward the horizon, creating a leading line perspective. The soil is rich, dark chocolate brown, contrasting beautifully with the greenery. Soft sunbeams filter through the leaves of nearby plants, creating a magical, inviting atmosphere. In the middle distance, the small, distinct silhouette of a teddy bear wanders curiously down the center path. Creator note: red scarf instead of napkin",
+              "characters": [
+                "teddy_button"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "extreme_wide",
+              "mood": "happy",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch1_s2_seg02",
+              "sequence": 2,
+              "segment_type": "action",
+              "description": "A dynamic low-angle shot focusing on a mound of earth exploding upwards. Barnaby Bun bursts forth from a hidden burrow entrance amidst the carrot rows, sending small clumps of dirt and pebbles flying into the air. His long ears are perked up alertly, and his nose is twitching. The motion is captured with a slight blur on the dirt particles to emphasize the sudden energy. Sunlight catches the dust motes, creating a halo effect around the energetic rabbit as he makes his dramatic entrance. Creator note: make rabbit align exactly as the given character in color and clothes, rabbit should be all white",
+              "characters": [
+                "barnaby_bun"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "comedic",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s2_seg03",
+              "sequence": 3,
+              "segment_type": "dialogue",
+              "description": "A medium two-shot showing the interaction between the characters. Barnaby Bun leans on a garden spade, dusting off his whiskers with a friendly, knowledgeable expression. Teddy Button stands opposite him, looking up with wide, amazed button eyes, his paws clasped together in greeting. The background is a soft bokeh of green vegetable leaves and dappled sunlight. The composition emphasizes the size difference between the tall, lanky rabbit and the stout, plush teddy bear. Creator note: make rabbit align exactly as the given character in color and clothes, rabbit should be all white\n\nRabbit and bear similar height Creator note: bear eye be normal, bot buttons, align with the given character, bear and rabbit similar height Creator note: bear red scarf instead of napkin, keep the rest",
+              "characters": [
+                "barnaby_bun",
+                "teddy_button"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "barnaby_bun",
+                  "text": "Ho there! Watch your step, little bear. The carrots are sleeping."
+                },
+                {
+                  "character_id": "teddy_button",
+                  "text": "Oh! Hello! I'm Teddy. I'm looking for the world's tastiest food."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium_wide",
+              "mood": "neutral",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s2_seg04",
+              "sequence": 4,
+              "segment_type": "dialogue",
+              "description": "A close-up over-the-shoulder shot from behind Barnaby, looking down at Teddy. Teddy has grabbed the green leafy top of a buried carrot with both plush paws. He is pulling upwards with visible effort, his fabric straining slightly at the seams, and his face set in a look of cute determination. The focus is sharp on Teddy's face and the carrot top, while Barnaby's furry shoulder in the foreground is slightly out of focus to frame the subject. Creator note: make rabbit align exactly as the given character in color and clothes, rabbit should be all white Creator note: bear eye normal, not button Creator note: bear red scarf instead of napkin, keep the rest",
+              "characters": [
+                "teddy_button",
+                "barnaby_bun"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "teddy_button",
+                  "text": "Is this one ready? It feels very stuck!"
+                },
+                {
+                  "character_id": "barnaby_bun",
+                  "text": "Not like that! You can't just yank it out."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "comedic",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s2_seg05",
+              "sequence": 5,
+              "segment_type": "dialogue",
+              "description": "A close-up of Barnaby Bun demonstrating the technique. He is bent down, one paw gently wiggling the base of a carrot stem near the dirt. His expression is sagely and instructive, like a teacher showing a student a secret trick. The lighting is soft and warm, highlighting the texture of his fur and the rough texture of the soil. The camera angle is at eye-level with the rabbit's paws to show the specific action of loosening the earth. Creator note: make rabbit align exactly as the given character in color and clothes, rabbit should be all white",
+              "characters": [
+                "barnaby_bun"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "barnaby_bun",
+                  "text": "You have to respect the earth. Wiggle it gently... loosen the soil... then pop!"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "neutral",
+              "height_hint": "short"
+            },
+            {
+              "id": "ch1_s2_seg06",
+              "sequence": 6,
+              "segment_type": "action",
+              "description": "A comedic freeze-frame of action. Teddy Button tumbles backward onto his soft, plush bottom, legs in the air. In his paws, he triumphantly clutches a massive, bright orange carrot that is almost as big as he is. Clumps of dark earth fly through the air in a dynamic arc. His button eyes are wide with surprise. The lighting catches the flying dust motes, freezing the moment of impact. The background is blurred to emphasize the motion of the fall. Creator note: bear red scarf instead of napkin, keep the rest",
+              "characters": [
+                "teddy_button"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": "POP! THUMP!",
+              "shot_type": "medium",
+              "mood": "comedic",
+              "height_hint": "tall"
+            },
+            {
+              "id": "ch1_s2_seg07",
+              "sequence": 7,
+              "segment_type": "dialogue",
+              "description": "A warm, medium-wide shot of the aftermath. Teddy is sitting on the ground, hugging the giant carrot with a joyful smile. Barnaby stands beside him, clapping his paws together with a proud grin. The garden around them feels peaceful and abundant. The composition is balanced and wholesome, conveying a sense of accomplishment and new friendship. Sunlight bathes both characters in a celebratory glow. Creator note: make rabbit align exactly as the given character in color and clothes, rabbit should be all white Creator note: rabbit blue clothes and hat, align exactly as the given character Creator note: rabbit blue clothes and hat as given, bear red scarf and bag, align exactly as the given character",
+              "characters": [
+                "teddy_button",
+                "barnaby_bun"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "teddy_button",
+                  "text": "I did it! Look how big it is!"
+                },
+                {
+                  "character_id": "barnaby_bun",
+                  "text": "A fine harvest indeed! Perfect for my berry pie. Come along!"
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium_wide",
+              "mood": "happy",
+              "height_hint": "standard"
+            }
+          ]
+        },
+        {
+          "id": "ch1_s3",
+          "sequence": 3,
+          "title": "A Slice of Friendship",
+          "location_id": "old_oak_picnic_spot",
+          "time_of_day": "afternoon",
+          "summary": "Teddy and Barnaby Bun share a delicious berry pie under the old oak tree. After enjoying the meal, Barnaby advises Teddy on where to travel next to find the legendary golden honey.",
+          "mood": "happy",
+          "segments": [
+            {
+              "id": "ch1_s3_seg01",
+              "sequence": 1,
+              "segment_type": "establishing",
+              "description": "A picturesque wide shot of the Old Oak Picnic Spot. A massive, gnarled oak tree dominates the composition, its lush green canopy filtering sunlight into dappled patterns on the soft grass below. A classic red-and-white checkered picnic blanket is spread at the base of the trunk. Teddy Button and Barnaby Bun are visible as small, relaxed figures sitting on the blanket. The atmosphere is idyllic and serene, bathed in the warm, golden glow of a lazy afternoon. The scene feels timeless and safe. Creator note: rabbit and bear should align exactly as the given characters in clothes and color and look Creator note: rabbit keep, bear red scarf and bag, not clothes",
+              "characters": [
+                "teddy_button",
+                "barnaby_bun"
+              ],
+              "dialogues": [],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "wide",
+              "mood": "happy",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s3_seg02",
+              "sequence": 2,
+              "segment_type": "action",
+              "description": "Medium shot focusing on the center of the picnic blanket. Barnaby Bun uses a rustic silver server to slide a generous, steaming slice of berry pie onto a wooden plate. The pie's crust is golden and flaky, with rich purple berry filling oozing out deliciously. Teddy Button leans in from the side of the frame, his fuzzy paws resting on the blanket, eyes wide with anticipation. Steam ribbons rise from the hot pie, catching the sunlight. The depth of field blurs the garden background to focus on the food. Creator note: rabbit and bear should align exactly as the given characters in clothes and color and look Creator note: rabbit keep, bear red scarf and bag, not clothes",
+              "characters": [
+                "teddy_button",
+                "barnaby_bun"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "barnaby_bun",
+                  "text": "Careful, Teddy! It's fresh from the oven. The blackberries were picked just this morning."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium",
+              "mood": "happy",
+              "height_hint": "short"
+            },
+            {
+              "id": "ch1_s3_seg03",
+              "sequence": 3,
+              "segment_type": "reaction",
+              "description": "Extreme close-up on Teddy Button's face. He has just taken a bite and is in a state of pure culinary bliss. His black button eyes are squeezed shut in delight, and his stitched mouth is curved into a wide smile. There are a few pie crumbs sticking to his fur. The background is stylized with soft, dreamy pastel bubbles and sparkles to visually represent the explosion of flavor, typical of a food reaction shot. The lighting is soft and glowing, emphasizing the texture of his plush fur. Creator note: rabbit and bear should align exactly as the given characters in clothes and color and look Creator note: bear red scarf and bag, not clothes, align exactly as the given character",
+              "characters": [
+                "teddy_button"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "teddy_button",
+                  "text": "Mmmph! Oh my stuffing... Barnaby, this is the sweetest thing I've ever tasted!"
+                }
+              ],
+              "narration": null,
+              "sfx": "Chew... Chew...",
+              "shot_type": "extreme_close_up",
+              "mood": "happy",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s3_seg04",
+              "sequence": 4,
+              "segment_type": "dialogue",
+              "description": "Medium-wide shot showing both friends sitting comfortably on the blanket. The pie dish is now half empty. Barnaby Bun is wiping his paws with a small napkin, looking pleased with his guest's reaction. Teddy is patting his round tummy, leaning back against the oak tree's roots. The camera is at eye level, creating a sense of intimacy. Sunlight filters through the leaves, creating a high-contrast dappled effect on their faces. The mood is conversational and relaxed. Creator note: rabbit and bear should align exactly as the given characters in clothes and color and look Creator note: rabbit good, keep, bear red scarf and bag, not clothes, align exactly as the given character Creator note: bear too big, align exactly as the given character, keep the clothes and bag and the rest",
+              "characters": [
+                "teddy_button",
+                "barnaby_bun"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "barnaby_bun",
+                  "text": "I'm glad you approve. It's my grandmother's secret recipe."
+                },
+                {
+                  "character_id": "teddy_button",
+                  "text": "I could nap here for a week, but I promised myself I'd find the Golden Honey before winter."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "medium_wide",
+              "mood": "neutral",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s3_seg05",
+              "sequence": 5,
+              "segment_type": "dialogue",
+              "description": "Over-the-shoulder shot from behind Teddy, looking at Barnaby. Barnaby Bun's expression turns thoughtful as he points a paw towards the distant hills visible in the background. The focus is sharp on Barnaby, while Teddy's fuzzy ear and shoulder are soft in the foreground. Barnaby holds a map or is gesturing vaguely towards the east. The lighting shifts slightly to suggest the sun is beginning to dip lower, casting longer shadows across the picnic blanket. Creator note: rabbit and bear should align exactly as the given characters in clothes and color and look Creator note: rabbit good, keep, bear red scarf and bag, not clothes, align exactly as the given character",
+              "characters": [
+                "teddy_button",
+                "barnaby_bun"
+              ],
+              "dialogues": [
+                {
+                  "character_id": "teddy_button",
+                  "text": "Do you have any idea where I should look next?"
+                },
+                {
+                  "character_id": "barnaby_bun",
+                  "text": "If it's honey you seek, you must cross the Whispering Creek. Just follow the sunflower path east."
+                }
+              ],
+              "narration": null,
+              "sfx": null,
+              "shot_type": "over_shoulder",
+              "mood": "mysterious",
+              "height_hint": "standard"
+            },
+            {
+              "id": "ch1_s3_seg06",
+              "sequence": 6,
+              "segment_type": "internal",
+              "description": "Close-up hero shot of Teddy Button. He is standing up on the blanket now, looking off-camera in the direction Barnaby pointed. His expression is determined and full of wonder, eyes reflecting the horizon. The wind gently ruffles his fur. He clutches his small travel bag strap. The background is a blurred wash of greens and the blue sky, symbolizing the open world waiting for him. The lighting is dramatic, rim-lighting his silhouette to make him look heroic yet adorable. Creator note: rabbit and bear should align exactly as the given characters in clothes and color and look Creator note: bear red scarf and bag, not clothes, align exactly as the given character Creator note: bear remove blue T shirt and keep the rest",
+              "characters": [
+                "teddy_button"
+              ],
+              "dialogues": [],
+              "narration": "The Golden Honey... legend says one drop tastes like a thousand sunny days.",
+              "sfx": null,
+              "shot_type": "close_up",
+              "mood": "happy",
+              "height_hint": "tall"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    }
+  ],
+  "genre": "adventure slice-of-life wholesome all-ages",
+  "tags": [
+    "adventure",
+    "webtoon",
+    "vertical scroll"
+  ]
+}
