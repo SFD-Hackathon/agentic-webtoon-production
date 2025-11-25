@@ -1,0 +1,53 @@
+{
+  "success": true,
+  "segment_id": "ch1_s2_seg06",
+  "timestamp": "2025-11-25T20:10:25.916701",
+  "input_params": {
+    "description": "A comedic freeze-frame of action. Teddy Button tumbles backward onto his soft, plush bottom, legs in the air. In his paws, he triumphantly clutches a massive, bright orange carrot that is almost as big as he is. Clumps of dark earth fly through the air in a dynamic arc. His button eyes are wide with surprise. The lighting catches the flying dust motes, freezing the moment of impact. The background is blurred to emphasize the motion of the fall. Creator note: bear red scarf instead of napkin, keep the rest",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "shot_type": "medium",
+    "mood": "comedic",
+    "height_hint": "tall",
+    "canvas_width": 800,
+    "characters": null,
+    "reference_images": [
+      "webtoons/teddys_tasty_quest/assets/locations/sun_drenched_vegetable_garden.jpg",
+      "webtoons/teddys_tasty_quest/assets/chapters/ch1/ch1_s2_seg04.jpg",
+      "webtoons/teddys_tasty_quest/assets/chapters/ch1/ch1_s2_seg03.jpg",
+      "webtoons/teddys_tasty_quest/assets/chapters/ch1/ch1_s2_seg01.jpg"
+    ],
+    "model": "hard"
+  },
+  "prompt": "Draw on the provided 800x900 white canvas. Fill the ENTIRE canvas with the artwork, maintaining the exact dimensions. manhwa webtoon style. vibrant color palette. medium shot. A comedic freeze-frame of action. Teddy Button tumbles backward onto his soft, plush bottom, legs in the air. In his paws, he triumphantly clutches a massive, bright orange carrot that is almost as big as he is. Clumps of dark earth fly through the air in a dynamic arc. His button eyes are wide with surprise. The lighting catches the flying dust motes, freezing the moment of impact. The background is blurred to emphasize the motion of the fall. Creator note: bear red scarf instead of napkin, keep the rest. REFERENCE IMAGES PROVIDED: Image 1: Location/background reference for sun_drenched_vegetable_garden | Image 2: Previous scene (ch1_s2_seg04) - USE FOR teddy_button CLOTHING/APPEARANCE | Image 3: Previous scene (ch1_s2_seg03) - USE FOR teddy_button CLOTHING/APPEARANCE | Image 4: Previous scene (ch1_s2_seg01) - USE FOR teddy_button CLOTHING/APPEARANCE. CRITICAL: For clothing and appearance, follow the PREVIOUS SCENE IMAGES exactly - characters must wear the SAME clothing as shown in those images. Use character reference sheets ONLY for facial features and identity, NOT for clothing. comedic mood and atmosphere. Vertical webtoon panel format. Output image MUST be exactly 800px wide and 900px tall. Clean lines, professional webtoon art quality. No text, speech bubbles, or watermarks",
+  "output_path": "webtoons/teddys_tasty_quest/assets/chapters/ch1/ch1_s2_seg06.jpg",
+  "raw_path": "webtoons/teddys_tasty_quest/assets/chapters/ch1/raw/ch1_s2_seg06.jpg",
+  "dimensions": {
+    "width": 800,
+    "height": 900
+  },
+  "model_used": "gemini-3-pro-image-preview",
+  "usage": {
+    "prompt_tokens": 1655,
+    "completion_tokens": 1516,
+    "total_tokens": 3171,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 365,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 182
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "output_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  },
+  "error": ""
+}

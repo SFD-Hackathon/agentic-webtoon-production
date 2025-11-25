@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "location_id": "sun_drenched_vegetable_garden",
+  "location_name": "The Sun-Drenched Vegetable Garden",
+  "timestamp": "2025-11-25T18:32:08.648643",
+  "input_params": {
+    "name": "The Sun-Drenched Vegetable Garden",
+    "description": "A vibrant, lush garden viewed from a low angle to emphasize the scale of a small teddy bear. Enormous, dew-kissed cabbage leaves and towering carrot greens create a jungle-like canopy. The soil is rich and dark, contrasting with the vivid greens of the foliage and the bright orange of exposed vegetables. Soft, golden-hour sunlight filters through the leaves, creating a warm, wholesome atmosphere with sparkling bokeh effects. A white picket fence is visible in the blurry background.",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "time_of_day": "day",
+    "mood": "neutral",
+    "view_type": "wide",
+    "reference_images": null,
+    "model": "hard"
+  },
+  "prompt": "Location reference image for webtoon production. manhwa style background art. vibrant color palette. Location: The Sun-Drenched Vegetable Garden. Environment description: A vibrant, lush garden viewed from a low angle to emphasize the scale of a small teddy bear. Enormous, dew-kissed cabbage leaves and towering carrot greens create a jungle-like canopy. The soil is rich and dark, contrasting with the vivid greens of the foliage and the bright orange of exposed vegetables. Soft, golden-hour sunlight filters through the leaves, creating a warm, wholesome atmosphere with sparkling bokeh effects. A white picket fence is visible in the blurry background.. wide establishing shot showing the full environment. Lighting: bright natural daylight, clear visibility. neutral atmosphere. Empty scene - no characters or people. Detailed background suitable for webtoon panels. Consistent perspective and lighting for reference use. No text, no watermarks, no logos. Output image should be 800px wide, 600px tall",
+  "output_path": "webtoons/teddys_tasty_quest/assets/locations/sun_drenched_vegetable_garden.jpg",
+  "raw_path": "webtoons/teddys_tasty_quest/assets/locations/raw/sun_drenched_vegetable_garden.jpg",
+  "dimensions": {
+    "width": 800,
+    "height": 600
+  },
+  "model_used": "gemini-3-pro-image-preview",
+  "usage": {
+    "prompt_tokens": 199,
+    "completion_tokens": 1472,
+    "total_tokens": 1671,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 199,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 170
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "output_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  },
+  "error": ""
+}

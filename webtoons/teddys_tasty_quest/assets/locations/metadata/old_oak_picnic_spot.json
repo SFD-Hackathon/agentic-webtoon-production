@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "location_id": "old_oak_picnic_spot",
+  "location_name": "Old Oak Picnic Spot",
+  "timestamp": "2025-11-25T18:32:48.666539",
+  "input_params": {
+    "name": "Old Oak Picnic Spot",
+    "description": "A cozy clearing beneath the twisting roots of a massive, ancient oak tree. The grass here is soft and emerald green, dappled with patches of sunlight breaking through the dense branches above. A red-and-white checkered picnic blanket is spread out on the flat ground between two large roots that serve as natural benches. Small yellow wildflowers border the area, and a gentle breeze carries floating petals through the air.",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "time_of_day": "day",
+    "mood": "neutral",
+    "view_type": "wide",
+    "reference_images": null,
+    "model": "hard"
+  },
+  "prompt": "Location reference image for webtoon production. manhwa style background art. vibrant color palette. Location: Old Oak Picnic Spot. Environment description: A cozy clearing beneath the twisting roots of a massive, ancient oak tree. The grass here is soft and emerald green, dappled with patches of sunlight breaking through the dense branches above. A red-and-white checkered picnic blanket is spread out on the flat ground between two large roots that serve as natural benches. Small yellow wildflowers border the area, and a gentle breeze carries floating petals through the air.. wide establishing shot showing the full environment. Lighting: bright natural daylight, clear visibility. neutral atmosphere. Empty scene - no characters or people. Detailed background suitable for webtoon panels. Consistent perspective and lighting for reference use. No text, no watermarks, no logos. Output image should be 800px wide, 600px tall",
+  "output_path": "webtoons/teddys_tasty_quest/assets/locations/old_oak_picnic_spot.jpg",
+  "raw_path": "webtoons/teddys_tasty_quest/assets/locations/raw/old_oak_picnic_spot.jpg",
+  "dimensions": {
+    "width": 800,
+    "height": 600
+  },
+  "model_used": "gemini-3-pro-image-preview",
+  "usage": {
+    "prompt_tokens": 181,
+    "completion_tokens": 1566,
+    "total_tokens": 1747,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 181,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 274
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "output_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  },
+  "error": ""
+}

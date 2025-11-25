@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "location_id": "wild_berry_pathway",
+  "location_name": "Wild Berry Pathway",
+  "timestamp": "2025-11-25T18:33:35.924752",
+  "input_params": {
+    "name": "Wild Berry Pathway",
+    "description": "A winding dirt trail surrounded by dense bushes heavy with ripe raspberries and blueberries. The color palette is rich with purples, reds, and deep greens. Butterflies flutter around the fruit, and the lighting is dreamy and slightly diffused, suggesting a magical discovery. The perspective is tight and immersive, showing the path stretching forward into the distance, inviting exploration.",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "time_of_day": "day",
+    "mood": "neutral",
+    "view_type": "wide",
+    "reference_images": null,
+    "model": "hard"
+  },
+  "prompt": "Location reference image for webtoon production. manhwa style background art. vibrant color palette. Location: Wild Berry Pathway. Environment description: A winding dirt trail surrounded by dense bushes heavy with ripe raspberries and blueberries. The color palette is rich with purples, reds, and deep greens. Butterflies flutter around the fruit, and the lighting is dreamy and slightly diffused, suggesting a magical discovery. The perspective is tight and immersive, showing the path stretching forward into the distance, inviting exploration.. wide establishing shot showing the full environment. Lighting: bright natural daylight, clear visibility. neutral atmosphere. Empty scene - no characters or people. Detailed background suitable for webtoon panels. Consistent perspective and lighting for reference use. No text, no watermarks, no logos. Output image should be 800px wide, 600px tall",
+  "output_path": "webtoons/teddys_tasty_quest/assets/locations/wild_berry_pathway.jpg",
+  "raw_path": "webtoons/teddys_tasty_quest/assets/locations/raw/wild_berry_pathway.jpg",
+  "dimensions": {
+    "width": 800,
+    "height": 600
+  },
+  "model_used": "gemini-3-pro-image-preview",
+  "usage": {
+    "prompt_tokens": 168,
+    "completion_tokens": 1469,
+    "total_tokens": 1637,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 168,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 196
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "output_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  },
+  "error": ""
+}

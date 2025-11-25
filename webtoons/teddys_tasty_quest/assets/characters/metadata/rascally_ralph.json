@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "character_id": "rascally_ralph",
+  "character_name": "Rascally Ralph",
+  "timestamp": "2025-11-25T18:31:17.796477",
+  "input_params": {
+    "name": "Rascally Ralph",
+    "visual_traits": "Chunky raccoon with scruffy grey and black fur, distinct black 'bandit mask' markings around eyes, bushy ringed tail. Wears a ragged green bandana tied loosely around his neck. Often depicted with crumbs on his face or holding a stolen apple.",
+    "art_style": "manhwa",
+    "color_palette": "vibrant",
+    "pose": "reference_sheet",
+    "expression": "neutral",
+    "background": "pure white",
+    "model": "hard"
+  },
+  "prompt": "Character reference sheet for webtoon production. manhwa art style. vibrant color palette. Character: Rascally Ralph. Key visual traits to emphasize: Chunky raccoon with scruffy grey and black fur, distinct black 'bandit mask' markings around eyes, bushy ringed tail. Wears a ragged green bandana tied loosely around his neck. Often depicted with crumbs on his face or holding a stolen apple.. Pose: character reference sheet, front view and three-quarter view, clear full body pose with arms slightly away from body. Expression: neutral. Background: pure white, no environment details. Clean lines, professional character design. Consistent proportions for repeated use in scenes. Focus on distinguishing features for visual consistency. No text, no watermarks, no logos",
+  "output_path": "webtoons/teddys_tasty_quest/assets/characters/rascally_ralph.png",
+  "model_used": "gemini-3-pro-image-preview",
+  "usage": {
+    "prompt_tokens": 153,
+    "completion_tokens": 1619,
+    "total_tokens": 1772,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 153,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 322
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "output_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  },
+  "error": ""
+}
