@@ -1,7 +1,7 @@
 {
   "success": true,
   "segment_id": "ch6_s1_seg01",
-  "timestamp": "2025-11-24T18:01:17.421841",
+  "timestamp": "2025-11-24T21:31:32.786834",
   "input_params": {
     "description": "A wide, sun-drenched view of the St. Jude's University painting studio. Rows of wooden easels stand at attention, some holding blank canvases, others works-in-progress. The air is thick with the scent of oil paint and turpentine. Light streams through massive arched windows, illuminating floating dust motes and creating long shadows on the paint-splattered floor. The room is filled with the quiet hum of students preparing for class, a calm before the storm.",
     "art_style": "manhwa",
@@ -26,8 +26,8 @@
   "model_used": "gemini-3-pro-image-preview",
   "usage": {
     "prompt_tokens": 730,
-    "completion_tokens": 1537,
-    "total_tokens": 2267,
+    "completion_tokens": 1568,
+    "total_tokens": 2298,
     "prompt_tokens_details": {
       "cached_tokens": 0,
       "text_tokens": 214,
@@ -37,7 +37,7 @@
     "completion_tokens_details": {
       "text_tokens": 0,
       "audio_tokens": 0,
-      "reasoning_tokens": 183
+      "reasoning_tokens": 205
     },
     "input_tokens": 0,
     "output_tokens": 0,
